@@ -11,5 +11,6 @@
 1. Subresource Integrity
 1. Cross Site Request Forgery ( CSRF )
 1. Cross Origin Resource Sharing ( CORS )
+1. Features Policy | Permissions Policy
 
 
