@@ -4,4 +4,5 @@
 * [TESTING](https://github.com/ramyaselvaraj817/Senior/wiki/Testing)
 * [COMMUNICATION](https://github.com/ramyaselvaraj817/Senior/wiki/Communication)
 * [DATABASE CACHING](https://github.com/ramyaselvaraj817/Senior/wiki/Database-&-Caching)
+* [OFFLINE-SUPPORT](https://github.com/ramyaselvaraj817/Senior/wiki/OFFLINE-SUPPORT)
 
