@@ -8,5 +8,5 @@
 * [PERFORMANCE](https://github.com/ramyaselvaraj817/Senior/wiki/Performance)
 * [LOW LEVEL DESIGN](https://github.com/ramyaselvaraj817/Senior/wiki/Low-level-Design)
 * [HIGH LEVEL DESIGN](https://github.com/ramyaselvaraj817/Senior/wiki/High-Level-Design)
-* 
+* [ACCESSIBILITY](https://github.com/ramyaselvaraj817/Senior/wiki/Accessibility)
 
