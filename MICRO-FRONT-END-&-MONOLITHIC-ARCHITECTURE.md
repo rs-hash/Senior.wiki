@@ -12,7 +12,7 @@
 1. Build time integration - where we develop as seperate package and publish to repository and npm install it in container shell and use it
 1. Server side integration - when client requets, server sends the respective page
 1. iFrame integration - where we integrate 2 micro front end as iFrames
-**1. Run-time integration - using Module Federation**
+1. Run-time integration - using Module Federation
 
 ### Host and Remotes
 
