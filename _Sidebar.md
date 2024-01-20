@@ -11,6 +11,6 @@
 * [ACCESSIBILITY](https://github.com/ramyaselvaraj817/Senior/wiki/Accessibility)
 * [LOGGING & MONITORING](https://github.com/ramyaselvaraj817/Senior/wiki/Logging-&-Monitoring)
 * [JAVASCRIPT](https://github.com/ramyaselvaraj817/Senior/wiki/JAVASCRIPT)
-* [MICRO FRONT END](https://github.com/ramyaselvaraj817/Senior/wiki/MICRO-FRONT-END-&-MONOLITHIC-ARCHITECTURE)
+* [FRONT END ARCHITECTURE - MICRO-MONOLITHIC-MONOREPO ](https://github.com/ramyaselvaraj817/Senior/wiki/MICRO-FRONT-END-&-MONOLITHIC-ARCHITECTURE)
 * [TOOLS ](https://github.com/ramyaselvaraj817/Senior/wiki/Tools-to-know)
 
