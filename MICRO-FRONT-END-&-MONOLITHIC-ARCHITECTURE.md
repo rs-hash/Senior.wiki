@@ -80,3 +80,6 @@ module.exports = {
 
 ```
 
+## MONOLITHIC ARCHITECTURE
+
+In a monolithic architecture, all application components are tightly coupled and deployed as a single unit. This means that the front-end, back-end, and database are all bundled together. Monolithic architectures often utilize a single codebase and a shared database, allowing for easy development and deployment.
