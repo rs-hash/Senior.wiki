@@ -1,6 +1,16 @@
 1. [React Basics](https://github.com/ramyaselvaraj817/Senior/wiki/React-%E2%80%90-basics)
-1. 
-
+1. [How React works](https://github.com/ramyaselvaraj817/Senior/wiki/How-React-works)
+1. [React Concepts](https://github.com/ramyaselvaraj817/Senior/wiki/React-Concepts)
+1. [React Hooks](https://github.com/ramyaselvaraj817/Senior/wiki/React-Hooks)
+1. [React Components](https://github.com/ramyaselvaraj817/Senior/wiki/React-Components)
+1. [React Coding](https://github.com/ramyaselvaraj817/Senior/wiki/React-coding)
+1. [React Design Patterns](https://github.com/ramyaselvaraj817/Senior/wiki/React-Design-Patterns)
+1. [React State Management](https://github.com/ramyaselvaraj817/Senior/wiki/React-State-Management)
+1. [React Performance](https://github.com/ramyaselvaraj817/Senior/wiki/React-Performance)
+1. [React Router](https://github.com/ramyaselvaraj817/Senior/wiki/React-Router)
+1. [React Testing](https://github.com/ramyaselvaraj817/Senior/wiki/React-Testing)
+1. [Redux](https://github.com/ramyaselvaraj817/Senior/wiki/Redux)
+1. [React Q/A](https://github.com/ramyaselvaraj817/Senior/wiki/React-Q-A)
 > useState
 
 > useEffect ( significance of dependency array eg. what happens when its empty, when it has some value, when its not there)
