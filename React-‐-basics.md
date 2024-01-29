@@ -23,26 +23,21 @@ npm create vite@latest
 -- select variant ( JS, TS )
 
 ```
-
 3. Nx - known for monorepos, bundler to choose ( webpack, Vite ), choose CSS Preprocessor
 
 ```javascript
 npx create-nx-workspace@latest
 ```
-**React**
-
 4. Next App
 
 ```javascript
 npx create-next-app
 ```
-
 5. Gatsby - Static Site Generation, Server Side Rendering - GraphQL
 
 ```javascript
 npm init gatsby
 ```
-
 ### React tools
 
 1. If you’re learning React or creating a new [single-page](https://legacy.reactjs.org/docs/glossary.html#single-page-application) app, use [Create React App](https://legacy.reactjs.org/docs/create-a-new-react-app.html#create-react-app).
