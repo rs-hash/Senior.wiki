@@ -11,6 +11,7 @@
 1. [React Testing](https://github.com/ramyaselvaraj817/Senior/wiki/React-Testing)
 1. [Redux](https://github.com/ramyaselvaraj817/Senior/wiki/Redux)
 1. [React Q/A](https://github.com/ramyaselvaraj817/Senior/wiki/React-Q-A)
+1. [React Native](https://github.com/ramyaselvaraj817/Senior/wiki/React-Native)
 > useState
 
 > useEffect ( significance of dependency array eg. what happens when its empty, when it has some value, when its not there)
