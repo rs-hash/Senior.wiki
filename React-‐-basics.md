@@ -104,3 +104,81 @@ A JavaScript build toolchain typically consists of:
 1. A compiler such as [Babel](https://babeljs.io/). It lets you write modern JavaScript code that still works in older browsers.
 1. Hooks
 
+### React Class Components
+
+```jsx
+import { Component } from 'react';
+
+class Counter extends Component {
+  state = {
+    age: 42,
+  };
+
+  handleAgeChange = () => {
+    this.setState({
+      age: this.state.age + 1 
+    });
+  };
+
+  render() {
+    return (
+      <>
+        <button onClick={this.handleAgeChange}>
+        Increment age
+        </button>
+        <p>You are {this.state.age}.</p>
+      </>
+    );
+  }
+}
+```
+* Class components are still supported by React, but they don’t recommend using them in new code.
+* To define a React component as a class, extend the built-in Component class and define a render method. Only the render method is required, other methods are optional.
+* this.context in class components is equivalent to useContext in function components.
+* The props passed to a class component are available as this.props.
+* Defining state in class components is equivalent to calling useState in function components.
+* The constructor runs before your class component mounts (gets added to the screen). Typically, a constructor is only used for two purposes in React. It lets you declare state and bind your class methods to the class instance. 
+* If you use modern JavaScript syntax, constructors are rarely needed. Instead, you can rewrite this code above using the public class field syntax which is supported both by modern browsers and tools like Babel.
+* A constructor should not contain any side effects or subscriptions.
+* constructor should not return anything.
+
+With and without constructor
+```jsx
+
+class Counter extends Component {
+  constructor(props) {
+    super(props);
+    this.state = { counter: 0 };
+    this.handleClick = this.handleClick.bind(this);
+  }
+
+  handleClick() {
+    // ...
+  }
+
+
+
+class Counter extends Component {
+  state = { counter: 0 };
+
+  handleClick = () => {
+    // ...
+  }
+
+
+```
+
+Caveats
+ 
+* Do not run any side effects or subscriptions in the constructor. Instead, use componentDidMount for that.
+
+* Inside a constructor, you need to call super(props) before any other statement. If you don’t do that, this.props will be undefined while the constructor runs, which can be confusing and cause bugs.
+
+* Constructor is the only place where you can assign this.state directly. In all other methods, you need to use this.setState() instead. Do not call setState in the constructor.
+
+* When you use server rendering, the constructor will run on the server too, followed by the render method. However, lifecycle methods like componentDidMount or componentWillUnmount will not run on the server.
+
+* When Strict Mode is on, React will call constructor twice in development and then throw away one of the instances. This helps you notice the accidental side effects that need to be moved out of the constructor.
+
+
+
