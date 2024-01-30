@@ -1,3 +1,51 @@
+### Basics 
+
+* React is an open-source JavaScript library for building user interfaces. It was developed by Facebook and is widely used by developers to create dynamic and interactive web applications. React allows developers to efficiently build reusable UI components and manage the state of those components.
+
+* The main principle behind React is the concept of a virtual DOM (Document Object Model). React maintains a lightweight representation of the actual DOM in memory, known as the virtual DOM. When there are changes to the state of a component, React efficiently updates the virtual DOM and then performs a diffing algorithm to identify the minimal set of changes required to update the actual DOM. This approach results in faster and more efficient rendering of UI changes.
+
+* React promotes a component-based architecture, where the UI is broken down into reusable components. Each component encapsulates its own logic and state, making it easier to develop, test, and maintain. Components can be composed together to build complex UI structures.
+
+* React utilizes JSX (JavaScript XML), a syntax extension that allows developers to write HTML-like code directly within JavaScript. This combination of JavaScript and HTML-like syntax makes the code more expressive and readable.
+
+* React is often used in conjunction with other libraries or frameworks such as Redux for state management, React Router for routing, and Axios for making HTTP requests. It is also commonly used in combination with tools like Babel and Webpack for transpiling and bundling the code.
+
+### features
+
+* **Component-Based Architecture**: React encourages a modular approach to building UIs through its component-based architecture. Components are self-contained, reusable pieces of code that encapsulate their own logic, state, and rendering. This promotes code reusability, separation of concerns, and a structured approach to building complex UIs.
+
+* **Virtual DOM**: React utilizes a virtual representation of the actual DOM called the Virtual DOM. The Virtual DOM is a lightweight copy of the real DOM tree. React efficiently updates and re-renders the Virtual DOM based on changes in the component's state. It then performs a diffing algorithm to identify the minimal set of changes needed to update the actual DOM, resulting in optimized rendering and improved performance.
+
+* **JSX**: JSX is a syntax extension for JavaScript that allows you to write HTML-like code directly within JavaScript. It provides a declarative and intuitive way to define the structure and appearance of components. JSX is compiled into regular JavaScript functions by tools like Babel, enabling React to render components to the Virtual DOM.
+
+* **Unidirectional Data Flow**: React follows a one-way data flow or unidirectional data flow. Data flows from parent components to child components as props. Child components cannot directly modify the data received from parents. Instead, they communicate with parents through callbacks to trigger state updates. This approach enhances predictability, debugging, and maintainability of the application.
+
+* **React Hooks**: Introduced in React 16.8, React Hooks provide a way to use state and other React features in functional components without writing class components. Hooks, such as useState and useEffect, allow developers to manage component state and handle side effects in a more concise and readable manner.
+
+* **Server-Side Rendering (SSR)**: React supports server-side rendering (SSR), enabling the rendering of React components on the server before sending them to the client. SSR enhances initial load time, improves SEO, and provides a better user experience.
+
+* **React Native**: React Native is a framework built upon React that enables developers to build native mobile applications using JavaScript. It allows for code sharing between web and mobile platforms, providing a cross-platform development experience.
+
+### JSX
+
+1. JSX stands for JavaScript XML.
+1. JSX allows us to write HTML in React.
+1. JSX makes it easier to write and add HTML in React.
+1. JSX allows us to write HTML elements in JavaScript and place them in the DOM without any createElement() and/or appendChild() methods.
+1. JSX converts HTML tags into react elements.
+
+It is an extension of JavaScript syntax that allows you to write HTML-like code directly within JavaScript. JSX provides a declarative way to define the structure and appearance of components in React.
+
+JSX looks similar to HTML, but it is not valid HTML. It is a syntax extension that gets transformed into regular JavaScript function calls by tools like Babel. Here are some key points about JSX:
+
+Without JSX
+
+```javascript
+const myElement = React.createElement('h1', {}, 'I do not use JSX!');
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(myElement);
+```
 
 ### Difference between State and props
 
@@ -58,19 +106,3 @@ A JavaScript build toolchain typically consists of:
 1. A compiler such as [Babel](https://babeljs.io/). It lets you write modern JavaScript code that still works in older browsers.
 1. Hooks
 
-### JSX
-
-1. JSX stands for JavaScript XML.
-1. JSX allows us to write HTML in React.
-1. JSX makes it easier to write and add HTML in React.
-1. JSX allows us to write HTML elements in JavaScript and place them in the DOM without any createElement() and/or appendChild() methods.
-1. JSX converts HTML tags into react elements.
-
-Without JSX
-
-```javascript
-const myElement = React.createElement('h1', {}, 'I do not use JSX!');
-
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(myElement);
-```
