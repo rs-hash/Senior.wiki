@@ -3,6 +3,7 @@
 1. [React Concepts](https://github.com/ramyaselvaraj817/Senior/wiki/React-Concepts)
 1. [React Class Components](https://github.com/ramyaselvaraj817/Senior/wiki/React-Class-Components)
 1. [React Hooks](https://github.com/ramyaselvaraj817/Senior/wiki/React-Hooks)
+1. [Hooks-Code-examples](https://github.com/ramyaselvaraj817/Senior/wiki/Hooks-Code-examples)
 1. [React Components](https://github.com/ramyaselvaraj817/Senior/wiki/React-Components)
 1. [React Coding](https://github.com/ramyaselvaraj817/Senior/wiki/React-coding)
 1. [React Design Patterns](https://github.com/ramyaselvaraj817/Senior/wiki/React-Design-Patterns)
@@ -13,19 +14,7 @@
 1. [Redux](https://github.com/ramyaselvaraj817/Senior/wiki/Redux)
 1. [React Q/A](https://github.com/ramyaselvaraj817/Senior/wiki/React-Q-A)
 1. [React Native](https://github.com/ramyaselvaraj817/Senior/wiki/React-Native)
-> useState
 
-> useEffect ( significance of dependency array eg. what happens when its empty, when it has some value, when its not there)
-
-> useContext
-
-> useReducer
-
-> useMemo
-
-> useCallback
-
-> useRef
 
 * Custom Hooks
 >    when to use it?
