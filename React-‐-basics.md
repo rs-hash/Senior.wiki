@@ -24,6 +24,8 @@
 
 * **React Native**: React Native is a framework built upon React that enables developers to build native mobile applications using JavaScript. It allows for code sharing between web and mobile platforms, providing a cross-platform development experience.
 
+* **Knowing the importance of key prop:** The key prop is essential when rendering dynamic lists of components. It helps React identify which items have changed, been added, or removed. The key prop should be unique and stable across re-renders.
+
 ### JSX
 
 1. JSX stands for JavaScript XML.
