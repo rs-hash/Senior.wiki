@@ -4,6 +4,7 @@
 1. [React Class Components](https://github.com/ramyaselvaraj817/Senior/wiki/React-Class-Components)
 1. [React Hooks](https://github.com/ramyaselvaraj817/Senior/wiki/React-Hooks)
 1. [Hooks-Code-examples](https://github.com/ramyaselvaraj817/Senior/wiki/Hooks-Code-examples)
+1. [Custom-Hooks](https://github.com/ramyaselvaraj817/Learning/wiki/Custom-Hooks)
 1. [React Components](https://github.com/ramyaselvaraj817/Senior/wiki/React-Components)
 1. [React Coding](https://github.com/ramyaselvaraj817/Senior/wiki/React-coding)
 1. [React Design Patterns](https://github.com/ramyaselvaraj817/Senior/wiki/React-Design-Patterns)
