@@ -26,6 +26,10 @@
 
 * **Knowing the importance of key prop:** The key prop is essential when rendering dynamic lists of components. It helps React identify which items have changed, been added, or removed. The key prop should be unique and stable across re-renders.
 
+* **Difference between Unidirectional data flow and bidirectional data flow:** Unidirectional data flow is the pattern in which data flows in a single direction from parent components to child components, promoting a more predictable and maintainable codebase. Bidirectional data flow allows data to flow both from parent to child and from child to parent, which can lead to more complex and harder-to-maintain code.
+
+* **Accessing DOM elements in React:** React provides a mechanism called "refs" to access DOM elements directly. It should be used sparingly, as React's declarative nature encourages manipulating the UI through state and props rather than direct DOM manipulation.
+
 ### JSX
 
 1. JSX stands for JavaScript XML.
