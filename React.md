@@ -9,7 +9,7 @@
 1. [React Router](https://github.com/ramyaselvaraj817/Senior/wiki/React-Router)
 1. [React Testing](https://github.com/ramyaselvaraj817/Senior/wiki/React-Testing)
 1. [Redux](https://github.com/ramyaselvaraj817/Senior/wiki/Redux)
-1. [React Components](https://github.com/ramyaselvaraj817/Senior/wiki/React-Components)
+1. [React-Components](https://github.com/ramyaselvaraj817/Learning/wiki/React-Components)
 1. [React-Coding-General](https://github.com/ramyaselvaraj817/Learning/wiki/React-Coding)
 1. [React Design Patterns](https://github.com/ramyaselvaraj817/Senior/wiki/React-Design-Patterns)
 1. [React State Management](https://github.com/ramyaselvaraj817/Senior/wiki/React-State-Management)
