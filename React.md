@@ -11,7 +11,7 @@
 1. [Redux](https://github.com/ramyaselvaraj817/Senior/wiki/Redux)
 1. [React-Components](https://github.com/ramyaselvaraj817/Learning/wiki/React-Components)
 1. [React-Coding-General](https://github.com/ramyaselvaraj817/Learning/wiki/React-Coding)
-1. [React Design Patterns](https://github.com/ramyaselvaraj817/Senior/wiki/React-Design-Patterns)
+1. [React Design Patterns](https://github.com/ramyaselvaraj817/Learning/wiki/React-Design-Patterns)
 1. [React State Management](https://github.com/ramyaselvaraj817/Senior/wiki/React-State-Management)
 1. [React Performance](https://github.com/ramyaselvaraj817/Senior/wiki/React-Performance)
 1. [React Q/A](https://github.com/ramyaselvaraj817/Senior/wiki/React-Q-A)
