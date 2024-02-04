@@ -1,6 +1,6 @@
 1. [React Basics](https://github.com/ramyaselvaraj817/Senior/wiki/React-%E2%80%90-basics)
 1. [How React works](https://github.com/ramyaselvaraj817/Senior/wiki/How-React-works)
-1. [React Concepts](https://github.com/ramyaselvaraj817/Senior/wiki/React-Concepts)
+1. [React-New-stuffs](https://github.com/ramyaselvaraj817/Senior/wiki/React-New-stuffs)
 1. [React Class Components](https://github.com/ramyaselvaraj817/Senior/wiki/React-Class-Components)
 1. [React Hooks](https://github.com/ramyaselvaraj817/Senior/wiki/React-Hooks)
 1. [Hooks-Code-examples](https://github.com/ramyaselvaraj817/Senior/wiki/Hooks-Code-examples)
