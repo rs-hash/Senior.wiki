@@ -13,4 +13,5 @@
 * [JAVASCRIPT](https://github.com/ramyaselvaraj817/Senior/wiki/JAVASCRIPT)
 * [FRONT END ARCHITECTURE](https://github.com/ramyaselvaraj817/Senior/wiki/MICRO-FRONT-END-&-MONOLITHIC-ARCHITECTURE)
 * [TOOLS ](https://github.com/ramyaselvaraj817/Senior/wiki/Tools-to-know)
+* [Short-Q-A](https://github.com/ramyaselvaraj817/Senior/wiki/Short-Q-A)
 
