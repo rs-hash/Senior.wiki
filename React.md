@@ -17,7 +17,6 @@
 1. [React Performance](https://github.com/ramyaselvaraj817/Learning/wiki/React-Performance-Optimization)
 1. [React Q/A](https://github.com/ramyaselvaraj817/Learning/wiki/React-questions-and-answers)
 1. [React Native](https://github.com/ramyaselvaraj817/Senior/wiki/React-Native)
-1. [React-Short-Q-A](https://github.com/ramyaselvaraj817/Senior/wiki/React-Short-Q-A)
 
 
 * Custom Hooks
