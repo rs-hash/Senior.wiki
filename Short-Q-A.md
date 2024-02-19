@@ -1,6 +1,6 @@
 ## React
 ## Javascript
-**1.common function to implement both sum(1,2) and sum(1)(2)**
+### 1.common function to implement both sum(1,2) and sum(1)(2)
 
 ```javascript
 function sum(a, b) {
@@ -13,7 +13,7 @@ function sum(a, b) {
 }
 
 ```
-**2. Currying - getSum(5)(4)(3)(2)(1)**
+### **2. Currying - getSum(5)(4)(3)(2)(1)**
 
 ```javascript
 
@@ -21,7 +21,7 @@ const getSum = (a) => (b) => (c) => (d) => (e) => a + b + c + d + e
 
 ```
 
-**3. Find output**
+### **3. Find output**
 
 ```javascript
 typeof(5+"5"-5) = number
@@ -33,7 +33,7 @@ typeof(5+"5"-5) = number
 typeof(50) = number
 ```
  
-**4. setTimeout & setInterval**
+### **4. setTimeout & setInterval**
 
 ```javascript
 
@@ -66,7 +66,7 @@ setTimeout(() => alert("World"));
 alert("Hello"); // Hello World
 ```
 
-**5. HTTP Methods**
+### **5. HTTP Methods**
 
 **GET - is used to request data from a specified resource.**
 
@@ -202,7 +202,7 @@ Access-Control-Allow-Headers: Content-Type
 
  It performs a message loop-back test along the path to the target resource, providing a useful debugging mechanism.
 
-**6. HTTP Status codes**
+### **6. HTTP Status codes**
 
 1. 1xx informational
 1. 2xx success
@@ -228,7 +228,7 @@ Access-Control-Allow-Headers: Content-Type
 * 503 (Service Unavailable): I'm not able to respond to requests right now.
 * 504 Gateway Timeout
 
-**7. var, let, const**
+### **7. var, let, const**
 
 * `var` is function-scoped and hoisted, `let` and `const` are block scoped and not hoisted as `var`
 * `const` variables cannot be reassigned after initialization
@@ -252,7 +252,7 @@ Access-Control-Allow-Headers: Content-Type
    - if the value of const is Object or Array, elements can be modified but the variable cannot be reassigned
 
 
-**8. Hoisting**
+### **8. Hoisting**
 
 
 Hoisting is a JavaScript mechanism where variables and function declarations are moved to the top of their containing scope during the compilation phase, before the code is executed. This means that regardless of where variables and function declarations are declared within their scope, they are treated as if they were declared at the top of the scope.
@@ -276,5 +276,65 @@ This means that functions declared with function keyword can be called before th
 
 However, it's important to note that hoisting applies only to function declarations and variable declarations using var, not let or const. Variables declared with let or const are hoisted to the top of their block scope, but they are not initialized until the actual declaration is encountered during runtime. This is known as the "temporal dead zone" and can lead to ReferenceErrors if accessed before initialization.
 
-**9. How Javascript works in browser**
+### **9. How Javascript works in browser**
 
+**1. JavaScript Runtime:**
+
+* JavaScript is single-threaded, meaning it can only execute one piece of code at a time.
+* The JavaScript runtime environment consists of several components, including the call stack, heap, event loop, microtask queue, and callback queue.
+
+**2. Call Stack:**
+
+* The call stack is a data structure that keeps track of function calls and their execution context.
+* When a function is called, its execution context is pushed onto the call stack. When the function completes, its execution context is popped off the stack.
+
+**3. Heap:**
+
+The heap is a region of memory where objects are stored. It is used to allocate memory for variables, objects, and other data structures.
+
+**4. Event Loop:**
+
+* The event loop is responsible for handling asynchronous operations and scheduling tasks for execution.
+* The event loop is a mechanism that continuously checks the call stack and various task queues to determine which tasks need to be executed.
+
+**5. Microtask Queue:**
+
+* The microtask queue holds tasks that need to be executed as soon as possible, typically after the current synchronous code but before the next frame of rendering.
+* Microtasks include promise handlers (.then, .catch, .finally) and other similar asynchronous tasks.
+* Microtasks are prioritized over tasks in the callback queue and are executed before the event loop moves on to process tasks in the callback queue.
+
+**6. Callback Queue (Task Queue):**
+
+* The callback queue (also known as the task queue or macrotask queue) holds tasks that need to be executed asynchronously after the current synchronous code has finished executing.
+* Tasks in the callback queue include events like DOM manipulation, HTTP requests, I/O operations, and timeouts scheduled using setTimeout and setInterval.
+* When the call stack is empty, the event loop checks the callback queue for pending tasks. If there are tasks in the callback queue, the event loop moves them to the call stack for execution.
+
+**7. Concurrency Model:**
+
+* JavaScript's concurrency model is based on the event loop.
+* When the call stack is empty, the event loop first checks the microtask queue.
+* If the microtask queue is not empty, the event loop moves microtasks to the call stack for execution.
+* After executing all microtasks, the event loop checks the callback queue and moves tasks to the call stack for execution.
+
+**8.Non-Blocking I/O:**
+
+JavaScript is non-blocking, meaning that it can perform other tasks while waiting for asynchronous operations to complete.
+This allows JavaScript to handle I/O operations efficiently without blocking the main thread.
+
+**9.Example:**
+
+Consider an example where you have synchronous code, asynchronous API calls, and promise handlers:
+
+```jsx
+
+console.log('Start');
+fetch('https://api.example.com/data')
+  .then(response => response.json())
+  .then(data => console.log(data))
+  .catch(error => console.error('Error:', error));
+console.log('End');
+
+```
+In this example, 'Start' and 'End' are logged immediately because fetch is asynchronous.
+When the HTTP request completes, its promise settles, and its .then handler is added to the microtask queue.
+After the synchronous code completes, the event loop moves the promise's .then handler from the microtask queue to the call stack for execution.
