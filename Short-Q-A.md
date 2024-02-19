@@ -338,3 +338,38 @@ console.log('End');
 In this example, 'Start' and 'End' are logged immediately because fetch is asynchronous.
 When the HTTP request completes, its promise settles, and its .then handler is added to the microtask queue.
 After the synchronous code completes, the event loop moves the promise's .then handler from the microtask queue to the call stack for execution.
+
+### 10. Synchronous vs Asynchronous
+
+**Synchronous Tasks:**
+
+* Synchronous tasks are executed sequentially, one after another, in the order they appear in the code.
+* When a synchronous task is executed, it blocks the execution of subsequent code until it completes.
+
+Example:
+```jsx
+
+console.log('First');
+console.log('Second');
+console.log('Third');
+```
+In this example, 'First', 'Second', and 'Third' will be logged to the console in sequential order.
+
+
+**Asynchronous Tasks:**
+
+* Asynchronous tasks are executed independently of the main program flow and don't block subsequent code execution.
+* Asynchronous tasks are typically used for operations that take some time to complete, such as fetching data from an external server, reading files from disk, or waiting for user input.
+* Asynchronous tasks allow the program to continue executing other code while waiting for the asynchronous operation to complete.
+* Examples of asynchronous tasks include using promises, callbacks, async/await, setTimeout, setInterval, and DOM events like click, fetch, and XMLHttpRequest.
+
+Example:
+
+```jsx
+console.log('First');
+setTimeout(() => {
+    console.log('Second');
+}, 1000);
+console.log('Third');
+```
+In this example, 'First' and 'Third' will be logged immediately, while 'Second' will be logged after a delay of 1000 milliseconds.
