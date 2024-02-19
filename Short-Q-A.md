@@ -373,3 +373,161 @@ setTimeout(() => {
 console.log('Third');
 ```
 In this example, 'First' and 'Third' will be logged immediately, while 'Second' will be logged after a delay of 1000 milliseconds.
+
+### 11. Make Asynchronous execute in synchronous
+
+To make an asynchronous task behave synchronously in JavaScript, you can use async/await syntax. This allows you to write asynchronous code in a more synchronous-looking manner.
+
+```jsx
+async function fetchData() {
+    try {
+        const response = await fetch('https://api.example.com/data');
+        const data = await response.json();
+        console.log(data);
+    } catch (error) {
+        console.error('Error:', error);
+    }
+}
+
+fetchData();
+
+```
+
+### 12. Closure
+
+* A closure in JavaScript is a feature that allows a function to access and remember its lexical scope, even when that function is executed outside of that lexical scope.
+* In simpler terms, a closure allows a function to retain access to variables from its outer scope even after the outer scope has finished executing.
+
+```jsx
+const outerFunction = () => {
+    let outerVariable = 'I am from outerFunction';
+    
+    const innerFunction = () => {
+        console.log(outerVariable); // Accessing outerVariable from the outer scope
+    }
+    
+    return innerFunction; // Returning innerFunction, creating a closure
+}
+
+const closure = outerFunction(); // Invoking outerFunction, and storing the returned innerFunction
+
+closure(); // Invoking the innerFunction stored in the closure
+
+
+```
+
+### 13. Uses of Closure
+
+* Encapsulation and Data Privacy
+* Module Pattern
+* Memoization
+* Currying and Partial Application
+
+**1. Encapsulation and Data Privacy:**
+
+* Closures can be used to create private variables and methods within a function scope, hiding them from the global scope.
+* This promotes data privacy and encapsulation, preventing unintended access or modification of variables from outside the function scope.
+
+```jsx
+const createCounter = () => {
+    let count = 0; // Private variable
+
+    return {
+        increment() {
+            count++;
+            console.log(count);
+        },
+        reset() {
+            count = 0;
+            console.log(count);
+        }
+    };
+};
+
+const counter = createCounter();
+counter.increment(); // Output: 1
+counter.increment(); // Output: 2
+counter.reset();     // Output: 0
+
+```
+
+**2. Module Pattern:**
+
+* Closures are often used to implement the module pattern, allowing you to create modules with private state and expose only the necessary functionality through a public interface.
+* Modules help organize code into smaller, more manageable pieces and prevent namespace pollution.
+
+```jsx
+const calculator = (() => {
+    // Private variable
+    let result = 0;
+
+    // Private function
+    const add = (num) => {
+        result += num;
+    };
+
+    // Public interface
+    return {
+        add(num) {
+            add(num);
+        },
+        getResult() {
+            return result;
+        }
+    };
+})();
+
+calculator.add(5);
+calculator.add(10);
+console.log(calculator.getResult()); // Output: 15
+
+```
+
+**3.Memoization:**
+
+* Closures can be used for memoization, a technique used to cache the results of expensive function calls to improve performance by avoiding redundant computations.
+* By storing the results of previous function calls in a closure, subsequent calls with the same input can return the cached result instead of recomputing it.
+
+```jsx
+const memoize = (func) => {
+    const cache = {};
+
+    return (...args) => {
+        const key = JSON.stringify(args);
+        if (!(key in cache)) {
+            cache[key] = func(...args);
+        }
+        return cache[key];
+    };
+};
+
+const memoizedAdd = memoize((x, y) => {
+    console.log('Executing expensive operation...');
+    return x + y;
+});
+
+console.log(memoizedAdd(2, 3)); // Output: Executing expensive operation... 5
+console.log(memoizedAdd(2, 3)); // Output: 5 (result fetched from cache)
+
+
+```
+
+**4.Currying and Partial Application:**
+
+* Closures enable currying and partial application, techniques used to transform a function that takes multiple arguments into a series of functions, each taking a single argument.
+* This allows for more flexible and reusable code by creating specialized versions of functions with preset arguments.
+
+```jsx
+const multiply = (x) => {
+    return (y) => {
+        return x * y;
+    };
+};
+
+const double = multiply(2);
+console.log(double(5)); // Output: 10
+
+const triple = multiply(3);
+console.log(triple(5)); // Output: 15
+
+```
