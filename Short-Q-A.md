@@ -531,3 +531,49 @@ const triple = multiply(3);
 console.log(triple(5)); // Output: 15
 
 ```
+
+### 14. Currying and partial application
+
+Currying and partial application are functional programming techniques used to transform a function that takes multiple arguments into a series of functions, each taking a single argument. Both techniques facilitate code reuse, composition, and flexibility.
+
+**Currying:**
+
+* Currying is the process of converting a function with multiple arguments into a sequence of unary (single-argument) functions.
+* Each unary function takes one argument and returns another function that takes the next argument until all arguments have been provided, and then the final result is returned.
+* Currying enables partial application and allows for more flexible function composition.
+
+Example:
+
+```jsx
+// Original function
+const add = (x, y) => x + y;
+
+// Curried version
+const curriedAdd = (x) => (y) => x + y;
+
+const addTwo = curriedAdd(2); // Returns a function that adds 2 to its argument
+console.log(addTwo(3)); // Output: 5
+```
+**Partial Application:**
+
+* Partial application is the process of fixing a number of arguments to a function, producing a new function with fewer arguments.
+* The new function can be invoked later with the remaining arguments.
+* Partial application allows for creating specialized versions of functions with preset arguments, promoting code reuse and flexibility.
+
+Example:
+
+```jsx
+// Original function
+const greet = (greeting, name) => `${greeting}, ${name}!`;
+
+// Partial application
+const greetHello = greet.bind(null, 'Hello'); // Fix the first argument as 'Hello'
+
+console.log(greetHello('Alice')); // Output: Hello, Alice!
+console.log(greetHello('Bob'));   // Output: Hello, Bob!
+```
+Uses of Currying and Partial Application:
+
+**Modularization**: Currying and partial application allow for breaking down complex functions into smaller, reusable units.
+**Code Flexibility**: They enable creating specialized versions of functions with preset arguments, promoting code flexibility and reusability.
+**Functional Composition**: Currying and partial application facilitate functional composition by allowing functions to be composed together more easily.
