@@ -251,5 +251,31 @@ Access-Control-Allow-Headers: Content-Type
    - they must be initialized during declaration
    - if the value of const is Object or Array, elements can be modified but the variable cannot be reassigned
 
-8. 
+8. Hoisting 
+
+Hoisting is a JavaScript mechanism where variables and function declarations are moved to the top of their containing scope during the compilation phase, before the code is executed. This means that regardless of where variables and function declarations are declared within their scope, they are treated as if they were declared at the top of the scope.
+
+There are two main types of hoisting:
+
+Variable Hoisting:
+
+When variables declared with var are hoisted, only the variable declaration (not the initialization) is hoisted to the top of the scope.
+This means that the variable is accessible (but undefined) from the start of the scope until the actual declaration is reached during runtime.
+Example:
+javascript
+Copy code
+console.log(x); // Output: undefined
+var x = 10;
+Function Hoisting:
+
+Function declarations are hoisted in their entirety, including both the declaration and the function body.
+This means that functions declared with function keyword can be called before their actual declaration in the code.
+Example:
+javascript
+Copy code
+example(); // This works
+function example() {
+    console.log('Function hoisting');
+}
+However, it's important to note that hoisting applies only to function declarations and variable declarations using var, not let or const. Variables declared with let or const are hoisted to the top of their block scope, but they are not initialized until the actual declaration is encountered during runtime. This is known as the "temporal dead zone" and can lead to ReferenceErrors if accessed before initialization.
 
