@@ -638,6 +638,14 @@ fetchData()
 
 ### 16. Handle multiple promises
 
+1. Promise.all() - is a method that takes an iterable of promises as input and returns a single Promise that resolves when all of the input promises have resolved, or rejects with the reason of the first promise that rejects.
+
+2. Promise.allSettled() - is a method that takes an iterable of promises as input and returns a single Promise that resolves after all of the input promises have either fulfilled or rejected.
+
+3. Promise.race() - is a method that takes an iterable of promises as input and returns a single Promise that resolves or rejects as soon as one of the input promises resolves or rejects.
+
+4. Promise.any() -  is a method that takes an iterable of promises as input and returns a single Promise that resolves as soon as one of the input promises fulfills, or rejects if all of the input promises reject.
+
 **1. Promise.all()**
 
 * This method takes an array of promises and returns a single promise. 
