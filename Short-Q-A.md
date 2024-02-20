@@ -577,3 +577,222 @@ Uses of Currying and Partial Application:
 **Modularization**: Currying and partial application allow for breaking down complex functions into smaller, reusable units.
 **Code Flexibility**: They enable creating specialized versions of functions with preset arguments, promoting code flexibility and reusability.
 **Functional Composition**: Currying and partial application facilitate functional composition by allowing functions to be composed together more easily.
+
+### 15. Promises
+
+Promises in JavaScript are objects used to represent the eventual completion (or failure) of an asynchronous operation and its resulting value. They allow you to write asynchronous code in a more readable and manageable way, especially when dealing with multiple asynchronous tasks or chaining asynchronous operations.
+
+A promise can be in one of three states:
+
+Pending: Initial state, neither fulfilled nor rejected.
+Fulfilled (Resolved): The operation completed successfully, and the promise has a value.
+Rejected: The operation failed, and the promise has a reason for failure.
+
+Here's an example of how promises work in JavaScript:
+
+```jsx
+// Example asynchronous function that returns a promise
+const fetchData = () => {
+    // Simulating an asynchronous operation (e.g., fetching data from an API)
+    return new Promise((resolve, reject) => {
+        // Simulating a delay with setTimeout
+        setTimeout(() => {
+            // Resolve the promise with some data
+            resolve('Data fetched successfully');
+            // Uncomment the line below to simulate a rejection
+            // reject('Error fetching data');
+        }, 2000); // Simulate a delay of 2 seconds
+    });
+};
+
+// Using the promise
+console.log('Fetching data...');
+fetchData()
+    .then(data => {
+        console.log('Success:', data); // Output: Success: Data fetched successfully
+    })
+    .catch(error => {
+        console.error('Error:', error); // Output: Error: Error fetching data
+    });
+
+```
+
+**Chaining Promises**
+
+Promises can be chained together using then method. Each then method returns a new promise, allowing you to chain multiple asynchronous operations in a sequential manner.
+
+```jsx
+fetchData()
+    .then(data => {
+        console.log('Step 1:', data);
+        return fetchData(); // Chain another asynchronous operation
+    })
+    .then(data => {
+        console.log('Step 2:', data);
+        // Perform more operations or return another promise
+    })
+    .catch(error => {
+        console.error('Error:', error);
+    });
+```
+
+### 16. Handle multiple promises
+
+**1. Promise.all()**
+
+* This method takes an array of promises and returns a single promise. 
+* The returned promise fulfills when all the input promises have fulfilled, or rejects with the reason of the first promise that rejects.
+* ALL PROMISES MUST BE RESOLVED FOR IT TO RETURN A RESPONSE
+
+```jsx
+
+const promise1 = new Promise((resolve) =>
+  setTimeout(() => resolve("Promise 1 resolved"), 1000)
+);
+const promise2 = new Promise((resolve) =>
+  setTimeout(() => resolve("Promise 2 resolved"), 500)
+);
+const promise3 = new Promise((resolve) =>
+  setTimeout(() => resolve("Promise 3 resolved"), 800)
+);
+
+const promisesArray = [promise1, promise2, promise3];
+
+Promise.all(promisesArray)
+  .then((results) => {
+    console.log("All promises resolved:", results);
+  })
+  .catch((error) => {
+    console.error("At least one promise rejected:", error);
+  });
+
+
+```
+
+OUTPUT
+
+```jsx
+All promises resolved: [ 'Promise 1 resolved', 'Promise 2 resolved', 'Promise 3 resolved' ]
+```
+If promise3 fails
+
+```jsx
+At least one promise rejected: Promise 3 rejected
+```
+
+**2. Promise.allSettled()**
+* The Promise.allSettled method is used to handle multiple promises concurrently, just like Promise.all, but it waits for all the promises to settle (either resolve or reject) before proceeding. 
+* It returns an array of objects representing the outcomes of the input promises, including their values or reasons for rejection.
+* Promise.allSettled() always returns array of objects with status key which denotes fulfilled or rejected.
+* If a promise is fulfilled then you can get response with value key and if the promise is rejected then you can find the reason in reason key.
+
+```jsx
+const promisesArray = [promise1, promise2, promise3];
+
+Promise.allSettled(promisesArray).then((results) => {
+  console.log("All promises settled:", results);
+});
+```
+OUTPUT
+```jsx
+
+// SUCCESS
+[
+  { status: 'fulfilled', value: 'Promise 1 resolved' },
+  { status: 'fulfilled', value: 'Promise 2 resolved' },
+  { status: 'fulfilled', value: 'Promise 3 resolved' }
+]
+
+// Promise2 rejected
+[
+  { status: 'fulfilled', value: 'Promise 1 resolved' },
+  { status: 'rejected', reason: 'Promise 2 resolved' },
+  { status: 'fulfilled', value: 'Promise 3 resolved' }
+]
+```
+
+The Promise.all and Promise.allSettled methods are both used to work with multiple promises, but they have different behaviors when it comes to handling resolved and rejected promises. Here are the key differences between the two methods:
+
+**Handling Rejected Promises:**
+
+Promise.all: 
+If any of the input promises is rejected, the entire returned promise will immediately reject with the reason of the first rejected promise. The resolution of Promise.all depends on all promises being fulfilled successfully.
+
+Promise.allSettled: 
+The returned promise always resolves, regardless of whether individual promises were fulfilled or rejected. The result is an array of objects representing the outcomes of all input promises, including both fulfilled and rejected ones.
+
+**3. Promise.race()**
+
+* As the name suggests, race returns first promise with shortest delay whether it is resolved or rejected.
+
+* For example if there are 5 promises which returns result like this:
+Promise 1 ==> 1 second (rejected)
+Promise 2 ==> 2 seconds (rejected)
+Promise 3 ==> 3 seconds (resolved)
+Promise 4 ==> 4 seconds (resolved)
+Promise 5 ==> 5 seconds (resolved)
+
+* So, it will return us Promise 1 because it was the first one being returned.
+
+* The Promise.race method in JavaScript is used to handle multiple promises concurrently, but it resolves or rejects as soon as the first promise in the input array settles, either by resolving or rejecting.
+* This can be useful when you're interested in the result of the first promise to complete, regardless of whether it's a success or failure.
+
+```jsx
+Promise.race(promisesArray)
+  .then((results) => {
+    console.log("First promise resolved:", results);
+  })
+  .catch((error) => {
+    console.error("At least one promise rejected:", error);
+  });
+
+// Result
+
+First promise resolved: Promise 2 resolved
+
+// If Rejected
+
+At least one promise rejected: Promise 2 rejected
+```
+
+**4. Promise.any()**
+
+It is somewhat similar to race method but with few minor differences:
+
+**It will return with first resolved promise.**
+
+For example if there are 5 promises which returns result like this:
+```jsx
+Promise 1 ==> 1 second (rejected)
+Promise 2 ==> 2 seconds (rejected)
+Promise 3 ==> 3 seconds (resolved)
+Promise 4 ==> 4 seconds (resolved)
+Promise 5 ==> 5 seconds (resolved)
+
+So, it will return us Promise 3 because it was the first one being resolved.
+
+First promise resolved: Promise 3 resolved
+```
+If all promises are rejected, it will give you an aggregated error.
+For example if there are 5 promises which returns result like this:
+
+```jsx
+Promise 1 ==> 1 second (rejected)
+Promise 2 ==> 2 seconds (rejected)
+Promise 3 ==> 3 seconds (rejected)
+Promise 4 ==> 4 seconds (rejected)
+Promise 5 ==> 5 seconds (rejected)
+
+So, now it will return an aggregated result like this:
+[AggregateError: All promises were rejected]
+```
+
+**Differences**
+
+Rejection Handling:
+Promise.race: If the promise that settles first is rejected, the returned promise will also reject with the same rejection reason.
+Promise.any: If all input promises reject, the returned promise will reject with an aggregated error containing the reasons of all rejected promises. It only resolves if at least one promise resolves.
+
+Use Cases:
+Promise.race: Useful when you want to implement scenarios like a timeout mechanism where you want to respond to the first promise to complete, regardless of whether it succeeds or fails.
+Promise.any: Useful when you want to handle the case where at least one promise out of multiple promises succeeds, and you're interested in the result of the first resolving promise.
