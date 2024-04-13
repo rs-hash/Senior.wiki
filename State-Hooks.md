@@ -19,9 +19,29 @@ useState returns an array with exactly two values:
   ...form,
   firstName: 'Taylor'
 });`
-1. 
+1. Avoiding recreating the initial state- `const [todos, setTodos] = useState(createInitialTodos());`
+1. Although the result of createInitialTodos() is only used for the initial render, you’re still calling this function on every render. This can be wasteful if it’s creating large arrays or performing expensive calculations.
+To solve this, you may pass it as an initializer function to useState instead: `const [todos, setTodos] = useState(createInitialTodos);`
+1. You can reset a component’s state by passing a different key to a component.When the key changes, React re-creates the Form component (and all of its children) from scratch, so its state gets reset.
+1.  you might want to change a state variable when a prop changes - use `useMemo`, other states, props if possible, pass a key to your component, If it doesn't apply - use the pattern
+```jsx
+export default function CountLabel({ count }) {
+  const [prevCount, setPrevCount] = useState(count);
+  const [trend, setTrend] = useState(null);
+  if (prevCount !== count) {
+    setPrevCount(count);
+    setTrend(count > prevCount ? 'increasing' : 'decreasing');
+  }
+  return (
+    <>
+      <h1>{count}</h1>
+      {trend && <p>The count is {trend}</p>}
+    </>
+  );
+}
 
-1.  If you call the following, it will only update to 43, not 45
+```
+11.  If you call the following, it will only update to 43, not 45
  ```jsx
   setAge(age + 1); // setAge(42 + 1)
   setAge(age + 1); // setAge(42 + 1)
