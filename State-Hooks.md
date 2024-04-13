@@ -1,4 +1,4 @@
-### useState
+## 1. useState
 useState is a React Hook that lets you add a [state variable](https://react.dev/learn/state-a-components-memory) to your component.
 ```jsx
 const [state, setState] = useState(initialState)
@@ -197,5 +197,56 @@ export default function Form() {
     </>
   );
 }
+
+```
+
+## 2. useReducer
+
+useReducer is a React Hook that lets you add a [reducer](https://react.dev/learn/extracting-state-logic-into-a-reducer) to your component.
+
+```jsx
+const [state, dispatch] = useReducer(reducer, initialArg, init?)
+
+
+import { useReducer } from 'react';
+
+function reducer(state, action) {
+  // ...
+}
+
+function MyComponent() {
+  const [state, dispatch] = useReducer(reducer, { age: 42 });
+  // ...
+```
+### Parameters 
+
+**1. reducer**
+
+The reducer function that specifies how the state gets updated. It must be pure, should take the state and action as arguments, and should return the next state. State and action can be of any types.
+
+**2. initialArg**
+
+The value from which the initial state is calculated. It can be a value of any type. How the initial state is calculated from it depends on the next init argument.
+
+**3. optional init**
+
+The initializer function that should return the initial state. If it’s not specified, the initial state is set to initialArg. Otherwise, the initial state is set to the result of calling init(initialArg).
+
+### Returns 
+useReducer returns an array with exactly two values:
+
+* The current state. During the first render, it’s set to init(initialArg) or initialArg (if there’s no init).
+* The [dispatch function](https://react.dev/reference/react/useReducer#dispatch) that lets you update the state to a different value and trigger a re-render.
+
+**dispatch function**
+
+The dispatch function returned by useReducer lets you update the state to a different value and trigger a re-render. You need to pass the action as the only argument to the dispatch function:
+
+```jsx
+const [state, dispatch] = useReducer(reducer, { age: 42 });
+
+function handleClick() {
+  dispatch({ type: 'incremented_age' });
+  // ...
 
 ```
