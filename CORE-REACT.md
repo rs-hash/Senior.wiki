@@ -2,7 +2,7 @@
 # HOOKS
 Hooks let you use different React features from your components. You can either use the built-in Hooks or combine them to build your own. This page lists all built-in Hooks in React.
 
-### State Hooks
+### [State Hooks](https://github.com/ramyaselvaraj817/Senior/wiki/State-Hooks)
 To add state to a component, use one of these Hooks:
 > * [useState](https://react.dev/reference/react/useState) declares a state variable that you can update directly.
 > * [useReducer](https://react.dev/reference/react/useReducer) declares a state variable with the update logic inside a [reducer function.](https://react.dev/learn/extracting-state-logic-into-a-reducer)
