@@ -250,3 +250,75 @@ function handleClick() {
   // ...
 
 ```
+
+### Caveats
+
+1. useReducer is very similar to [useState](https://react.dev/reference/react/useState), but it lets you move the state update logic from event handlers into a single function outside of your component
+1. In [Strict Mode](https://react.dev/reference/react/StrictMode), React will call your reducer and initializer functions twice. This shouldn’t break your code.This development-only behavior helps you [keep components pure.](https://react.dev/learn/keeping-components-pure) React uses the result of one of the calls, and ignores the result of the other call. As long as your component, initializer, and reducer functions are pure, this shouldn’t affect your logic
+1. Avoiding recreating the initial state 
+```jsx
+//avoid 
+ const [state, dispatch] = useReducer(reducer, createInitialState(username));
+
+// right way - This example passes the initializer function, so the createInitialState function only runs during initialization.
+// It does not run when component re-renders, such as when you type into the input.
+
+ const [state, dispatch] = useReducer(reducer, username, createInitialState);
+```
+
+
+### Code examples
+
+```jsx
+
+import { useReducer } from 'react';
+
+function reducer(state, action) {
+  switch (action.type) {
+    case 'incremented_age': {
+      return {
+        name: state.name,
+        age: state.age + 1
+      };
+    }
+    case 'changed_name': {
+      return {
+        name: action.nextName,
+        age: state.age
+      };
+    }
+  }
+  throw Error('Unknown action: ' + action.type);
+}
+
+const initialState = { name: 'Taylor', age: 42 };
+
+export default function Form() {
+  const [state, dispatch] = useReducer(reducer, initialState);
+
+  function handleButtonClick() {
+    dispatch({ type: 'incremented_age' });
+  }
+
+  function handleInputChange(e) {
+    dispatch({
+      type: 'changed_name',
+      nextName: e.target.value
+    }); 
+  }
+
+  return (
+    <>
+      <input
+        value={state.name}
+        onChange={handleInputChange}
+      />
+      <button onClick={handleButtonClick}>
+        Increment age
+      </button>
+      <p>Hello, {state.name}. You are {state.age}.</p>
+    </>
+  );
+}
+
+```
