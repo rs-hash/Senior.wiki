@@ -322,3 +322,22 @@ export default function Form() {
 }
 
 ```
+
+## Comparing useState & useReducer
+ 
+* Code size: Generally, with useState you have to write less code upfront. With useReducer, you have to write both a reducer function and dispatch actions. However, useReducer can help cut down on the code if many event handlers modify state in a similar way.
+
+* Readability: useState is very easy to read when the state updates are simple. When they get more complex, they can bloat your component’s code and make it difficult to scan. In this case, useReducer lets you cleanly separate the how of update logic from the what happened of event handlers.
+
+* Debugging: When you have a bug with useState, it can be difficult to tell where the state was set incorrectly, and why. With useReducer, you can add a console log into your reducer to see every state update, and why it happened (due to which action). If each action is correct, you’ll know that the mistake is in the reducer logic itself. However, you have to step through more code than with useState.
+
+* Testing: A reducer is a pure function that doesn’t depend on your component. This means that you can export and test it separately in isolation. While generally it’s best to test components in a more realistic environment, for complex state update logic it can be useful to assert that your reducer returns a particular state for a particular initial state and action.
+
+### To convert from useState to useReducer:
+* Dispatch actions from event handlers.
+* Write a reducer function that returns the next state for a given state and action.
+* Replace useState with useReducer.
+* Reducers require you to write a bit more code, but they help with debugging and testing.
+* Reducers must be pure.
+* Each action describes a single user interaction.
+* Use Immer if you want to write reducers in a mutating style.
