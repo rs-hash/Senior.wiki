@@ -12,7 +12,7 @@ To add state to a component, use one of these Hooks:
 
 > * [useContext](https://react.dev/reference/react/useContext) reads and subscribes to a context.
 
-### Ref Hooks 
+### [Ref-Hooks](https://github.com/ramyaselvaraj817/Senior/wiki/Ref-Hooks) 
 * Refs let a component [hold some information that isn’t used for rendering,](https://react.dev/learn/referencing-values-with-refs) like a DOM node or a timeout ID. Unlike with state, updating a ref does not re-render your component. Refs are an “escape hatch” from the React paradigm. They are useful when you need to work with non-React systems, such as the built-in browser APIs.
 
 > * [useRef](https://react.dev/reference/react/useRef) declares a ref. You can hold any value in it, but most often it’s used to hold a DOM node.
