@@ -71,3 +71,4 @@ function MessageComponent({ messagePromise }) {
 ## Other Core React Topics
 
 * [COMMON-REACT-CONCEPTS](https://github.com/ramyaselvaraj817/Senior/wiki/COMMON-REACT-CONCEPTS)
+* [React Code](https://github.com/ramyaselvaraj817/Senior/wiki/REACT-CODE-SAMPLES)
