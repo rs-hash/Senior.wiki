@@ -1,0 +1,127 @@
+### useState
+useState is a React Hook that lets you add a [state variable](https://react.dev/learn/state-a-components-memory) to your component.
+```jsx
+const [state, setState] = useState(initialState)
+```
+
+useState returns an array with exactly two values:
+
+* The current state. During the first render, it will match the initialState you have passed.
+* The [set function](https://react.dev/reference/react/useState#setstate) that lets you update the state to a different value and trigger a re-render.
+
+### Caveats
+1. useState is a Hook, so you can only call it at the top level of your component or your own Hooks. You can’t call it inside loops or conditions
+1. In Strict Mode, React will call your initializer function twice in order to [help you find accidental impurities.](https://react.dev/reference/react/useState#my-initializer-or-updater-function-runs-twice) This is development-only behavior and does not affect production.
+1. The set function only updates the state variable for the next render. If you read the state variable after calling the set function, [you will still get the old value](https://react.dev/reference/react/useState#ive-updated-the-state-but-logging-gives-me-the-old-value) that was on the screen before your call.
+1. React [batches state updates.](https://react.dev/learn/queueing-a-series-of-state-updates) It updates the screen after all the event handlers have run and have called their set functions. This prevents multiple re-renders during a single event. In the rare case that you need to force React to update the screen earlier, for example to access the DOM, you can use [flushSync.](https://react.dev/reference/react-dom/flushSync)
+1. While updating objects & arrays in React, you should replace it rather than mutate your existing objects. `form.firstName = 'Taylor';` -WRONG
+1. Replace Objects & Arrays - `setForm({
+  ...form,
+  firstName: 'Taylor'
+});`
+1. 
+
+1.  If you call the following, it will only update to 43, not 45
+ ```jsx
+  setAge(age + 1); // setAge(42 + 1)
+  setAge(age + 1); // setAge(42 + 1)
+  setAge(age + 1); // setAge(42 + 1)
+
+// To solve this problem, you may pass an updater function to setAge instead of the next state:
+
+  setAge(a => a + 1); // setAge(42 => 43)
+  setAge(a => a + 1); // setAge(43 => 44)
+  setAge(a => a + 1); // setAge(44 => 45)
+```
+
+### Code examples
+
+
+```jsx
+
+ // Number
+import { useState } from 'react';
+
+export default function Counter() {
+  const [count, setCount] = useState(0);
+
+  function handleClick() {
+    setCount(count + 1);
+  }
+
+  return (
+    <button onClick={handleClick}>
+      You pressed me {count} times
+    </button>
+  );
+}
+
+
+// TextField
+
+export default function MyInput() {
+  const [text, setText] = useState('hello');
+
+  function handleChange(e) {
+    setText(e.target.value);
+  }
+
+  return (
+    <>
+      <input value={text} onChange={handleChange} />
+      <p>You typed: {text}</p>
+      <button onClick={() => setText('hello')}>
+        Reset
+      </button>
+    </>
+  );
+}
+
+
+// Checkbox
+
+export default function MyCheckbox() {
+  const [liked, setLiked] = useState(true);
+
+  function handleChange(e) {
+    setLiked(e.target.checked);
+  }
+
+  return (
+    <>
+      <label>
+        <input
+          type="checkbox"
+          checked={liked}
+          onChange={handleChange}
+        />
+        I liked this
+      </label>
+      <p>You {liked ? 'liked' : 'did not like'} this.</p>
+    </>
+  );
+}
+
+// Form
+
+export default function Form() {
+  const [name, setName] = useState('Taylor');
+  const [age, setAge] = useState(42);
+
+  return (
+    <>
+      <input
+        value={name}
+        onChange={e => setName(e.target.value)}
+      />
+      <button onClick={() => setAge(age + 1)}>
+        Increment age
+      </button>
+      <p>Hello, {name}. You are {age}.</p>
+    </>
+  );
+}
+
+## Objects
+
+```
