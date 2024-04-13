@@ -1,3 +1,4 @@
+
 # HOOKS
 Hooks let you use different React features from your components. You can either use the built-in Hooks or combine them to build your own. This page lists all built-in Hooks in React.
 
@@ -66,3 +67,7 @@ function MessageComponent({ messagePromise }) {
 > * [useDebugValue](https://react.dev/reference/react/useDebugValue) lets you customize the label React DevTools displays for your custom Hook.
 > * [useId](https://react.dev/reference/react/useId) lets a component associate a unique ID with itself. Typically used with accessibility APIs.
 > * [useSyncExternalStore](https://react.dev/reference/react/useSyncExternalStore) lets a component subscribe to an external store.
+
+## Other Core React Topics
+
+* [COMMON-REACT-CONCEPTS](https://github.com/ramyaselvaraj817/Senior/wiki/COMMON-REACT-CONCEPTS)
