@@ -31,7 +31,7 @@ To add state to a component, use one of these Hooks:
 > * [useLayoutEffect](https://react.dev/reference/react/useLayoutEffect) fires before the browser repaints the screen. You can measure layout here.
 > * [useInsertionEffect](https://react.dev/reference/react/useInsertionEffect) fires before React makes changes to the DOM. Libraries can insert dynamic CSS here.
 
-### Performance Hooks
+### [Performance Hooks](https://github.com/ramyaselvaraj817/Senior/wiki/Performance-Hooks)
 
 * A common way to optimize re-rendering performance is to skip unnecessary work. For example, you can tell React to reuse a cached calculation or to skip a re-render if the data has not changed since the previous render.
 
