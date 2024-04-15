@@ -270,16 +270,63 @@ JWT stands for JSON Web Token, which is an open standard (RFC 7519) for securely
 * `API Authentication`: JWTs are widely used for authenticating and authorizing API requests, enabling secure communication between clients and APIs.
 * `Mobile App Authentication`: JWTs are suitable for authenticating users in mobile applications, providing a seamless and secure user experience.
 
-1. ### GraphQL
-1. ### React Query
-1. ### CMS
-1. ### XSS
+### 21. GraphQL
+GraphQL is a query language and runtime for APIs that enables clients to request only the data they need, making it a powerful alternative to traditional RESTful APIs. Avoids over-fetching & under-fetching
+
+### 22. React Query
+React Query is a library for managing and caching server state in React applications. It's designed to simplify data fetching, caching, and synchronization with server data in a declarative and efficient way. 
+
+### 23. CMS
+A CMS (Content Management System) is a software application or platform that allows users to create, manage, and publish digital content on the web. It provides a user-friendly interface for non-technical users to create and update content without requiring knowledge of programming languages or web development.
+
+### 24. XSS
+XSS (Cross-Site Scripting) is a type of security vulnerability commonly found in web applications. It occurs when an attacker injects malicious scripts (typically JavaScript) into web pages viewed by other users. These scripts can then execute in the context of the victim's browser, potentially allowing the attacker to steal sensitive information, modify page content, or perform other malicious actions.
+
+* Input Validation: Use libraries like DOMPurify to sanitize HTML and prevent script injection.
+* Escape Output:Escape user-generated content when rendering it in HTML or JavaScript contexts. Use functions like innerHTML, textContent, or libraries/frameworks that automatically escape content (e.g., React's JSX).
+* Content Security Policy (CSP):Implement a Content Security Policy (CSP) on your web server to control which scripts can be executed on your web pages. 
+* HTTPOnly Cookies: HTTPOnly cookies can only be accessed by the server, not by client-side scripts, reducing the risk of cookie-based XSS attacks.
+* Avoid eval() and new Function():
+* Use Strict Mode:Enable strict mode ('use strict';) in your JavaScript code to catch common programming mistakes and enforce a stricter set of rules for variable declarations and function behavior.
+
+`Tools`
+* SonarQube
+* Fortify
+* npm audit
+* JAF
+* Black duck
 
 ## React
-### Immutable.js
-### Redux
-### Redux toolkit
-### Thunk/ Saga
+### 1. Immutable.js
+Immutable.js is commonly used in Redux and other state management libraries to handle immutable state updates, promotes functional programming, create new copies instead of modifying existing data. To make state updates pure.
+
+### 2. Redux
+
+* Redux is a state management library
+* Redux Toolkit provides utilities for simplifying Redux setup
+* Thunk is a middleware for async logic in Redux actions
+* Saga is another middleware for managing complex async flows and side effects in a declarative way
+
+`Redux`
+
+`Core Concepts`:
+* `Store`: Contains the application's state in a single immutable object.
+* `Actions`: Plain JavaScript objects that represent changes to the state (e.g., { type: 'INCREMENT', payload: 1 }).
+* `Reducers`: Functions that specify how state changes in response to actions. Reducers are pure functions that take the current state and an action, and return a new state.
+* `Dispatch`: The method used to dispatch actions to the Redux store, triggering state updates.
+* `Selector`: Functions that extract specific pieces of state from the Redux store.
+
+`Usage:`
+* `Centralized State Management`: Redux helps manage complex application states, especially in large-scale applications with shared state across multiple components.
+* `Time Travel Debugging`: Redux's immutable state updates and action logging enable powerful debugging capabilities, such as time travel debugging with Redux DevTools.
+* `Middleware Support`: Redux supports middleware like Redux Thunk and Redux Saga for handling asynchronous logic and side effects.
+
+Purpose: Redux Toolkit is an official package recommended by the Redux team to simplify Redux setup, reduce boilerplate code, and promote best practices.
+Features:
+configureStore: A function to set up a Redux store with sensible defaults and built-in middleware (e.g., Redux DevTools, Redux Thunk).
+createSlice: A function for creating Redux slice reducers with less boilerplate. It generates action creators and reducer functions automatically.
+createAsyncThunk: A utility for creating Redux Thunk async action creators with simplified error handling and loading states.
+createEntityAdapter: Helps manage normalized state for entities (e.g., users, posts) by providing pre-built reducer logic and selectors.
 ### WCAG
 ### OAuth
 ### NodeJS
