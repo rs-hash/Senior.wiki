@@ -110,17 +110,166 @@ Core Web Vitals are a set of specific factors that Google considers essential fo
 > * crux data in pagespeed insights
 
 1. ### code management tools- NX
-1. ### NextJS
-1. ### Server side rendering
-1. ### Hydration
+### 10. What is Next.js, and why would you use it?
+
+Next.js is a React framework that simplifies frontend development by offering features like server-side rendering (SSR), static site generation (SSG), automatic code splitting, and built-in routing. It's ideal for building SEO-friendly, performant web applications with a great developer experience.
+
+### 11. How does server-side rendering (SSR) work in Next.js?
+Answer: Next.js supports SSR out of the box, where the server renders the React components into HTML on each request. This improves initial page load times, SEO, and performance by delivering fully rendered pages to the client.
+
+### 12. Explain the concept of static site generation (SSG) in Next.js.
+Answer: SSG in Next.js pre-generates HTML pages at build time, enabling fast loading speeds and efficient content delivery. It's useful for static content or pages that don't require dynamic data fetching.
+
+### 13. Hydration
+Here's how hydration works in Next.js:
+
+`Server-Side Rendering (SSR):`
+
+* During SSR, Next.js generates HTML content on the server and sends it to the client as part of the initial response.
+* When the client receives the HTML, it also downloads the JavaScript bundle containing React components and client-side logic.
+* Hydration occurs when the JavaScript bundle is loaded and executed on the client-side. React reconciles the server-rendered HTML with the client-side components, `attaching event handlers and restoring component state`.
+* This process allows for a seamless transition from server-rendered content to client-side interactivity without a full page reload.
+
+`Static Site Generation (SSG):`
+
+With SSG, Next.js `pre-generates HTML pages at build time` based on the data available during the build process.
+When a user visits a page, the pre-rendered HTML is served immediately, providing fast initial loading times and SEO benefits.
+Similar to SSR, hydration occurs when the client-side JavaScript bundle is loaded and executed. React takes over the static HTML, hydrates components, and enables dynamic client-side behavior.
+
 1. ### scalability 
-1. ### design patterns
-1. ### Authorization
-1. ### Authentication
-1. ### CORS
-1. ### A/B testing
-1. ### LocalStorage, sessionStorage, cookies
-1. ### JWT
+### 14. design patterns
+* MVC (Model-View-Controller):
+* MVVM (Model-View-ViewModel):
+* Singleton Pattern:
+* Observer Pattern:
+* Factory Pattern:
+* Decorator Pattern:
+* Facade Pattern:
+* Module Pattern:
+* Dependency Injection (DI) / Inversion of Control (IoC):
+
+### 15. Patterns in React, Angular, Next.js
+
+`React:`
+
+* `Component-Based Architecture`: React's core concept is building UIs using reusable components, which aligns with the Component-Based Design pattern.
+* `Virtual DOM and Reconciliation`: 
+* React uses a virtual DOM (Document Object Model) to update the UI. 
+* The virtual DOM is a lightweight in-memory representation of the real DOM, which allows React to make changes to the UI without manipulating the actual DOM. This makes updates faster, as changing the virtual DOM is less expensive than changing the real DOM.
+* The reconciliation algorithm works by comparing the current virtual DOM tree to the updated virtual DOM tree, and making the minimum number of changes necessary to bring the virtual DOM in line with the updated state.
+
+The algorithm uses two main techniques to optimize updates:
+
+* 🚀 `Tree diffing`: React compares the current virtual DOM tree with the updated virtual DOM tree, and identifies the minimum number of changes necessary to bring the virtual DOM in line with the updated state.
+
+* 🚀 `Batching`: React batches multiple changes into a single update, reducing the number of updates to the virtual DOM and, in turn, the real DOM.
+* State Management: React provides flexibility in managing state using patterns like Flux, Redux, or Context API for managing application-wide state.
+* Functional Programming: React encourages functional programming concepts, such as pure functions, immutability, and declarative programming style.
+
+`Angular`:
+
+* `Model-View-Controller (MVC)`: Angular uses a variant of MVC called Model-View-ViewModel (MVVM) where components act as both controllers and views, with services handling the model/business logic.
+* `Dependency Injection (DI)`: Angular's DI system allows for loosely coupled components, promoting the Dependency Injection pattern for managing dependencies.
+* `Observables and Reactive Programming`: Angular leverages RxJS Observables for handling asynchronous data streams, aligning with the Observer pattern and reactive programming principles.
+* `Decorator Pattern`: Angular uses decorators (e.g., @Component, @Injectable) to enhance classes with metadata and behaviors, akin to the Decorator pattern.
+
+`Next.js:`
+
+* `Component-Based Architecture`: Next.js builds on React's component-based architecture for building UIs.
+* `Server-Side Rendering (SSR)`: Next.js implements SSR, aligning with the Server-Side Rendering pattern for improving initial page load times and SEO.
+* `Static Site Generation (SSG)`: Next.js supports SSG, following the Static Site Generation pattern for pre-rendering HTML pages at build time.
+* `Routing and Data Fetching`: Next.js provides built-in routing and data fetching mechanisms, integrating with React Router for routing and offering APIs like getStaticProps and getServerSideProps for data fetching.
+
+### 16. Authorization, Authentication
+* `Authentication` is the process of `verifying the identity of a user` or entity accessing a system or application. 
+* It ensures that `only authorized users can access protected resources`, thereby enhancing security and privacy.
+
+*  Authentication verifies the identity of a user, ensuring they are who they claim to be. Authorization, on the other hand, determines the level of access or permissions granted to an authenticated user, defining what actions or resources they can access within the system.
+* Common authentication methods include:
+
+* Username/password authentication
+* OAuth (Open Authorization)
+* JWT (JSON Web Tokens)
+* SAML (Security Assertion Markup Language)
+* OpenID Connect
+
+### 17.Authentication flow
+
+`Authentication:`
+
+* Step 1: User Authentication Request: The user initiates an authentication request by providing credentials (e.g., username/password) or using alternative authentication methods (e.g., social login, single sign-on).
+* Step 2: Authentication Validation: The system verifies the user's credentials or authentication tokens against stored user data (e.g., database, identity provider).
+* Step 3: Successful Authentication: If the credentials are valid, the user is authenticated, and a session is established. The system generates an authentication token or session ID to identify the authenticated user.
+
+`Authorization:`
+
+* Step 4: Access Request: The authenticated user or client application requests access to specific resources or performs actions within the system (e.g., accessing APIs, viewing protected content).
+* Step 5: Authorization Check: The system performs an authorization check to determine if the user or client has the necessary permissions to access the requested resources or perform the requested actions.
+* Step 6: Authorization Response: If the user or client is authorized, the system grants access and allows the requested actions. If unauthorized, the system denies access and may return an authorization error or redirect to an appropriate page.
+
+`Token-Based Authentication and Authorization:`
+
+* In token-based systems (e.g., OAuth, JWT), authentication involves issuing a token (e.g., access token) to the authenticated user or client after successful login.
+* Authorization is performed based on the permissions and scopes associated with the issued token. The token contains information about the user's identity, permissions, and expiration time.
+* The client includes the token in subsequent requests to access protected resources. The system validates the token, checks permissions, and grants or denies access accordingly.
+
+`Session-Based Authentication and Authorization:`
+
+* In session-based systems, authentication involves creating a session for the authenticated user after successful login. The session is typically stored server-side and identified by a session ID.
+* Authorization is based on the user's session data, including roles, permissions, and session attributes. Access to resources is granted or denied based on the user's session state and privileges.
+
+### 18. A/B testing
+A/B testing, also known as split testing, is a method used to compare two or more versions of a web page or application to determine which one performs better in terms of user engagement, conversions, or other key metrics. It involves dividing users into different groups and showing each group a different variation (A, B, etc.) to measure and compare their performance.
+
+> * Google Optimize: A free tool by Google that allows you to create and run A/B tests, multivariate tests, and personalization campaigns directly on your website.
+> * Optimizely: A comprehensive A/B testing and experimentation platform that offers visual editor tools, analytics, and targeting options for optimizing user experiences.
+> * VWO (Visual Website Optimizer): Provides A/B testing, split URL testing, multivariate testing, and heatmaps to analyze user behavior and optimize conversions.
+> * Adobe Target: A solution by Adobe that offers A/B testing, personalization, and AI-driven optimization capabilities for web and mobile experiences.
+> * Crazy Egg: Provides heatmaps, scrollmaps, and A/B testing tools to analyze user behavior and optimize website performance.
+> * Split.io: Focuses on feature experimentation, allowing teams to run A/B tests on specific features or functionalities in real-time.
+
+### 19. LocalStorage, sessionStorage, cookies
+
+`LocalStorage`
+
+* Local Storage is a`persistent storage` mechanism that allows web applications to store key-value pairs locally in the user's browser.
+* Data stored in Local Storage remains `available even after the browser is closed and reopened`.
+* Use Cases: Local Storage is suitable for storing data that needs to `persist across browser sessions`, such as user preferences, settings, and non-sensitive application data.
+
+`SessionStorage`
+Session Storage is similar to Local Storage but scoped to the current browser session. Data stored in Session Storage is accessible only within the same tab or window and is cleared when the session ends (e.g., when the tab is closed).
+
+`Cookies`
+*  Cookies are small text files stored on the user's device by websites to track user activity, store session information, and personalize user experiences. Cookies have expiration dates and can be persistent (stored beyond the current session) or session-based (cleared when the browser is closed).
+
+* When an HTTP-only attribute is set for a cookie, it restricts access to that cookie through JavaScript, making it inaccessible from client-side scripts running in the browser. In other words, HTTP-only cookies can only be accessed and manipulated by the server-side code, not by JavaScript running in the browser.
+
+### 20. JWT
+
+JWT stands for JSON Web Token, which is an open standard (RFC 7519) for securely transmitting information between parties as a JSON object. It's commonly used for authentication and authorization in web applications and APIs. JWTs are compact, URL-safe, and digitally signed, making them suitable for use in distributed systems and stateless authentication mechanisms.
+
+* `Stateless Authentication`: JWT enables stateless authentication, where the server does not need to store session state. This is beneficial for scalable and distributed systems.
+* `Secure Information Exchange`: JWTs can securely exchange information between parties because they are digitally signed using a secret key or public/private key pair.
+* `Token-Based Authorization`: JWTs are commonly used for token-based authorization, allowing clients to access protected resources by presenting a valid token
+
+`Structure of JWT:`
+* `Header`: Contains metadata about the token such as the type of token (JWT) and the signing algorithm used (e.g., HMAC SHA256, RSA).
+* `Payload`: Contains the claims, which are statements about the user or other data. Claims can include user ID, roles, permissions, expiration time, and custom data.
+* `Signature`: Created by combining the encoded header, encoded payload, and a secret key or public/private key pair. The signature ensures the integrity of the token and verifies its authenticity.
+
+`How JWT Works:`
+
+* Authentication: When a user logs in or authenticates, `the server generates a JWT and sends it to the client` (usually in the response body or as a cookie).
+* Authorization: The client includes the JWT in subsequent requests (`typically in the Authorization header as a Bearer token`) to access protected resources on the server.
+* Verification: Upon receiving a JWT from the client, `the server verifies the token's signature to ensure it hasn't been tampered with`. It also checks the `token's expiration time` (if present) and other claims to authorize the request.
+* Stateless Operation: Since JWTs are self-contained and contain all necessary information (claims), the server can process requests without needing to access a central session store or database.
+
+`Use Cases for JWT:`
+
+* `Single Sign-On (SSO)`: JWTs are used in SSO systems to authenticate users across multiple applications without the need to re-enter credentials.
+* `API Authentication`: JWTs are widely used for authenticating and authorizing API requests, enabling secure communication between clients and APIs.
+* `Mobile App Authentication`: JWTs are suitable for authenticating users in mobile applications, providing a seamless and secure user experience.
+
 1. ### GraphQL
 1. ### React Query
 1. ### CMS
