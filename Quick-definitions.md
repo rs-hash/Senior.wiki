@@ -310,27 +310,64 @@ Immutable.js is commonly used in Redux and other state management libraries to h
 `Redux`
 
 `Core Concepts`:
-* `Store`: Contains the application's state in a single immutable object.
-* `Actions`: Plain JavaScript objects that represent changes to the state (e.g., { type: 'INCREMENT', payload: 1 }).
-* `Reducers`: Functions that specify how state changes in response to actions. Reducers are pure functions that take the current state and an action, and return a new state.
-* `Dispatch`: The method used to dispatch actions to the Redux store, triggering state updates.
-* `Selector`: Functions that extract specific pieces of state from the Redux store.
+> * `Store`: Contains the application's state in a single immutable object.
+> * `Actions`: Plain JavaScript objects that represent changes to the state (e.g., { type: 'INCREMENT', payload: 1 }).
+> * `Reducers`: Functions that specify how state changes in response to actions. Reducers are pure functions that take the current state and an action, and return a new state.
+> * `Dispatch`: The method used to dispatch actions to the Redux store, triggering state updates.
+> * `Selector`: Functions that extract specific pieces of state from the Redux store.
 
 `Usage:`
-* `Centralized State Management`: Redux helps manage complex application states, especially in large-scale applications with shared state across multiple components.
-* `Time Travel Debugging`: Redux's immutable state updates and action logging enable powerful debugging capabilities, such as time travel debugging with Redux DevTools.
-* `Middleware Support`: Redux supports middleware like Redux Thunk and Redux Saga for handling asynchronous logic and side effects.
+> * `Centralized State Management`: Redux helps manage complex application states, especially in large-scale applications with shared state across multiple components.
+> * `Time Travel Debugging`: Redux's immutable state updates and action logging enable powerful debugging capabilities, such as time travel debugging with Redux DevTools.
+> * `Middleware Support`: Redux supports middleware like Redux Thunk and Redux Saga for handling asynchronous logic and side effects.
 
-Purpose: Redux Toolkit is an official package recommended by the Redux team to simplify Redux setup, reduce boilerplate code, and promote best practices.
-Features:
-configureStore: A function to set up a Redux store with sensible defaults and built-in middleware (e.g., Redux DevTools, Redux Thunk).
-createSlice: A function for creating Redux slice reducers with less boilerplate. It generates action creators and reducer functions automatically.
-createAsyncThunk: A utility for creating Redux Thunk async action creators with simplified error handling and loading states.
-createEntityAdapter: Helps manage normalized state for entities (e.g., users, posts) by providing pre-built reducer logic and selectors.
-### WCAG
-### OAuth
-### NodeJS
-### Hooks
+> `Redux Tolkit` - Redux Toolkit is an official package recommended by the Redux team to simplify Redux setup, reduce boilerplate code, and promote best practices.
+
+`Features:`
+> * `configureStore`: A function to set up a Redux store with sensible defaults and built-in middleware (e.g., Redux DevTools, Redux Thunk).
+> * `createSlice`: A function for creating Redux slice reducers with less boilerplate. It generates action creators and reducer functions automatically.
+> * `createAsyncThunk`: A utility for creating Redux Thunk async action creators with simplified error handling and loading states.
+> * `createEntityAdapter`: Helps manage normalized state for entities (e.g., users, posts) by providing pre-built reducer logic and selectors.
+
+### 3. Interceptors
+
+* "interceptors" is commonly used in the context of intercepting HTTP requests or responses in React applications when using libraries like Axios or fetch for API calls.
+* Interceptors are useful for adding global logic to HTTP requests and responses in React applications, such as authentication, error handling, logging, and data transformation. They provide a way to centralize and manage common tasks related to API communication.
+
+### 4. WCAG
+WCAG stands for Web Content Accessibility Guidelines. These are a set of guidelines and standards developed by the World Wide Web Consortium (W3C) to ensure that web content is accessible to people with disabilities. WCAG covers a wide range of accessibility principles and techniques, including those related to visual, auditory, motor, cognitive, and neurological disabilities.
+
+`Tools`
+
+`Voiceover, JAWS, Lighthouse, axe devtools`
+
+> * Semantic HTML: Use semantic HTML elements (<nav>, <header>, <main>, <footer>, etc.) to provide meaning and structure to your content.
+> * Keyboard Navigation: Ensure that all interactive elements are accessible and usable via keyboard navigation without relying on mouse interactions.
+> * Focus Management: Manage focus states appropriately, especially for modal dialogs, dropdowns, and other interactive components.
+> * Alt Text for Images: Include descriptive and meaningful alternative text (alt attribute) for images to provide context for users who cannot see them.
+> * Color Contrast: Ensure sufficient color contrast between text and background colors to improve readability for users with low vision.
+> * Accessible Forms: Use accessible form controls, labels, and error messages to assist users in filling out forms correctly.
+> * Aria Roles and Attributes: Use ARIA roles and attributes to enhance the accessibility of complex widgets, custom controls, and dynamic content.
+> * Readable Text: Use readable font sizes, styles, and line spacing to improve readability, especially for users with visual impairments.
+> * Video Captions and Audio Descriptions: Provide captions for videos and audio descriptions for multimedia content to support users with hearing impairments.
+> * Testing and User Feedback: Conduct usability testing with users of varying abilities and gather feedback to identify accessibility issues and improve user experience.
+
+### 5. NodeJS
+Node.js is a server-side JavaScript runtime environment that allows you to run JavaScript code outside of a web browser. It uses the V8 JavaScript engine, which is the same engine that powers Google Chrome, to execute JavaScript code on the server side.
+
+### 6. Hooks
+
+`useState:` - Managing component state in functional components.
+>  useState allows us to add state to functional components without using class components. It returns a state variable and a function to update that variable, providing a way to manage component state in a more concise and readable manner.
+
+`useEffect:` Handling side effects in functional components.
+> Explanation: useEffect is used for performing side effects in functional components, such as data fetching, subscriptions, or DOM manipulations. It replaces lifecycle methods like componentDidMount, componentDidUpdate, and componentWillUnmount in class components
+
+`useContext:` Accessing context values in functional components.
+> Explanation: useContext allows functional components to consume values from React context without nesting multiple levels of components with Consumer components. It simplifies the process of accessing global data or theme settings across the component tree.
+
+Use Case: Managing complex state logic with actions and reducers.
+Explanation: useReducer is an alternative to useState for managing state in complex scenarios where state transitions are based on actions. It is similar to Redux's reducer pattern and can handle more complex state logic in a more organized way.
 ### APIS
 ### Interceptors
 ### Fragments
