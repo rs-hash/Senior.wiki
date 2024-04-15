@@ -23,16 +23,16 @@
 1. performant
 1. napkin-math expected volume - 50,000 users on a weekly basis ( DataDog - observability toolreal time monitoring error rates, performance metrics, logs )
 
-## 2. High level requirements ( 10- 15% )
+## 2. High level Architecture( 10- 15% )
 
-1. Start with a simple UI design ( components, layout )
+### Start with a simple UI design ( components, layout )
 > * Header
 > * create post composer
 > * submit button
 > * post with image, name, date
 > * multiple posts..
 
-## 3. design the component architecture - high level design
+###  design the component architecture - high level design
 > * Server to communicate with client
 > * index.js -> app entry file
 > * index.js talks to the API and it returns JSON data
@@ -40,24 +40,29 @@
 > * Data model will send it to view layer
 > * View layer will in turn send updates to controller - MVC pattern
 
-## 4. discuss the design patterns you want to use & why
+### discuss the design patterns you want to use & why
 How MVC is Used in Frontend Applications:
 
-### Model:
+> ### Model:
+> * The model represents the data and business logic of the application. It deals with data manipulation, validation, and storage. Models are responsible for fetching and updating data from the backend or database
+> * In frontend applications, models represent data structures, API interactions, and state management. They encapsulate data and provide methods for fetching, updating, and managing data.
+> * For example, `in a React application, Redux or Context API can serve as the model layer` to manage application state and handle data flow.
+> ### View:
+> * The view represents the user interface (UI) of the application. It displays data to the user and handles user interactions such as clicks, inputs, and gestures. Views are responsible for presenting data in a visually appealing and interactive manner.
+> * Views in frontend applications are responsible for rendering UI components, displaying data, and handling user interactions.
+> * In frameworks like React, Vue.js, or Angular,` components serve as views.`They receive data from models or state management systems and render UI elements accordingly.
+> ### Controller:
+> * The controller acts as an intermediary between the model and the view. It handles user inputs, processes requests, and updates the model or view accordingly. Controllers contain application logic and orchestrate the flow of data and actions.
+> * In frontend applications, controllers are often replaced or complemented by routers and state management libraries.
+> * Routers handle routing and navigation between different views/components based on user interactions or URL changes.
+> * State management libraries (e.g., Redux, MobX, VueX) act as controllers by managing application state, handling actions, and updating views/components.
 
-In frontend applications, models represent data structures, API interactions, and state management. They encapsulate data and provide methods for fetching, updating, and managing data.
-For example, `in a React application, Redux or Context API can serve as the model layer` to manage application state and handle data flow.
-### View:
+### explain how the data will flow
+### explain how interactions will work
 
-Views in frontend applications are responsible for rendering UI components, displaying data, and handling user interactions.
-In frameworks like React, Vue.js, or Angular,` components serve as views.`They receive data from models or state management systems and render UI elements accordingly.
-### Controller:
+## Data Model ( Client )
 
-In frontend applications, controllers are often replaced or complemented by routers and state management libraries.
-Routers handle routing and navigation between different views/components based on user interactions or URL changes.
-State management libraries (e.g., Redux, MobX, VueX) act as controllers by managing application state, handling actions, and updating views/components.
 
-1. explain how the data will flow
-1. explain how interactions will work
+
 
 
