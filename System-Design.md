@@ -60,8 +60,8 @@ How MVC is Used in Frontend Applications:
 ### explain how the data will flow
 ### explain how interactions will work
 
-## Data Model ( Client ) 20%
-## API Design
+## 3. Data Model ( Client ) 20%
+## 4. API Design
 what HTTP protocol needs to be used, why ( graphql,websockets .. )
 
 ### HTTP/1.1:
@@ -77,12 +77,14 @@ what HTTP protocol needs to be used, why ( graphql,websockets .. )
 > * Binary Protocol: HTTP/2 uses a `binary protocol instead of plain text`, further reducing overhead and improving efficiency.
 > * Performance: HTTP/2 significantly improves performance compared to HTTP/1.1, especially for complex web applications with many resources.
 ### HTTP3
-> * Protocol: HTTP/3 is built on top of the QUIC (Quick UDP Internet Connections) protocol instead of TCP. QUIC is designed to reduce latency and improve performance by using UDP (User Datagram Protocol) instead of TCP.
+> * Protocol: HTTP/3 is built on top of the QUIC (Quick UDP Internet Connections - The User Datagram Protocol (UDP) is a connectionless communication protocol for transporting packets across networks) protocol instead of TCP. QUIC is designed to reduce latency and improve performance by using UDP (User Datagram Protocol) instead of TCP.
 > * Multiplexing and Stream Prioritization: HTTP/3 retains the multiplexing and stream prioritization features of HTTP/2 but improves efficiency and reduces latency further due to the underlying QUIC protocol.
 > * Connection Establishment: HTTP/3 allows for faster connection establishment and reduced handshake times compared to TCP-based protocols like HTTP/1.1 and HTTP/2.
 > * Loss Recovery: QUIC includes built-in mechanisms for fast loss recovery and congestion control, improving reliability and robustness in challenging network conditions.
 > * Performance: HTTP/3 aims to further improve performance, especially in scenarios with high latency or packet loss, by leveraging the benefits of the QUIC protocol.
-CDN, loadbalancer
+
+### CDN - Content delivery network
+### loadbalancer - 
 
 ### API MODEL - Polling - HTTP Request- REST API
 * `REST API`: Suitable for CRUD operations and structured data interactions.
@@ -143,5 +145,58 @@ CDN, loadbalancer
 > `Cons:`
 > * Requires server-side support for WebSockets and more load balancers to  handle for connection management and scalability.
 > * May not be necessary for applications that don't require real-time updates or bidirectional communication.
+
+## 5. Peformance
+
+### performance in Network layer
+
+* Prefer HTTP 2 for better performance - supports Multiplexing
+* if we have have chats - where wec ould do hybrid approach - use websocket for chat and http2 for other calls
+* compressing the headers using header compression when you're requesting data from the server
+* modern compression - brotli, better than gzip
+* send request with these headers to let servers know what sort of compression algorithm used
+* server caching 
+* Image optimization
+* Bundle splitting- lazy load
+* compress everything
+* apollo caching - caching built in graphQL 
+```jsx
+  const client = new ApolloClient({
+  uri: 'https://your-graphql-endpoint', // Specify your GraphQL endpoint
+  cache: new InMemoryCache(),
+ });```
+
+### Rendering Performance
+
+* Mobile friendly
+* smart caching in client
+* utilize localstorage session storage, cookie storage
+* success error & loading states
+* Server side rendering
+* Defer non critical resources
+* focus on above the fold content - focus on whats on users screen
+* calculate time to interactive - calculate first contentful paint, log when component rendered with data
+* Preload JS when needed
+* Import only what you need
+* Tree shaking, eliminate dead code
+* Virtualization
+* CSS - avoid reflows - 
+* Debounce, throttle
+
+## Accesibility
+
+* REM font sizes
+* cross device tests
+* color contrast ratio
+* keyboard navigation
+* semantic tags - nav
+* aria roles
+
+## Securiy
+
+* CORS - Cross origin resource sharing - acess on a specific domain
+* Rate limiting
+* XSS - cross site scripting, inject js into your site
+
 
 
