@@ -85,9 +85,10 @@ what HTTP protocol needs to be used, why ( graphql,websockets .. )
 CDN, loadbalancer
 
 ### API MODEL - Polling - HTTP Request- REST API
-REST API: Suitable for CRUD operations and structured data interactions.
-GraphQL: Provides fine-grained control over data fetching and supports complex queries.
-WebSockets: Ideal for real-time, bidirectional communication and applications requiring low-latency updates.
+* `REST API`: Suitable for CRUD operations and structured data interactions.
+* `GraphQL`: Provides fine-grained control over data fetching and supports complex queries.
+* `WebSockets`: Ideal for real-time, bidirectional communication and applications requiring low-latency updates.
+* `Server-Sent Events (SSE)`: Suitable for one-way server-to-client updates and real-time notifications without bidirectional communication needs.
 
 ### REST API (Representational State Transfer):
 
