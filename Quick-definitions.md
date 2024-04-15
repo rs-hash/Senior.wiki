@@ -366,8 +366,16 @@ Node.js is a server-side JavaScript runtime environment that allows you to run J
 `useContext:` Accessing context values in functional components.
 > Explanation: useContext allows functional components to consume values from React context without nesting multiple levels of components with Consumer components. It simplifies the process of accessing global data or theme settings across the component tree.
 
-Use Case: Managing complex state logic with actions and reducers.
-Explanation: useReducer is an alternative to useState for managing state in complex scenarios where state transitions are based on actions. It is similar to Redux's reducer pattern and can handle more complex state logic in a more organized way.
+`useReducer:` Managing complex state logic with actions and reducers.
+> Explanation: useReducer is an alternative to useState for managing state in complex scenarios where state transitions are based on actions. It is similar to Redux's reducer pattern and can handle more complex state logic in a more organized way.
+
+`useMemo:` Memoizing expensive calculations or values in functional components.
+> Explanation: useMemo is used to memoize expensive computations or values so that they are only recalculated when dependencies change. It helps optimize performance by avoiding unnecessary re-renders in components.
+
+useCallback:
+
+Use Case: Memoizing callback functions to prevent unnecessary re-creations.
+Explanation: useCallback is used to memoize callback functions so that they are only recreated when their dependencies change. It helps optimize performance in scenarios where callback functions are passed down to child components and can prevent unnecessary re-renders.
 ### APIS
 ### Interceptors
 ### Fragments
