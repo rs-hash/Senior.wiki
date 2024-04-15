@@ -164,7 +164,8 @@ what HTTP protocol needs to be used, why ( graphql,websockets .. )
   const client = new ApolloClient({
   uri: 'https://your-graphql-endpoint', // Specify your GraphQL endpoint
   cache: new InMemoryCache(),
- });```
+ });
+```
 
 ### Rendering Performance
 
