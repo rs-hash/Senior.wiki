@@ -9,19 +9,19 @@
 ## 1. 10% - Functional & Non functional requirements
 
 ### Functional Requirements
-1. Feed that displays a list of items
-1. Feed item can include comments
-1. user post type
-1. should support infinit scroll
+> 1. Feed that displays a list of items
+> 1. Feed item can include comments
+> 1. user post type
+> 1. should support infinit scroll
 
 ### Non Functional Requirements
 
-1. Mobile friendly
-1. Offline access - No need to work offline but nice to access data
-1. a11y friendly
-1. internationalization
-1. performant
-1. napkin-math expected volume - 50,000 users on a weekly basis ( DataDog - observability toolreal time monitoring error rates, performance metrics, logs )
+> 1. Mobile friendly
+> 1. Offline access - No need to work offline but nice to access data
+> 1. a11y friendly
+> 1. internationalization
+> 1. performant
+> 1. napkin-math expected volume - 50,000 users on a weekly basis ( DataDog - observability toolreal time monitoring error rates, performance metrics, logs )
 
 ## 2. High level Architecture( 10- 15% )
 
@@ -60,9 +60,87 @@ How MVC is Used in Frontend Applications:
 ### explain how the data will flow
 ### explain how interactions will work
 
-## Data Model ( Client )
+## Data Model ( Client ) 20%
+## API Design
+what HTTP protocol needs to be used, why ( graphql,websockets .. )
 
+### HTTP/1.1:
+> * Connection Handling: HTTP/1.1 uses a request-response model where` each request establishes a new TCP connection`. This results in multiple connections for parallel downloads, `leading to potential performance bottlenecks` (head-of-line blocking).
+> * Header Compression: `Headers are sent in plain text for each request and response`, which can increase overhead, especially for small requests.
+> * Multiplexing: HTTP/1.1 lacks native support for multiplexing, `meaning that only one request can be processed at a time on a single connection`.
+> * Resource Prioritization: `It doesn't have built-in support for prioritizing resources`, leading to potential inefficiencies in resource loading.
+> * Performance: While HTTP/1.1 served the web well for many years, its limitations in connection handling, header compression, and multiplexing can lead to slower page load times, especially for complex web applications with many resources.
+### HTTP2
+> * Multiplexing: HTTP/2 introduces multiplexing, `allowing multiple requests and responses to be sent and received simultaneously on a single connection`. This improves resource loading and reduces latency.
+> * Header Compression: HTTP/2 uses `header compression techniques like HPACK to reduce overhead`, leading to faster communication.
+> * Stream Prioritization: It introduces `stream prioritization`, allowing clients to specify the importance of different resources, improving overall resource loading strategies.
+> * Binary Protocol: HTTP/2 uses a `binary protocol instead of plain text`, further reducing overhead and improving efficiency.
+> * Performance: HTTP/2 significantly improves performance compared to HTTP/1.1, especially for complex web applications with many resources.
+### HTTP3
+> * Protocol: HTTP/3 is built on top of the QUIC (Quick UDP Internet Connections) protocol instead of TCP. QUIC is designed to reduce latency and improve performance by using UDP (User Datagram Protocol) instead of TCP.
+> * Multiplexing and Stream Prioritization: HTTP/3 retains the multiplexing and stream prioritization features of HTTP/2 but improves efficiency and reduces latency further due to the underlying QUIC protocol.
+> * Connection Establishment: HTTP/3 allows for faster connection establishment and reduced handshake times compared to TCP-based protocols like HTTP/1.1 and HTTP/2.
+> * Loss Recovery: QUIC includes built-in mechanisms for fast loss recovery and congestion control, improving reliability and robustness in challenging network conditions.
+> * Performance: HTTP/3 aims to further improve performance, especially in scenarios with high latency or packet loss, by leveraging the benefits of the QUIC protocol.
+CDN, loadbalancer
 
+### API MODEL - Polling - HTTP Request- REST API
+REST API: Suitable for CRUD operations and structured data interactions.
+GraphQL: Provides fine-grained control over data fetching and supports complex queries.
+WebSockets: Ideal for real-time, bidirectional communication and applications requiring low-latency updates.
 
+### REST API (Representational State Transfer):
+
+> `Description`: 
+> * REST is an architectural style for designing networked applications. RESTful APIs use standard HTTP methods (GET, POST, PUT, DELETE, etc.) to perform CRUD (Create, Read, Update, Delete) operations on resources.
+
+> `Usage:`
+> * REST APIs are widely used for server-client communication in web applications, mobile apps, and backend services.
+> * They are suitable for scenarios where clients need to access and manipulate structured data stored on a server.
+
+> `Pros:`
+> * Simple and intuitive to understand and implement.
+> * Well-suited for CRUD operations and structured data interactions.
+> * Good compatibility with HTTP caching, authentication, and security mechanisms.
+
+> `Cons:`
+> * Over-fetching or under-fetching of data can occur, leading to inefficiencies.
+> * Limited flexibility in querying specific data fields or nested relationships.
+
+### GraphQL:
+
+> `Description`: 
+> * GraphQL is a query language and runtime for APIs that allows clients to request specific data fields and nested relationships in a single query. It provides a more flexible and efficient alternative to RESTful APIs.
+
+> `Usage:`
+> * GraphQL is used in scenarios where clients require fine-grained control over the data they fetch from the server, reducing over-fetching and under-fetching.
+> * It is suitable for complex data fetching requirements and scenarios where data structures evolve frequently.
+
+> `Pros:`
+> * Clients can request exactly the data they need, reducing data transfer overhead and improving performance.
+> * Supports nested queries, aliases, fragments, and introspection for advanced querying and schema exploration.
+> * Facilitates versionless APIs and allows schema evolution without breaking existing clients.
+
+> `Cons:`
+> * Requires a learning curve for both developers and server implementations.
+> * May not be necessary for simple APIs or applications with straightforward data requirements.
+
+### WebSockets:
+
+> `Description:`
+> *  WebSockets is a protocol that provides full-duplex communication channels over a single TCP connection. It allows real-time, bidirectional communication between clients (such as browsers) and servers.
+
+> `Usage:`
+> * WebSockets are used in applications requiring real-time updates, such as chat apps, live notifications, collaborative editing tools, and real-time data streaming.
+> * They enable low-latency, event-driven communication without the overhead of HTTP request-response cycles.
+
+> `Pros:`
+> * Supports real-time, bidirectional communication between clients and servers.
+> * Enables server-initiated updates or notifications without the need for polling.
+> * Low-latency and efficient for real-time applications.
+
+> `Cons:`
+> * Requires server-side support for WebSockets and more load balancers to  handle for connection management and scalability.
+> * May not be necessary for applications that don't require real-time updates or bidirectional communication.
 
 
