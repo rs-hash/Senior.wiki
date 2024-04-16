@@ -372,39 +372,81 @@ Node.js is a server-side JavaScript runtime environment that allows you to run J
 `useMemo:` Memoizing expensive calculations or values in functional components.
 > Explanation: useMemo is used to memoize expensive computations or values so that they are only recalculated when dependencies change. It helps optimize performance by avoiding unnecessary re-renders in components.
 
-useCallback:
+`useCallback:` Memoizing callback functions to prevent unnecessary re-creations.
+> Explanation: useCallback is used to memoize callback functions so that they are only recreated when their dependencies change. It helps optimize performance in scenarios where callback functions are passed down to child components and can prevent unnecessary re-renders.
 
-Use Case: Memoizing callback functions to prevent unnecessary re-creations.
-Explanation: useCallback is used to memoize callback functions so that they are only recreated when their dependencies change. It helps optimize performance in scenarios where callback functions are passed down to child components and can prevent unnecessary re-renders.
-### APIS
-### Interceptors
+`useRef:` Accessing and persisting mutable values across renders without causing re-renders.
+> Explanation: useRef is used to create mutable references that persist across renders. It is commonly used to access DOM elements, store previous values, or manage mutable variables without triggering re-renders.
+
+### 7. Class vs Functional components
+ Functional components are leaner and more flexible. It's easier to work with state because we have React hooks that help handle state and side effects. 
+
+
 ### Fragments
-### Class vs functional components
+
 ### pure components
 ### Higher Order Component
 ### npm/ yarn
+* npm: npm installs packages sequentially, which can lead to slower installation times for large projects with many dependencies.
+* Yarn: Yarn uses parallel and caching mechanisms for dependency resolution, which can result in faster and more efficient package installations.
 
 ## Javascript
-Callback function
-Async function / await
-Spread, rest, destructure, default - example
-promise
-setTimeout, interval
-hoisting
-var, let, const
-closure
-currying
-protoype inheritance
+
+### 1. Callback Function: A callback function is a function passed as an argument to another function and is executed after the completion of that function
+
+### 2.Async Function / Await: Async functions in JavaScript allow you to write asynchronous code using the async keyword and await the result of a promise inside the function.
+
+Spread, Rest, Destructure, Default:
+
+### 3. Spread: The spread operator (...) is used to expand elements of an iterable (e.g., arrays, strings) into individual elements.
+
+### 4. Rest: The rest parameter (...) is used in function definitions to collect multiple arguments into an array.
+
+### 5. Destructure: Destructuring allows you to extract values from objects or arrays and assign them to variables.
+
+### 6. Promise: A Promise is an object representing the eventual completion or failure of an asynchronous operation and its resulting value.
+
+### 7. setTimeout, setInterval: 
+* setTimeout: The setTimeout function is used to execute a function or code snippet after a specified delay (in milliseconds).
+* setInterval: The setInterval function is used to repeatedly execute a function or code snippet at specified intervals (in milliseconds).
+
+### 8. Hoisting:
+
+Definition: Hoisting is a JavaScript behavior where variable and function declarations are moved to the top of their containing scope during the compilation phase.
+
+### 9. var, let, const:
+
+* var: Declares a variable with function scope or global scope.
+* let: Declares a block-scoped variable that can be reassigned.
+* const: Declares a block-scoped variable that cannot be reassigned (immutable).
+
+
+### 10. Closure:
+
+Definition: Closure is a JavaScript feature where a function retains access to its parent scope, even after the parent function has finished executing.
+
+### 11. Currying: Currying is a technique in functional programming where a function with multiple arguments is transformed into a sequence of functions, each taking a single argument.
+
+### 12. Prototype Inheritance:
+
+Prototype-based inheritance is a way of creating objects in JavaScript where objects inherit properties and methods from a prototype object.
+
 
 ## Typescript
 
+TypeScript is a strongly typed superset of JavaScript that compiles to plain JavaScript. TypeScript allows you to define types for variables, function parameters, return types, and more. This static typing helps catch type-related errors during development, leading to more robust and predictable code.
+
 ## CSS
 ### CSS frameworks
-### SASS/SCSS
+### SASS/SCSS - Variables, nested styles, partials, imports, mixins, inheritance
+
 ### styled components
 ### emotion
 ### Position Attributes 
-### Pseudo-Element and Pseudo-Class:
+### Pseudo-Element - Pseudo-elements are used to style parts of an element, such as adding content before or after the actual content of an element. `::before, :: after`
+
+
+### Pseudo-Class: Pseudo-classes are used to define special states of an element, such as its hover state, active state, or its position in the document tree. `:hover, :active, :focus`
 ### Box model
 ### 
 
