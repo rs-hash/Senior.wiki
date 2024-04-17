@@ -44,7 +44,6 @@
 
 # ADD TO CART
 
-
 ## User Interface Design:
 
 * `Add to Cart Button`: Design a prominent and intuitive "Add to Cart" button that is easily accessible on product detail pages.
@@ -56,6 +55,10 @@
 * `Inventory Check`: Implement logic to check product availability and display appropriate messages if a product is out of stock.
 * `Variants and Options`: If products have variants (e.g., size, color), provide selectors or dropdowns for users to choose their preferred options before adding to the cart.
 * `Guest vs. Logged-in Users`: Handle scenarios differently for guest users (not logged in) and logged-in users (with a user account). For example, you may want to save cart items temporarily for guests and persist them upon login.
+* Persist the cart state on the server-side, either in a `session storage (for guest users)` or in a `user-specific database (for logged-in users)`
+* Store cart items temporarily in local storage or session storage on the client-side.
+* Use a `unique identifier (e.g., session ID)` to associate cart items with guest users.
+* Upon user registration or login,` transfer the guest cart items to the user's permanent cart` in the backend.
 ## State Management:
 
 * `Local State`: Use local state management (e.g., React's useState hook) for managing cart items within the product detail page or modal.
