@@ -7,11 +7,20 @@
 
 ## Performance Optimization:
 
+* `core web vitals`:'LCP, INP, CLS`, Loading, interactivity, stability
+* `optimize images and media`- WebP, lazy load, src-set, sizes, compress, loading='lazy'
+* Eliminate `Render blocking resources`
+* Server caching, client caching
+* `cdn`
+* `http2`
 * `Webpack, Rollup`: Bundlers to optimize and bundle JavaScript, CSS, and assets for production.
 * `Code splitting`: Technique to split the code into smaller chunks and load them on demand, improving initial load times.
 * `Lazy loading`: Loading components or assets only when they are needed, reducing initial page load size.
 * `Service Workers`: Utilized for caching assets and enabling offline functionality.
 * `Image optimization tools`: Tools like ImageMagick, Squoosh, or services like Cloudinary for optimizing images to reduce file size without compromising quality.
+* Improve CLS
+* `pageSpeed, Lighthouse, Performance Insights`
+* `Virtualize large lists`
 ## API Integration:
 
 * `Axios, Fetch API`: Libraries for making HTTP requests and handling API integrations.
@@ -37,7 +46,9 @@
 * `CI/CD pipelines`: Using tools like `Jenkins, GitLab CI/CD, or GitHub Actions` for automated testing, building, and deploying front-end code.
 * `Containerization`: `Docker` for containerizing applications and ensuring consistency across development, testing, and production environments.
 ## Accessibility:
-
+* [react-axe] is a library that audits a React application and logs any accessibility issues to the Chrome DevTools console. 
+* It uses the open-source [axe](https://github.com/dequelabs/axe-core) testing library to flag any issues and their severity.
+* `eslint-plugin-jsx-a11y` is an ESLint plugin that identifies and enforces a number of accessibility rules directly in your JSX.
 * `Lighthouse`: A tool for auditing web page accessibility, performance, SEO, and best practices.
 * `Screen readers`: Testing with screen readers like `NVDA, VoiceOver, JAWS` to ensure accessibility for users with disabilities.
 * `Semantic HTML, ARIA`: Using semantic HTML elements and ARIA attributes for better accessibility and screen reader compatibility.
