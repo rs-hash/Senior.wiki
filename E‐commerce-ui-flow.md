@@ -28,6 +28,10 @@
 * `API mocking tools`: Tools like JSONPlaceholder or MirageJS for mocking API responses during development and testing.
 ## Security:
 
+* `dom-purify`
+* `npm-outdated`, `npm-audit`
+* `CSP` to avoid XSS
+* `Fortify`, `JAF`
 * `Content Security Policy (CSP)`: Setting policies to mitigate XSS attacks by controlling which resources can be loaded on a page.
 * `Cross-Origin Resource Sharing (CORS)`: Configuring server-side policies to control access to resources from different origins.
 * `Data encryption`: Using HTTPS to encrypt data in transit and implementing encryption standards for sensitive data storage.
