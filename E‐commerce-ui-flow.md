@@ -1,6 +1,7 @@
 # BASICS
 ## INTRO
 ## AMP
+### story
 * Firstly, our project uses Bloomreach CMS as the backbone of our content management strategy. It allows us to efficiently create, manage, and deliver content across various channels, ensuring a seamless user experience.
 
 * On the front-end side, we utilize React extensively. React's component-based architecture empowers us to build highly interactive and scalable user interfaces. Its virtual DOM and state management capabilities are good for responsive single-page applications.
@@ -19,7 +20,7 @@
 
 
 
-
+### other 
 * We use Bloomreach CMS for backend content management, content creators use it to update the content
 * Front-end of the project is built using a combination of FreeMarker, React, and web components, redesign is aiming to make more of React components
 * FreeMarker is used for server-side templating ( content comes from the backend / server ) and how it integrates with the backend CMS.
@@ -33,8 +34,10 @@
 * Integrated progressive web app features
 
 ## OTHER EXPERIENCE
+## RECENT CHALLENGES
 
 ## TOOLS
+
 
 ### user engagementt, monitoring, accessibility, performance, security
 ## React components - examples
