@@ -281,3 +281,26 @@ Babel is a popular `JavaScript compiler` that allows developers to write code us
 * Make sure to add any installed plugins or presets to your .eslintrc configuration file under the plugins and extends sections.
 * npx eslint .
 * Replace . with the path to the files or directories you want to lint. ESLint will output any linting errors, warnings, or suggestions based on your configuration.
+
+### webpack
+* webpack is a static module bundler for modern JavaScript applications. When webpack processes your application, it internally builds a [dependency graph](https://webpack.js.org/concepts/dependency-graph/) from one or more entry points and then combines every module your project needs into one or more bundles, which are static assets to serve your content from.
+
+* [Entry](https://webpack.js.org/concepts/#entry) - An entry point indicates which module webpack should use to begin building out its internal [dependency graph](https://webpack.js.org/concepts/dependency-graph/)
+* [Output](https://webpack.js.org/concepts/#output) - The output property tells webpack where to emit the bundles it creates and how to name these files
+* [Loaders](https://webpack.js.org/concepts/#loaders) - webpack only understands JavaScript and JSON files. Loaders allow webpack to process other types of files and convert them into valid [modules](https://webpack.js.org/concepts/modules) that can be consumed by your application and added to the dependency graph.
+* [Plugins](https://webpack.js.org/concepts/#plugins) - While loaders are used to transform certain types of modules, plugins can be leveraged to perform a wider range of tasks like bundle optimization, asset management and injection of environment variables.
+* [Mode](https://webpack.js.org/concepts/#mode) - By setting the mode parameter to either development, production or none, you can enable webpack's built-in optimizations that correspond to each environme
+
+`Types of modules uses`
+* An [ES2015 import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import) statement
+* A [CommonJS](https://wiki.commonjs.org/wiki/Modules/1.1) require() statement
+* An [AMD](https://github.com/amdjs/amdjs-api/blob/master/AMD.md) define and require statement
+* An [@import statement](https://developer.mozilla.org/en-US/docs/Web/CSS/@import) inside of a css/sass/less file.
+
+### Module Federation - Micro front end
+* Multiple separate builds should form a single application. These separate builds act like containers and can expose and consume code between builds, creating a single, unified application.
+
+* This is often known as Micro-Frontends, but is not limited to that.
+### Hot Module replacement
+
+Hot Module Replacement (HMR) exchanges, adds, or removes [modules](https://webpack.js.org/concepts/modules/) while an application is running, without a full reload. This can significantly speed up development in a few ways:
