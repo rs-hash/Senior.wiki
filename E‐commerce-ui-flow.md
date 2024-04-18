@@ -7,8 +7,27 @@
 * Use FreeMarker templates (*.ftl files) to create the basic structure of your web page or component on the server side.
 * Insert placeholders or markers in the FreeMarker templates where React components will be rendered.
 * Use FreeMarker to pass data from the server to your React components
+* I've done performance optimization - improving CLS
+* Fixed issue- flash of unstyled content
+* Deployed newsroom branch of ameriprise
+* Integrated progressive web app features
 
-## React components
+## OTHER EXPERIENCE
+
+## TOOLS
+
+### user engagementt, monitoring, accessibility, performance, security
+## React components - examples
+## Performance story
+## Accessibility- story
+## Security - story - secure checkout payment methods
+## Design patterns
+## Compare React & other Librarries
+## REdux and other state management tools, Redux, React Query
+## Typescript
+## Add to cart, checkout, sameday delivery, search and other design concepts
+
+## Behavioural
 
 ## Front-end Frameworks and Libraries:
 
