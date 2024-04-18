@@ -79,26 +79,26 @@ function MessageComponent({ messagePromise }) {
 * [useMemo](https://react.dev/reference/react/useMemo) lets you cache the result of an expensive calculation.
 * [useCallback](https://react.dev/reference/react/useCallback) lets you cache a function definition before passing it down to an optimized component.
 ### useMemo
-> ` useMemo is a React Hook that lets you cache the result of a calculation between re-renders.`
+* > ` useMemo is a React Hook that lets you cache the result of a calculation between re-renders.`
 * Pass a calculation function you need to render, and a dependency array
 
-> `when to use`
+* > `when to use`
 * If a calculation takes more than 1ms, makes sense to memo that value
 * useMemo won’t make the first render faster. It only helps you skip unnecessary work on updates. - CPU throttling to check if it works
 
-> `Optimizing with useMemo is only valuable in a few cases:`
+* > `Optimizing with useMemo is only valuable in a few cases:`
 
 * The calculation you’re putting in useMemo is noticeably slow, and its dependencies rarely change.
 * You pass it as a prop to a component wrapped in [memo.](https://react.dev/reference/react/memo) You want to skip re-rendering if the value hasn’t changed. Memoization lets your component re-render only when dependencies aren’t the same.
 * The value you’re passing is later used as a dependency of some Hook. For example, maybe another useMemo calculation value depends on it. Or maybe you are depending on this value from [useEffect.](https://react.dev/reference/react/useEffect)
 
-> `In practice, you can make a lot of memoization unnecessary by following a few principles:`
+* > `In practice, you can make a lot of memoization unnecessary by following a few principles:`
 
 * When a component visually wraps other components, let it [accept JSX as children.](https://react.dev/learn/passing-props-to-a-component#passing-jsx-as-children) This way, when the wrapper component updates its own state, React knows that its children don’t need to re-render.
 
 ### useCallback
 
-> `useCallback is a React Hook that lets you cache a function definition between re-renders.`
+* > `useCallback is a React Hook that lets you cache a function definition between re-renders.`
 
 You need to pass two things to useCallback:
 
@@ -118,7 +118,7 @@ You need to pass two things to useCallback:
 
 * useCallback does not prevent creating the function. You’re always creating a function (and that’s fine!), but React ignores it and gives you back a cached function if nothing changed.
 
-> `In practice, you can make a lot of memoization unnecessary by following a few principles:`
+* > `In practice, you can make a lot of memoization unnecessary by following a few principles:`
 
 * When a component visually wraps other components, let it [accept JSX as children.](https://react.dev/learn/passing-props-to-a-component#passing-jsx-as-children) Then, if the wrapper component updates its own state, React knows that its children don’t need to re-render.
 
@@ -127,7 +127,14 @@ You need to pass two things to useCallback:
 * useTransition is a React Hook that lets you update the state without blocking the UI. ( If we wrap a function inside startTansition, we tell react that it is low priority ) Other state updates will execute and then the setState inside startTransition will be updated. If not both will be batched together which may block the rendering
 
 * useTransition does not take any parameters.
-> `useTransition returns an array with exactly two items:`
+* > `useTransition returns an array with exactly two items:`
 
 * The isPending flag that tells you whether there is a pending Transition.
 * The [startTransition function](https://react.dev/reference/react/useTransition#starttransition) that lets you mark a state update as a Transition.
+
+### useDeferredValue
+
+* useDeferredValue is a React Hook that lets you defer updating a part of the UI.
+* Showing stale content while fresh content is loading
+* During the initial render, the deferred value will be the same as the value you provided.
+* During updates, the deferred value will “lag behind” the latest value. In particular, React will first re-render without updating the deferred value, and then try to re-render with the newly received value in the background.
