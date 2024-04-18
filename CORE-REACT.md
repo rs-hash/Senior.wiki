@@ -72,3 +72,14 @@ function MessageComponent({ messagePromise }) {
 
 * [COMMON-REACT-CONCEPTS](https://github.com/ramyaselvaraj817/Senior/wiki/COMMON-REACT-CONCEPTS)
 * [React Code](https://github.com/ramyaselvaraj817/Senior/wiki/REACT-CODE-SAMPLES)
+
+## SHORT CONCEPTS
+
+### Performance hooks
+
+### useMemo
+* useMemo is a React Hook that lets you cache the result of a calculation between re-renders.
+* Pass a calculation function you need to render, and a dependency array
+`when to use`
+* If a calculation takes more than 1ms, makes sense to memo that value
+* useMemo won’t make the first render faster. It only helps you skip unnecessary work on updates. - CPU throttling to check if it works
