@@ -47,3 +47,12 @@ You need to pass two things to useCallback:
 `In practice, you can make a lot of memoization unnecessary by following a few principles:`
 
 * When a component visually wraps other components, let it [accept JSX as children.](https://react.dev/learn/passing-props-to-a-component#passing-jsx-as-children) Then, if the wrapper component updates its own state, React knows that its children don’t need to re-render.
+
+## useTransition 
+* useTransition is a React Hook that lets you update the state without blocking the UI. ( If we wrap a function inside startTansition, we tell react that it is low priority ) Other state updates will execute and then the setState inside startTransition will be updated. If not both will be batched together which may block the rendering
+
+* useTransition does not take any parameters.
+> `useTransition returns an array with exactly two items:`
+
+* The isPending flag that tells you whether there is a pending Transition.
+* The [startTransition function](https://react.dev/reference/react/useTransition#starttransition) that lets you mark a state update as a Transition.
