@@ -1,8 +1,28 @@
 # BASICS
+## INTRO
 ## AMP
-* Bloomreach CMS for backend content management.
+* Firstly, our project uses Bloomreach CMS as the backbone of our content management strategy. It allows us to efficiently create, manage, and deliver content across various channels, ensuring a seamless user experience.
+
+* On the front-end side, we utilize React extensively. React's component-based architecture empowers us to build highly interactive and scalable user interfaces. Its virtual DOM and state management capabilities are good for responsive single-page applications.
+
+* Complementing React, we use web components for reusable and encapsulated UI elements. These components promote modularity and reusability, enhancing the maintainability of our codebase.
+
+* Our server-side templating is handled efficiently with FreeMarker templates where data from the backend CMS or other data sources is fetched and integrated into the templates. placeholders or markers in the FreeMarker templates are where React components will be rendered & enable us to generate dynamic HTML content .
+
+* In our development workflow, Jenkins serves as our automation server for continuous integration and delivery. It automates our build, test, and deployment processes, ensuring code quality and facilitating collaboration among team members.
+
+* For testing, we rely on Jest and React Testing Library. Jest, being a robust JavaScript testing framework, allows us to write comprehensive unit tests for React components and utilities. React Testing Library complements this by emphasizing user interactions and behavior testing, contributing to our test-driven development approach.
+
+* To manage our assets, optimize code, and handle dependencies, we use Webpack as our module bundler and build tool. Webpack's features like code splitting, asset optimization, and hot module replacement streamline our development workflow and enhance performance.
+
+* Overall, our tech stack is carefully orchestrated to deliver a scalable, performant, and maintainable web application. The integration of these technologies enables us to meet business objectives, maintain code quality, and ensure a delightful user experience for our audience."
+
+
+
+
+* We use Bloomreach CMS for backend content management, content creators use it to update the content
 * Front-end of the project is built using a combination of FreeMarker, React, and web components, redesign is aiming to make more of React components
-* FreeMarker is used for server-side templating and how it integrates with the backend CMS.
+* FreeMarker is used for server-side templating ( content comes from the backend / server ) and how it integrates with the backend CMS.
 * FreeMarker templates are processed on the server-side, where data from the backend CMS or other data sources is fetched and integrated into the templates.
 * Use FreeMarker templates (*.ftl files) to create the basic structure of your web page or component on the server side.
 * Insert placeholders or markers in the FreeMarker templates where React components will be rendered.
@@ -211,3 +231,50 @@
 
 * Conduct thorough testing of the "Add to Cart" flow, including unit testing, integration testing, and end-to-end testing to identify and address bugs, edge cases, and performance issues.
 * Collaborate with QA teams to perform regression testing, usability testing, and compatibility testing across different devices and browsers.
+
+## terms & definitions
+
+### custom element
+* a custom element attaches shadow DOM to itself, encapsulating its DOM/CSS:
+* Shadow DOM is local to the component and defines its internal structure, scoped CSS, and encapsulates your implementation details.
+* Shadow DOM composes different DOM trees together using the <slot> element. Slots are placeholders inside your component that users can fill with their own markup
+  Hands down the most useful feature of shadow DOM is scoped CSS:
+* CSS selectors from the outer page don't apply inside your component.
+* Styles defined inside don't bleed out. They're scoped to the host element.
+* Web components can style themselves too, by using the :host selector.
+
+`shadow dom`
+* Shadow DOM enables you to attach a DOM tree to an element, and have the internals of this tree hidden from JavaScript and CSS running in the page.
+There are some bits of shadow DOM terminology to be aware of:
+
+* Shadow host: The regular DOM node that the shadow DOM is attached to.
+* Shadow tree: The DOM tree inside the shadow DOM.
+* Shadow boundary: the place where the shadow DOM ends, and the regular DOM begins.
+* Shadow root: The root node of the shadow tree.
+
+### Babel
+
+Babel is a popular `JavaScript compiler` that allows developers to write code using the latest ECMAScript (ES) syntax and features while ensuring compatibility with older browsers and environments. It is primarily used for `transpiling modern JavaScript code into a backward-compatible version` that can run on a wide range of browsers and platforms.
+
+*  install Babel and its necessary packages as development dependencies in your React project. You typically need `@babel/core`, `@babel/preset-env`, `@babel/preset-react`, and any other plugins or presets you plan to use.
+* Create a Babel configuration file named .babelrc in the root directory of your project. This file specifies the presets, plugins, and other settings for Babel
+
+```jsx
+{
+  "presets": [
+    "@babel/preset-env",
+    "@babel/preset-react"
+  ]
+}
+
+```
+* For Webpack, you'll need to add babel-loader to your Webpack configuration to process JavaScript files through Babel. Install babel-loader as a development dependency
+
+### Lint
+
+* Linting in a React project involves using a linting tool to analyze your code for potential errors, stylistic issues, and adherence to coding standards
+* `npm install --save-dev eslint`
+* `npx eslint --init` Run the following command in your project directory to create the initial .eslintrc file
+* Make sure to add any installed plugins or presets to your .eslintrc configuration file under the plugins and extends sections.
+* npx eslint .
+* Replace . with the path to the files or directories you want to lint. ESLint will output any linting errors, warnings, or suggestions based on your configuration.
