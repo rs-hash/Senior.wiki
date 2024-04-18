@@ -1,15 +1,29 @@
 # BASICS
+## AMP
+* Bloomreach CMS for backend content management.
+* Front-end of the project is built using a combination of FreeMarker, React, and web components, redesign is aiming to make more of React components
+* FreeMarker is used for server-side templating and how it integrates with the backend CMS.
+* FreeMarker templates are processed on the server-side, where data from the backend CMS or other data sources is fetched and integrated into the templates.
+* Use FreeMarker templates (*.ftl files) to create the basic structure of your web page or component on the server side.
+* Insert placeholders or markers in the FreeMarker templates where React components will be rendered.
+* Use FreeMarker to pass data from the server to your React components
+
+## React components
+
 ## Front-end Frameworks and Libraries:
 
 * `React, Vue.js, Angular`: These frameworks/libraries provide structured ways to build interactive user interfaces and manage state efficiently.
 * `Next.js, Nuxt.js`: Frameworks built on top of React and Vue.js respectively, offering `server-side rendering (SSR), static site generation (SSG)`, and other performance optimizations.
 * `Redux, Vuex, NgRx`: State management libraries for managing complex application states, such as user sessions, shopping carts, and UI states.
-
+## Newly learnt
+* breadcrumbs to timestams added in performance panel
+* cross site cookies are gonna be deprecated soon - we can find by samesite = none
 ## Performance Optimization:
 
 * `core web vitals`:'LCP, INP, CLS`, Loading, interactivity, stability
-* `optimize images and media`- WebP, lazy load, src-set, sizes, compress, loading='lazy'
+* `optimize images and media`- WebP, lazy load, src-set, sizes, compress, loading='lazy', react-lazy-load-image-component, placeholder image, blur
 * Eliminate `Render blocking resources`
+* Remove unused css `purgeCSSPlugin`
 * Server caching, client caching
 * `cdn`
 * `http2`
@@ -18,8 +32,10 @@
 * `Lazy loading`: Loading components or assets only when they are needed, reducing initial page load size.
 * `Service Workers`: Utilized for caching assets and enabling offline functionality.
 * `Image optimization tools`: Tools like ImageMagick, Squoosh, or services like Cloudinary for optimizing images to reduce file size without compromising quality.
-* Improve CLS
-* `pageSpeed, Lighthouse, Performance Insights`
+* elements affect LCP : `image`, `block` , `video`, `background-image`
+* improve LCP : `responsive images`, `compress`, `WebP`, `image cdn`, `server-push` - push critical content by server, `http2`
+* Improve CLS - `width, height`, `skeleton pattern`, `reserved space for banners & dynamic content` `aspect-ratio` for images, use low resolution placeholder images till it loads
+* `pageSpeed, Lighthouse, Performance Insights, devtools performance, web-vitals extension`- timings section shows First Paint, Largest Contentful paint and the node  Layoutshift. It has Network, Animation, Layout shift, Frames,Main - task & timings, `Crux - chrome user experience data`
 * `Virtualize large lists`
 ## API Integration:
 
