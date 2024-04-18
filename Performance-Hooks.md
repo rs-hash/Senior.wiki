@@ -3,14 +3,14 @@
 useMemo is a React Hook that lets you cache the result of a calculation between re-renders.
 
 need to pass two things to useMemo:
-A calculation function that takes no arguments, like () =>, and returns what you wanted to calculate.
-A list of dependencies including every value within your component that’s used inside your calculation.
+* A calculation function that takes no arguments, like () =>, and returns what you wanted to calculate.
+* A list of dependencies including every value within your component that’s used inside your calculation.
 
 `when to use`
 * If a calculation takes more than 1ms, makes sense to memo that value
 * useMemo won’t make the first render faster. It only helps you skip unnecessary work on updates. - CPU throttling to check if it works
 
-`Optimizing with useMemo  is only valuable in a few cases:`
+`Optimizing with useMemo is only valuable in a few cases:`
 
 * The calculation you’re putting in useMemo is noticeably slow, and its dependencies rarely change.
 * You pass it as a prop to a component wrapped in [memo.](https://react.dev/reference/react/memo) You want to skip re-rendering if the value hasn’t changed. Memoization lets your component re-render only when dependencies aren’t the same.
