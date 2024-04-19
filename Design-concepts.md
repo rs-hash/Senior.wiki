@@ -1,4 +1,3 @@
-Design concepts
 
 # ADD TO CART
 
@@ -56,3 +55,12 @@ Design concepts
 
 * Conduct thorough testing of the "Add to Cart" flow, including unit testing, integration testing, and end-to-end testing to identify and address bugs, edge cases, and performance issues.
 * Collaborate with QA teams to perform regression testing, usability testing, and compatibility testing across different devices and browsers.
+
+## Cart checkout 
+## Security of cart checkout - payment methods
+## sameday delivery
+## Product Search and Recommendation Engine
+## User Authentication and Authorization
+## Order Management System
+## Shipping and Delivery Optimization
+## Inventory Management System:
