@@ -75,7 +75,7 @@ function MessageComponent({ messagePromise }) {
 
 ## SHORT CONCEPTS
 
-### Performance hooks
+## Performance hooks
 * [useMemo](https://react.dev/reference/react/useMemo) lets you cache the result of an expensive calculation.
 * [useCallback](https://react.dev/reference/react/useCallback) lets you cache a function definition before passing it down to an optimized component.
 ### useMemo
@@ -138,3 +138,20 @@ You need to pass two things to useCallback:
 * Showing stale content while fresh content is loading
 * During the initial render, the deferred value will be the same as the value you provided.
 * During updates, the deferred value will “lag behind” the latest value. In particular, React will first re-render without updating the deferred value, and then try to re-render with the newly received value in the background.
+
+## Resource hooks
+### use
+
+use is a React Hook that lets you read the value of a resource like a [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) or [context](https://react.dev/learn/passing-data-deeply-with-context).
+
+```jsx
+import { use } from 'react';
+
+function MessageComponent({ messagePromise }) {
+  const message = use(messagePromise);
+  const theme = use(ThemeContext);
+
+
+```
+
+Unlike [useContext](https://react.dev/reference/react/useContext), use can be called in conditionals and loops like if
