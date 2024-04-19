@@ -155,3 +155,31 @@ function MessageComponent({ messagePromise }) {
 ```
 
 Unlike [useContext](https://react.dev/reference/react/useContext), use can be called in conditionals and loops like if
+
+## Effect hooks
+### useEffect
+
+* useEffect is a React Hook that lets you [synchronize a component with an external system.](https://react.dev/learn/synchronizing-with-effects)
+* API calls, event listeners, setTimeout, interval
+
+* You need to pass two arguments to useEffect:
+
+* A setup function with setup code that connects to that system.
+* It should return a cleanup function with cleanup code that disconnects from that system.
+* A list of dependencies including every value from your component used inside of those functions.
+* React calls your setup and cleanup functions whenever it’s necessary, which may happen multiple times:
+
+* Your setup code runs when your component is added to the page (mounts).
+* After every re-render of your component where the dependencies have changed:
+* First, your cleanup code runs with the old props and state.
+* Then, your setup code runs with the new props and state.
+* Your cleanup code runs one final time after your component is removed from the page (unmounts).
+
+`Caveats`
+
+* If your Effect depends on an object or a function created during rendering, it might run too often. For example, this Effect re-connects after every render because the options object is [different for every render:](https://react.dev/learn/removing-effect-dependencies#does-some-reactive-value-change-unintentionally)
+* No dependency array: re-runs after every render
+
+`Remove unnecessary Effect`
+* You don’t need Effects to transform data for rendering
+* You don’t need Effects to handle user events.
