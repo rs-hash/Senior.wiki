@@ -80,6 +80,22 @@ function Example() {
 ```
 ### Redux
 
+### Core
+ the data flow in Redux Toolkit involves
+
+## Basics: 
+* The `state`, the source of truth that drives our app;
+* The `view`, a declarative description of the UI based on the current state
+* The `actions`, the events that occur in the app based on user input, and trigger updates in the state
+
+###  FLOW
+* The current Redux application state lives in an object called the store . 
+`const store = configureStore({ reducer: counterReducer })`
+* dispatching actions using action creators `store.dispatch({ type: 'counter/increment' })`
+* updating the store's state through reducers
+* subscribing to changes in the store's state in components using the useSelector hook.  `const someState = useSelector((state) => state.sliceName.someKey);`
+* This streamlined process simplifies state management and ensures that components always reflect the latest state from the Redux store
+
 * State describes the condition of the app at a specific point in time
 * The UI is rendered based on that state
 * When something happens (such as a user clicking a button), the state is updated based on what occurred
