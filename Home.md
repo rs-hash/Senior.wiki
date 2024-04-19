@@ -6,3 +6,4 @@ Welcome to the wiki!
 * [CORE-REACT](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
 * [State-Management-in-React](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
 * [Behavioural](https://github.com/rs-hash/Senior/wiki/Behavioural)
+* [Tools-used](https://github.com/rs-hash/Senior/wiki/Tools-used)
