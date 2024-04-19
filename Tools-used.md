@@ -1,5 +1,5 @@
 Tools used
 
-Monitoring
-Measuring
-Logging
+* Monitoring
+* Measuring
+* Logging
