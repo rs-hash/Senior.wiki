@@ -28,6 +28,19 @@ State is the engine of the React app, since state only updates the UI
 * If the data is not cached or expired, React Query executes the query function to fetch data from the server. Once the data is fetched, it updates the cache with the new data.
 * Mutations triggered by useMutation update the server-side data and automatically update related query results in the cache, ensuring that components always display up-to-date data.
 
+### useQuery Hook:
+* useQuery is a React Query hook used for data fetching. It takes a query key and an asynchronous function (query function) as arguments.
+* When a component mounts, useQuery executes the query function to fetch data.
+* If the data is already cached and within its expiry period, useQuery returns the cached data without making a network request. Otherwise, it fetches the data from the server and updates the cache.
+### Mutations:
+* Mutations in React Query are used for modifying data on the server, such as creating, updating, or deleting resources.
+* React Query provides the useMutation hook to handle mutation operations. It takes a mutation function as an argument and returns a tuple with the mutation function and mutation status (loading, error, data).
+* After a mutation is successfully executed (optimistically or after confirmation from the server), React Query automatically updates the affected query results in the cache, ensuring data consistency.
+### Invalidation:
+* React Query supports various invalidation strategies to manage cached data and keep it synchronized with the server.
+* Manual Invalidation: Developers can manually invalidate specific queries using the queryClient.invalidateQueries method. This triggers a refetch of the invalidated queries.
+* Automatic Invalidation: React Query can automatically invalidate cached data based on predefined rules, such as cache expiry times or mutation results. For example, after a successful mutation that modifies data, related queries can be automatically invalidated to fetch fresh data.
+
 ```jsx
 
 import {
