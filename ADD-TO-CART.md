@@ -15,6 +15,20 @@
 
 # ADD TO CART
 
+* product name, image, price,variants, sizes and possibly a brief description or key features, quantity
+* categorized and filtered - relevance, price, or popularity
+* Pickup, delivery, shipping, when we can get it, return policy
+* UI - visual feedback, button, cart preview 
+* Logic - stock availability check, recommend related products, guest vs logged in users, session/local storage, session ID, cart context, 
+* Routes, React query, payment gateway, caching front end
+* Backend - concurrency, session management, different endpoints - GET, POST, Update, Delete
+* Performance optimization - minimize network request, caching,code splitting, compress images, right size, prefetching, lazy loading, PWA -offline, caching, background sync - Lighthouse, Google PageSpeed Insights, crux dashboard
+* Input validation, error handling
+* desktop, mobile, tablet
+* Google analytics - conversion rates, cart abandment rate, user journey
+* A/B testing, unit testing, integration,end to end
+*  WCAG guidelines, providing keyboard navigation, and using semantic HTML elements with appropriate ARIA attributes
+
 ## 1. Understanding the requirements
 Understanding the requirements for building an "Add to Cart" functionality from a product listing page perspective involves considering several key features and user interactions.
 ### Product Listings
