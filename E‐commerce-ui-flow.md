@@ -1,39 +1,6 @@
 # BASICS
-## INTRO
-## AMP
-### story
-* Firstly, our project uses Bloomreach CMS as the backbone of our content management strategy. It allows us to efficiently create, manage, and deliver content across various channels, ensuring a seamless user experience.
-
-* On the front-end side, we utilize React extensively. React's component-based architecture empowers us to build highly interactive and scalable user interfaces. Its virtual DOM and state management capabilities are good for responsive single-page applications.
-
-* Complementing React, we use web components for reusable and encapsulated UI elements. These components promote modularity and reusability, enhancing the maintainability of our codebase.
-
-* Our server-side templating is handled efficiently with FreeMarker templates where data from the backend CMS or other data sources is fetched and integrated into the templates. placeholders or markers in the FreeMarker templates are where React components will be rendered & enable us to generate dynamic HTML content .
-
-* In our development workflow, Jenkins serves as our automation server for continuous integration and delivery. It automates our build, test, and deployment processes, ensuring code quality and facilitating collaboration among team members.
-
-* For testing, we rely on Jest and React Testing Library. Jest, being a robust JavaScript testing framework, allows us to write comprehensive unit tests for React components and utilities. React Testing Library complements this by emphasizing user interactions and behavior testing, contributing to our test-driven development approach.
-
-* To manage our assets, optimize code, and handle dependencies, we use Webpack as our module bundler and build tool. Webpack's features like code splitting, asset optimization, and hot module replacement streamline our development workflow and enhance performance.
-
-* Overall, our tech stack is carefully orchestrated to deliver a scalable, performant, and maintainable web application. The integration of these technologies enables us to meet business objectives, maintain code quality, and ensure a delightful user experience for our audience."
-
-
-
-### other 
-* We use Bloomreach CMS for backend content management, content creators use it to update the content
-* Front-end of the project is built using a combination of FreeMarker, React, and web components, redesign is aiming to make more of React components
-* FreeMarker is used for server-side templating ( content comes from the backend / server ) and how it integrates with the backend CMS.
-* FreeMarker templates are processed on the server-side, where data from the backend CMS or other data sources is fetched and integrated into the templates.
-* Use FreeMarker templates (*.ftl files) to create the basic structure of your web page or component on the server side.
-* Insert placeholders or markers in the FreeMarker templates where React components will be rendered.
-* Use FreeMarker to pass data from the server to your React components
-* I've done performance optimization - improving CLS
-* Fixed issue- flash of unstyled content
-* Deployed newsroom branch of ameriprise
-* Integrated progressive web app features
-
-## OTHER EXPERIENCE
+* [Experience](https://github.com/rs-hash/Senior/wiki/Experience-%E2%80%90-Projects)
+* [Tools](https://github.com/rs-hash/Senior/wiki/Tools)
 ## RECENT CHALLENGES
 
 ## TOOLS
