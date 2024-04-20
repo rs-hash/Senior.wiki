@@ -74,7 +74,36 @@ productsArray = [
 * Store cart items temporarily in `local storage or session storage` on the client-side.
 * Use a `unique identifier (e.g., session ID)` to associate cart items with guest users.
 * Upon user registration or login,` transfer the guest cart items to the user's permanent cart` in the backend.
+* `useLocalStorage hook` to store data
 
+```jsx
+import { useState } from 'react';
+
+const useLocalStorage = (key, initialValue) => {
+  // Get initial value from localStorage or use initialValue if not present
+  const storedValue = localStorage.getItem(key) ? JSON.parse(localStorage.getItem(key)) : initialValue;
+
+  // State to store the current value
+  const [value, setValue] = useState(storedValue);
+
+  // Function to update localStorage and state value
+  const updateValue = newValue => {
+    setValue(newValue);
+    localStorage.setItem(key, JSON.stringify(newValue));
+  };
+
+  // Function to remove item from localStorage and state
+  const removeValue = () => {
+    localStorage.removeItem(key);
+    setValue(null);
+  };
+
+  return [value, updateValue, removeValue];
+};
+
+export default useLocalStorage;
+
+```
 ### Logged in users
 * Store cart items in the `backend database` linked to the user's account.
 * Maintain a separate cart state for each user, allowing them to add, remove, and update items independently.
