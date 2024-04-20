@@ -49,6 +49,21 @@ Considerations: Are there `quantity restrictions` or `limits` per user or per pr
 
 ## 3.Front-end Logic
 
+```jsx
+
+productsArray = [
+ {
+    id: 1,
+    name: 'Product 1',
+    description: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
+    price: 29.99,
+    image: 'https://example.com/product1.jpg',
+    stock: 10,
+  },
+]
+
+
+```
 * `Handling Quantity`: Allow users to specify the quantity of items they want to add to the cart.
 * `Inventory Check`: Implement logic to check product availability and display appropriate messages if a product is out of stock.
 * `Variants and Options`: If products have variants (e.g., size, color), provide selectors or dropdowns for users to choose their preferred options before adding to the cart.
