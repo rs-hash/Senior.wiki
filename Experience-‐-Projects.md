@@ -1,0 +1,54 @@
+## AMP
+### story
+* Firstly, our project uses Bloomreach CMS as the backbone of our content management strategy. It allows us to efficiently create, manage, and deliver content across various channels, ensuring a seamless user experience.
+
+* On the front-end side, we utilize React extensively. React's component-based architecture empowers us to build highly interactive and scalable user interfaces. Its virtual DOM and state management capabilities are good for responsive single-page applications.
+
+* Complementing React, we use web components for reusable and encapsulated UI elements. These components promote modularity and reusability, enhancing the maintainability of our codebase.
+
+* Our server-side templating is handled efficiently with FreeMarker templates where data from the backend CMS or other data sources is fetched and integrated into the templates. placeholders or markers in the FreeMarker templates are where React components will be rendered & enable us to generate dynamic HTML content .
+
+* In our development workflow, Jenkins serves as our automation server for continuous integration and delivery. It automates our build, test, and deployment processes, ensuring code quality and facilitating collaboration among team members.
+
+* For testing, we rely on Jest and React Testing Library. Jest, being a robust JavaScript testing framework, allows us to write comprehensive unit tests for React components and utilities. React Testing Library complements this by emphasizing user interactions and behavior testing, contributing to our test-driven development approach.
+
+* To manage our assets, optimize code, and handle dependencies, we use Webpack as our module bundler and build tool. Webpack's features like code splitting, asset optimization, and hot module replacement streamline our development workflow and enhance performance.
+
+* Overall, our tech stack is carefully orchestrated to deliver a scalable, performant, and maintainable web application. The integration of these technologies enables us to meet business objectives, maintain code quality, and ensure a delightful user experience for our audience."
+
+### other 
+* We use Bloomreach CMS for backend content management, content creators use it to update the content
+* Front-end of the project is built using a combination of FreeMarker, React, and web components, redesign is aiming to make more of React components
+* FreeMarker is used for server-side templating ( content comes from the backend / server ) and how it integrates with the backend CMS.
+* FreeMarker templates are processed on the server-side, where data from the backend CMS or other data sources is fetched and integrated into the templates.
+* Use FreeMarker templates (*.ftl files) to create the basic structure of your web page or component on the server side.
+* Insert placeholders or markers in the FreeMarker templates where React components will be rendered.
+* Use FreeMarker to pass data from the server to your React components
+* I've done performance optimization - improving CLS
+* Fixed issue- flash of unstyled content
+* Deployed newsroom branch of ameriprise
+* Integrated progressive web app features
+
+## ORACLE
+* Oracle JET (JavaScript Extension Toolkit) is a collection of open source JavaScript libraries (Preact or Knockout based architectures) along with a set of Oracle contributed JavaScript libraries
+
+* Virtual DOM Architecture - Preact and typescript
+* MVVM Architecture - Knockout
+* Cookbook
+
+* The "JET Cookbook" is a resource provided by Oracle Corporation to help developers working with Oracle JET in building web and mobile applications. The JET Cookbook is essentially a collection of practical code examples, tutorials, and best practices for using Oracle JET's JavaScript and CSS libraries
+
+* Designed, implemented, and tested Preact Link, Image, Menu data driven components.
+* Implemented Oracle CorePack cookbook build commands and site.
+* Reviewed Oracle JET Security release and improved XSS, CSP, 3rd party, fortify, and companion audits, JET Audit Framework
+* Identified and reviewed security vulnerability issues and submitted reports before every JET release.
+* Developed typography, text interpolation & custom hooks.
+## SIEMENS
+* Designed and Implemented parts of IPORT Application which includes Siemens internal organization tree,
+* employee and delivery management.
+* Created custom reusable components for IPORT.
+* Optimized the application overall performance.
+## IBM
+* Implemented the complete UI with multilingual support, built-in live person, NPS in IBM Watson desk app.
+* Implemented the multi-screen interface, including login for the Cognitive Solution application.
+* Built a NodeJS app for monitoring Watson APIs.
