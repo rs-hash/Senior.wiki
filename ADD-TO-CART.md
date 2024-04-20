@@ -84,6 +84,59 @@ productsArray = [
 
 * `Local State`: Use local state management (e.g., React's useState hook) for managing cart items within the product detail page or modal.
 * `Global State`: Consider using a global state management solution (e.g., Redux, Context API) to manage cart state across multiple pages and components, ensuring consistency and accessibility.
+### Cart Context
+
+* context - cart details, addToCart, removeFromCart
+* Provider - access to all things in context
+
+```jsx
+// Create a context for managing cart state
+const CartContext = createContext();
+
+// Custom hook to access cart context
+const useCart = () => useContext(CartContext);
+
+// Cart provider component
+const CartProvider = ({ children }) => {
+  const [cartItems, setCartItems] = useState([]);
+
+  // Function to add item to cart
+  const addToCart = (productId, quantity) => {
+    const productToAdd = products.find(product => product.id === productId);
+    if (!productToAdd) return;
+
+    const updatedCartItems = [...cartItems];
+    const existingCartItem = updatedCartItems.find(item => item.product.id === productId);
+    if (existingCartItem) {
+      existingCartItem.quantity += quantity;
+    } else {
+      updatedCartItems.push({ product: productToAdd, quantity });
+    }
+
+    setCartItems(updatedCartItems);
+  };
+
+  // Function to remove item from cart
+  const removeFromCart = productId => {
+    const updatedCartItems = cartItems.filter(item => item.product.id !== productId);
+    setCartItems(updatedCartItems);
+  };
+
+  // Function to clear cart
+  const clearCart = () => {
+    setCartItems([]);
+  };
+
+  return (
+    <CartContext.Provider value={{ cartItems, addToCart, removeFromCart, clearCart }}>
+      {children}
+    </CartContext.Provider>
+  );
+};
+
+export { CartContext, useCart, CartProvider };
+
+```
 
 ## 5. Backend Integration
 
