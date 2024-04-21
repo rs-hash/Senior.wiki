@@ -12,4 +12,3 @@ Welcome to the wiki!
 
 * [State-Management-in-React](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
 * [Behavioural](https://github.com/rs-hash/Senior/wiki/Behavioural)
-* [Tools-used](https://github.com/rs-hash/Senior/wiki/Tools-used)
