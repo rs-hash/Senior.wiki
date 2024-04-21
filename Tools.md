@@ -49,13 +49,14 @@ module.exports = {
 * [Burp Suite](https://portswigger.net/burp): A security testing tool for scanning web applications for vulnerabilities.
 * [Netsparker](https://www.netsparker.com/): A web application security scanner that can identify security flaws.
 
-### Monitoring tools*
+### 3. MONITORING, ERROR, LOG
 * `Splunk` - Application, security logs
 * `Google Analytics` - digital marketing, 
 * `Adobe Analytics`  - customer journey analysis
 * `Kibana` - data visualization tool
 *  `Datadog`
-### ACCESSIBILITY
+
+### 4. ACCESSIBILITY
 * [react-axe] is a library that audits a React application and logs any accessibility issues to the Chrome DevTools console. 
 * It uses the open-source [axe](https://github.com/dequelabs/axe-core) testing library to flag any issues and their severity.
 * `eslint-plugin-jsx-a11y` is an ESLint plugin that identifies and enforces a number of accessibility rules directly in your JSX.
@@ -63,6 +64,6 @@ module.exports = {
 * `Screen readers`: Testing with screen readers like `NVDA, VoiceOver, JAWS` to ensure accessibility for users with disabilities.
 * `Semantic HTML, ARIA`: Using semantic HTML elements and ARIA attributes for better accessibility and screen reader compatibility.
 
-### Testing
+### 5. Testing
 
 
