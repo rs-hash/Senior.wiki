@@ -1,5 +1,11 @@
 Behavioural
 
+* tech stack - 
+* built cool - 
+* challenges faced -
+* collaborate -
+* how do you resolve conflicts
+* criticism
 ### Tell me about a front end project - favourite 
 ### walk me through typical wokflow of a new project
 ### hanlde conflict with a co worker
