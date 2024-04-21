@@ -5,3 +5,8 @@
 * Performance Testing
 * Test driven development
 * Security Testing
+
+TDD (Test-Driven
+Development), Jest, React
+Testing Library (RTL),
+Cypress, Karma
