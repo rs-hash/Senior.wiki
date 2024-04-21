@@ -4,6 +4,8 @@
 * I'm working as a consultant for Ameriprise Financial on the ameriprise public site redesign where I primarily work in React, I've developed reusable react components, worked on performance optimization, introduced content security policy and addressed the issues, I always make sure the site is accessible and meets the accessibility standards. Also, followed test driven development, wrote unit tests and had code coverage above 80%. 
 * Led the development of a new React & CMS driven components like Anchor links, Footer, Spotlight, Financial calculators, remove unncecessary dependencies, cleanup repo, ( webcomponentsjs, brightcove video )and others
 * Optimized for Core Web Vitals (LCP, FID/INP, CLS) using techniques like lazy loading, performance hooks, Utilized tools such as Lighthouse, Performance Insights, (Chrome Dev Tools performance profiling), WebPageTest, Webpack Bundle Analyzer  resulting in faster page load times and enhanced user experience.
+* For lab testing, I utilized developer tools such as Chrome DevTools to simulate various network conditions, device types, and performance metrics. I used features like throttling network speeds and others. 
+* For Real User Monitoring (RUM), I relied on tools like Chrome User Experience Report (CrUX) to gather real-world performance data directly from users' browsers. CrUX provided insights into actual user experiences, including metrics like First Contentful Paint (FCP), Largest Contentful Paint (LCP), and Cumulative Layout Shift (CLS). 
 * Owned critical components, ensuring timely updates and production deployment using Jenkins which includes financial calculators, Advisor site
 and Ameriprise newsroom.
 
