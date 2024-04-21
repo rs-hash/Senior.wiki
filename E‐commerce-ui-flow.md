@@ -1,6 +1,5 @@
 # BASICS
-* [Experience](https://github.com/rs-hash/Senior/wiki/Experience-%E2%80%90-Projects)
-* [Tools](https://github.com/rs-hash/Senior/wiki/Tools)
+
 ## RECENT CHALLENGES
 
 ## TOOLS
