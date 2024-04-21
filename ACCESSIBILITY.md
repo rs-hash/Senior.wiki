@@ -24,3 +24,5 @@
 * `Lighthouse`: A tool for auditing web page accessibility, performance, SEO, and best practices.
 * `Screen readers`: Testing with screen readers like `NVDA, VoiceOver, JAWS` to ensure accessibility for users with disabilities.
 * `Semantic HTML, ARIA`: Using semantic HTML elements and ARIA attributes for better accessibility and screen reader compatibility.
+
+https://github.com/rs-hash/Learning/wiki/Accessibility
