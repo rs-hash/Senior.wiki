@@ -1,69 +1,12 @@
-# BASICS
-## Performance story
+* [PERFORMACE](https://github.com/rs-hash/Senior/wiki/PERFORMACE)
+* [ACCESSIBILITY](https://github.com/rs-hash/Senior/wiki/ACCESSIBILITY)
+* [SECURITY](https://github.com/rs-hash/Senior/wiki/SECURITY)
 
-`Initial Assessment and Benchmarking:`
-
-* Start by mentioning the importance of conducting an initial assessment of the application's current performance using tools like Lighthouse, PageSpeed Insights, or WebPageTest.
-* Explain the significance of benchmarking key performance metrics such as load time, time to interactive, first contentful paint, and overall page size.
-
-`Code Optimization:`
-
-* Discuss techniques for optimizing code, such as minification, compression, and tree shaking to reduce file sizes and improve load times.
-* Highlight the importance of optimizing images and other media assets using formats like WebP, lazy loading, and responsive image techniques.
-* Mention code splitting and bundling strategies using tools like Webpack to reduce initial load times and improve resource utilization.
-
-`Critical Rendering Path Optimization:`
-
-* Explain how optimizing the critical rendering path by minimizing render-blocking resources, leveraging browser caching, and using asynchronous loading techniques can speed up page rendering.
-* Discuss the benefits of inlining critical CSS and deferring non-critical CSS and JavaScript to prioritize above-the-fold content and reduce render-blocking.
-
-`Network and Server Optimization:`
-
-* Touch upon optimizing network requests by reducing the number of HTTP requests, using HTTP/2 for multiplexing and server push, and implementing resource hints like preload and prefetch.
-* Highlight the importance of server-side optimizations such as caching, CDN (Content Delivery Network) utilization, and Gzip compression to improve response times and reduce latency.
-
-`Performance Monitoring and Analysis:`
-
-* Emphasize the role of continuous performance monitoring using tools like New Relic, Datadog, or Google Analytics to track performance metrics, identify bottlenecks, and monitor real user experiences.
-* Mention the use of A/B testing, heatmaps, and user session recordings to gather insights and make data-driven decisions for performance optimizations.
-
-`Accessibility and SEO Considerations:`
-
-* Address the importance of optimizing for accessibility and SEO (Search Engine Optimization) as part of overall performance improvements, including semantic HTML, proper use of headings, alt text for images, and structured data.
-* Explain how improving accessibility and SEO can indirectly impact performance by enhancing user experience and search engine visibility.
-
-`Scalability and Progressive Enhancement:`
-
-* Discuss strategies for designing scalable and resilient front-end architectures, including component-based development, lazy loading, code splitting, and progressive enhancement techniques.
-* Highlight the benefits of server-side rendering (SSR) or hybrid rendering for improving initial load times, especially for content-rich applications.
-
-## Accessibility- story
-* Accessibility tree
-* semantic HTML <nav> <header> <main> <section>
-* Chrome dev tools - we can enable accessibility tree to view the tree
-* contrast checkers
-* WCAG levels - A ( not accessible) AA- (Accessible) AAA -( Ideal )
-* Minimun contrast for normal text (AA requirement) = `4.5:1`, ideal value `7:1`
-* alt is needed for all images but not for decorative images
-* Control elements like link, button - label should be readable
-* best for an input to have both title &placeholder, title>> placeholder
-* px to rem units
-* only 1 H1 in page, consecutive headings -h1, h2,h3
-* ARIA - Accessible Rich Internet Applications
-* ARIA used, when we arent using semantic html
-* aria-label not required when we have label already
-* aria-live="polite / assertive"
-* skip-link
-<div> -> <button> <div role="button" tabindex=0>
-
-
-## Security - story - secure checkout payment methods
 ## Design patterns
-## Compare React & other Librarries
+## Compare React & other Libraries
 ## REdux and other state management tools, Redux, React Query
 ## Typescript
 ## Add to cart, checkout, sameday delivery, search and other design concepts
-
 ## Behavioural
 * tech stack - 
 * built cool - 
@@ -129,12 +72,6 @@
 * `CI/CD pipelines`: Using tools like `Jenkins, GitLab CI/CD, or GitHub Actions` for automated testing, building, and deploying front-end code.
 * `Containerization`: `Docker` for containerizing applications and ensuring consistency across development, testing, and production environments.
 ## Accessibility:
-* [react-axe] is a library that audits a React application and logs any accessibility issues to the Chrome DevTools console. 
-* It uses the open-source [axe](https://github.com/dequelabs/axe-core) testing library to flag any issues and their severity.
-* `eslint-plugin-jsx-a11y` is an ESLint plugin that identifies and enforces a number of accessibility rules directly in your JSX.
-* `Lighthouse`: A tool for auditing web page accessibility, performance, SEO, and best practices.
-* `Screen readers`: Testing with screen readers like `NVDA, VoiceOver, JAWS` to ensure accessibility for users with disabilities.
-* `Semantic HTML, ARIA`: Using semantic HTML elements and ARIA attributes for better accessibility and screen reader compatibility.
 
 
 
