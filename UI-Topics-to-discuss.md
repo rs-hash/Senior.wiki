@@ -1,12 +1,4 @@
 # BASICS
-
-## RECENT CHALLENGES
-
-## TOOLS
-
-
-### user engagementt, monitoring, accessibility, performance, security
-## React components - examples
 ## Performance story
 
 `Initial Assessment and Benchmarking:`
