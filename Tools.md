@@ -55,6 +55,8 @@ module.exports = {
 * `Adobe Analytics`  - customer journey analysis
 * `Kibana` - data visualization tool
 *  `Datadog`
+* `Google Analytics, Mixpanel, Segment`: Tools for tracking user behavior, analyzing traffic, and gathering insights for optimization.
+* Error tracking tools: Tools like Sentry, Rollbar, or Bugsnag for monitoring and tracking errors in production.
 
 ### 4. ACCESSIBILITY
 * [react-axe] is a library that audits a React application and logs any accessibility issues to the Chrome DevTools console. 
