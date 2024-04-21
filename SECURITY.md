@@ -1,5 +1,7 @@
 https://github.com/rs-hash/Learning/wiki/Security,-authentication,-authorization,-Interceptors
 
+### OAuth
+
 ### HTTP vs HTTPS
 * HTTP (Hypertext Transfer Protocol) and HTTPS (Hypertext Transfer Protocol Secure) are protocols used for transmitting data over the internet.
 * HTTPS is an extension of HTTP that adds a layer of security through `SSL/TLS (Secure Sockets Layer/Transport Layer Security)` encryption.
