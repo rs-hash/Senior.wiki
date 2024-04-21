@@ -2,16 +2,16 @@ Welcome to the wiki!
 
 * [EXPERIENCE](https://github.com/rs-hash/Senior/wiki/Experience-%E2%80%90-Projects)
 * [TOOLS](https://github.com/rs-hash/Senior/wiki/Tools)
-* [UI TOPICS TO DISCUSS](https://github.com/rs-hash/Senior/wiki/UI-Topics-to-discuss)
+* [UI TOPICS TO DISCUSS - PERFORMANCE, ACCESSIBILITY, SECURITY, UI LIBRARIES](https://github.com/rs-hash/Senior/wiki/UI-Topics-to-discuss)
 * [CORE-REACT](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
+* [REDUX, REDUX-TOOLKIT, STATE-MANAGEMENT](https://github.com/rs-hash/Senior/wiki/REDUX,-REDUX-TOOLKIT,-STATE-MANAGEMENT)
+* [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
+* [BEHAVIORAL](https://github.com/rs-hash/Senior/wiki/Behavioural)
+* [SYSTEM DESIGN](https://github.com/rs-hash/Senior/wiki/Design-concepts)
+* [OTHER CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
+* [SHORT DEFINITIONS](https://github.com/rs-hash/Senior/wiki/Quick-definitions)
 
-
-* [Design-concepts](https://github.com/rs-hash/Senior/wiki/Design-concepts)
-
-
-* [CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
-* [Quick-definitions](https://github.com/rs-hash/Senior/wiki/Quick-definitions)
 * [E commerce design flow](https://github.com/rs-hash/Senior/wiki/E%E2%80%90commerce-ui-flow)
 
 * [State-Management-in-React](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
-* [Behavioural](https://github.com/rs-hash/Senior/wiki/Behavioural)
+
