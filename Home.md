@@ -5,6 +5,8 @@ Welcome to the wiki!
 * [CORE-REACT](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
 
 
+* [Design-concepts](https://github.com/rs-hash/Senior/wiki/Design-concepts)
+
 
 * [CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
 * [Quick-definitions](https://github.com/rs-hash/Senior/wiki/Quick-definitions)
