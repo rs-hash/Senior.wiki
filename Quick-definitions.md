@@ -296,6 +296,78 @@ XSS (Cross-Site Scripting) is a type of security vulnerability commonly found in
 * JAF
 * Black duck
 
+### 25.custom element
+* a custom element attaches shadow DOM to itself, encapsulating its DOM/CSS:
+* Shadow DOM is local to the component and defines its internal structure, scoped CSS, and encapsulates your implementation details.
+* Shadow DOM composes different DOM trees together using the <slot> element. Slots are placeholders inside your component that users can fill with their own markup
+  Hands down the most useful feature of shadow DOM is scoped CSS:
+* CSS selectors from the outer page don't apply inside your component.
+* Styles defined inside don't bleed out. They're scoped to the host element.
+* Web components can style themselves too, by using the :host selector.
+
+### 26. `shadow dom`
+* Shadow DOM enables you to attach a DOM tree to an element, and have the internals of this tree hidden from JavaScript and CSS running in the page.
+There are some bits of shadow DOM terminology to be aware of:
+
+* `Shadow host`: The regular DOM node that the shadow DOM is attached to.
+* `Shadow tree`: The DOM tree inside the shadow DOM.
+* `Shadow boundary`: the place where the shadow DOM ends, and the regular DOM begins.
+* `Shadow root`: The root node of the shadow tree.
+
+### 27. Babel
+
+* Babel is a popular `JavaScript compiler` that allows developers to write code using the latest ECMAScript (ES) syntax and features while ensuring compatibility with older browsers and environments. It is primarily used for `transpiling modern JavaScript code into a backward-compatible version` that can run on a wide range of browsers and platforms.
+
+*  install Babel and its necessary packages as development dependencies in your React project. You typically need `@babel/core`, `@babel/preset-env`, `@babel/preset-react`, and any other plugins or presets you plan to use.
+* Create a Babel configuration file named .babelrc in the root directory of your project. This file specifies the presets, plugins, and other settings for Babel
+
+```jsx
+{
+  "presets": [
+    "@babel/preset-env",
+    "@babel/preset-react"
+  ]
+}
+
+```
+* For Webpack, you'll need to add babel-loader to your Webpack configuration to process JavaScript files through Babel. Install babel-loader as a development dependency
+
+### 27. Lint
+
+* Linting in a React project involves using a linting tool to analyze your code for potential errors, stylistic issues, and adherence to coding standards
+* `npm install --save-dev eslint`
+* `npx eslint --init` Run the following command in your project directory to create the initial .eslintrc file
+* Make sure to add any installed plugins or presets to your .eslintrc configuration file under the plugins and extends sections.
+* npx eslint .
+* Replace . with the path to the files or directories you want to lint. ESLint will output any linting errors, warnings, or suggestions based on your configuration.
+
+### 28. webpack
+* webpack is a static module bundler for modern JavaScript applications. When webpack processes your application, it internally builds a [dependency graph](https://webpack.js.org/concepts/dependency-graph/) from one or more entry points and then combines every module your project needs into one or more bundles, which are static assets to serve your content from.
+
+* [Entry](https://webpack.js.org/concepts/#entry) - An entry point indicates which module webpack should use to begin building out its internal [dependency graph](https://webpack.js.org/concepts/dependency-graph/)
+* [Output](https://webpack.js.org/concepts/#output) - The output property tells webpack where to emit the bundles it creates and how to name these files
+* [Loaders](https://webpack.js.org/concepts/#loaders) - webpack only understands JavaScript and JSON files. Loaders allow webpack to process other types of files and convert them into valid [modules](https://webpack.js.org/concepts/modules) that can be consumed by your application and added to the dependency graph.
+* [Plugins](https://webpack.js.org/concepts/#plugins) - While loaders are used to transform certain types of modules, plugins can be leveraged to perform a wider range of tasks like bundle optimization, asset management and injection of environment variables.
+* [Mode](https://webpack.js.org/concepts/#mode) - By setting the mode parameter to either development, production or none, you can enable webpack's built-in optimizations that correspond to each environme
+
+`Types of modules uses`
+* An [ES2015 import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import) statement
+* A [CommonJS](https://wiki.commonjs.org/wiki/Modules/1.1) require() statement
+* An [AMD](https://github.com/amdjs/amdjs-api/blob/master/AMD.md) define and require statement
+* An [@import statement](https://developer.mozilla.org/en-US/docs/Web/CSS/@import) inside of a css/sass/less file.
+
+### 29.Module Federation - Micro front end
+* Multiple separate builds should form a single application. These separate builds act like containers and can expose and consume code between builds, creating a single, unified application.
+
+* This is often known as Micro-Frontends, but is not limited to that.
+### Hot Module replacement
+
+Hot Module Replacement (HMR) exchanges, adds, or removes [modules](https://webpack.js.org/concepts/modules/) while an application is running, without a full reload. This can significantly speed up development in a few ways:
+
+### 30. vite
+
+Vite [pre-bundles dependencies](https://vitejs.dev/guide/dep-pre-bundling.html) using [esbuild](https://esbuild.github.io/). esbuild is written in Go and pre-bundles dependencies 10-100x faster than JavaScript-based bundlers
+
 ## React
 ### 1. Immutable.js
 Immutable.js is commonly used in Redux and other state management libraries to handle immutable state updates, promotes functional programming, create new copies instead of modifying existing data. To make state updates pure.
