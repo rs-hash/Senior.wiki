@@ -64,6 +64,6 @@ module.exports = {
 * `Screen readers`: Testing with screen readers like `NVDA, VoiceOver, JAWS` to ensure accessibility for users with disabilities.
 * `Semantic HTML, ARIA`: Using semantic HTML elements and ARIA attributes for better accessibility and screen reader compatibility.
 
-### 5. Testing
+
 
 
