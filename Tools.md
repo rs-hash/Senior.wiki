@@ -54,6 +54,7 @@ module.exports = {
 * `Google Analytics` - digital marketing, 
 * `Adobe Analytics`  - customer journey analysis
 * `Kibana` - data visualization tool
+*  `Datadog`
 
 ### Testing
 
