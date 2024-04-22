@@ -56,6 +56,27 @@ choose based on
 * React is known for its simplicity, performance optimizations with Virtual DOM, and flexibility in choosing state management solutions. It's preferred for building interactive UIs and single-page applications (SPAs) where performance and scalability are crucial.
 * Angular provides a comprehensive framework with built-in features like two-way data binding, dependency injection, and a structured architecture suitable for large-scale enterprise applications. It offers a more opinionated approach compared to React, which can be beneficial for teams seeking a standardized development environment.
 
+## Next.js & React
+* Next.js is a React based framework for server side rendered apps, static site generation
+
+### `client side` 
+* executing the code in the browser
+* server sends the html, css, JS to the client
+* browser executes the JS in the browser and the page is displayed
+* bad SEO because it sends minimal HTML content along with heavy JS files
+
+### server side
+* server takes the load of executing JS on the server
+* executing the code in the server before sent to the client
+* the server executes the JS code, pre renders the content and sends the pre rendered HTML file
+* it's faster because browser doesn't have to download large js code and execute it
+
+### server components vs client components
+* only when we use input fields, buttons,- need events, states, effects we need to use client components
+
+### uses
+* faster pageload
+* better SEO - search engine like google can recommend thesite to more users
 
 To build a TODO APP
 
