@@ -12,6 +12,7 @@ Welcome to the wiki!
 * [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
 * [OTHER CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
 * [SHORT DEFINITIONS](https://github.com/rs-hash/Senior/wiki/Quick-definitions)
+* [NEWLY-LEARNT](https://github.com/rs-hash/Senior/wiki/NEWLY-LEARNT)
 * [CSS-LIBRARIES](https://github.com/rs-hash/Senior/wiki/CSS-LIBRARIES)
 * [REACT-QUERY](https://github.com/rs-hash/Senior/wiki/REACT-QUERY)
 * [TESTING](https://github.com/rs-hash/Senior/wiki/Testing)
