@@ -36,6 +36,27 @@ choose based on
 
 1. Resources, talent availabilty, learning curve, community support, stability
 
+## React vs Angular 
+### Virtual DOM in React:
+* React uses a Virtual DOM (Document Object Model) to improve performance and optimize rendering in web applications. The Virtual DOM is an in-memory representation of the actual DOM elements, maintained by React.
+* When changes are made to the application state, React compares the current Virtual DOM with the previous one to identify the minimal set of changes needed to update the actual DOM. This process, known as reconciliation, reduces the number of DOM manipulations and improves rendering efficiency.
+### Handling of Virtual DOM in Angular:
+* Angular does not use a Virtual DOM like React. Instead, Angular employs a different mechanism called change detection. Angular's change detection system tracks changes in component properties and templates to update the DOM accordingly.
+* Angular's change detection works by detecting changes in component state, input properties, and events. It triggers re-rendering of components and updates the DOM elements affected by these changes.
+### Two-Way Data Binding in Angular vs. React:
+* Angular supports two-way data binding, where changes to the model (data) in the component are automatically reflected in the view (UI), and vice versa. This bidirectional binding simplifies data synchronization between the model and the UI elements.
+* React, on the other hand, primarily uses one-way data flow. Data flows from parent components to child components through props, and changes to data are propagated downwards through the component hierarchy. To achieve two-way data binding in React, developers often use libraries like Redux or React Hooks for state management.
+### Performance Handling in React and Angular:
+* React's Virtual DOM and efficient reconciliation algorithm contribute to its good performance by minimizing DOM manipulations and rendering only the necessary updates.
+* Angular's performance relies on its change detection mechanism. Angular's change detection strategy is optimized for most scenarios, but developers need to be cautious with complex data bindings and frequent changes that can impact performance. Angular provides tools like OnPush change detection strategy to optimize performance further.
+### State Management:
+* React uses various state management approaches, including `local component state`, `context API` for global state, and libraries like `Redux` or `MobX` for complex state management across components.
+* Angular has its built-in state management solutions, such as `services`, `RxJS observables`, and Angular's state management library called `NgRx` for managing application state in a reactive and scalable manner.
+### Comparison and Recommendations:
+* React is known for its simplicity, performance optimizations with Virtual DOM, and flexibility in choosing state management solutions. It's preferred for building interactive UIs and single-page applications (SPAs) where performance and scalability are crucial.
+* Angular provides a comprehensive framework with built-in features like two-way data binding, dependency injection, and a structured architecture suitable for large-scale enterprise applications. It offers a more opinionated approach compared to React, which can be beneficial for teams seeking a standardized development environment.
+
+
 To build a TODO APP
 
 ## VANILLA
@@ -58,9 +79,9 @@ To build a TODO APP
 * It has support for routing, animation ( react-spring ), state management ( React redux )
 
 
-## Angular
+## Angular ( Not angularJS )
 
-* developed by google
+* developed by google, single Page Apps, based on typescript
 * opinionated about organize & structure a project, powerful CLI
 * builtin support for Forms, routing, accessibility, internationalization, animation, state management, server side rendering, angular material
 * more predictable but less flexible
@@ -86,7 +107,7 @@ To build a TODO APP
 * no virtual dom, works as a compiler
 
 
-
+### others
 
 
 * `React, Vue.js, Angular`: These frameworks/libraries provide structured ways to build interactive user interfaces and manage state efficiently.
