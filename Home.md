@@ -5,7 +5,7 @@ Welcome to the wiki!
 * [UI TOPICS TO DISCUSS - PERFORMANCE, ACCESSIBILITY, SECURITY, UI LIBRARIES](https://github.com/rs-hash/Senior/wiki/UI-Topics-to-discuss)
 * [CORE-REACT](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
 * [REDUX, REDUX-TOOLKIT, STATE-MANAGEMENT](https://github.com/rs-hash/Senior/wiki/REDUX,-REDUX-TOOLKIT,-STATE-MANAGEMENT)
-* [React-Components](https://github.com/rs-hash/Senior/wiki/React-Components)
+* [REACT COMPONENTS](https://github.com/rs-hash/Senior/wiki/React-Components)
 * [NEXTJS](https://github.com/rs-hash/Senior/wiki/NEXTJS)
 * [TYPESCRIPT](https://github.com/rs-hash/Senior/wiki/TYPESCRIPT)
 * [BEHAVIORAL](https://github.com/rs-hash/Senior/wiki/Behavioural)
