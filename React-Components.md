@@ -1,4 +1,4 @@
-##  1.ACCORDION
+##  1. ACCORDION
 
 ```jsx
 import React, { useState } from "react";
@@ -169,4 +169,50 @@ export default function RandomColor() {
 }
 
 ```
+## 4. Star Component
 
+```jsx
+
+import { useState } from "react";
+
+const Stars = ({ length = 5 }) => {
+  const [rating, setRating] = useState(0);
+  const [hover, setHover] = useState(0);
+  
+  return (
+    <div>
+      {[...Array(length)].map((_, index) => {
+        index += 1;
+        return (
+          <label htmlFor="star" key={index}>
+            <span
+              style={{
+                cursor: "pointer",
+                fontSize: "40px",
+                color: index <= (hover || rating) ? "goldenrod" : "black",
+              }}
+              id="star"
+              onMouseMove={() => {
+                setHover(index);
+              }}
+              onMouseLeave={() => {
+                setHover(rating);
+              }}
+              onClick={() => {
+                setRating(index);
+              }}
+            >
+              &#9733;
+            </span>
+          </label>
+        );
+      })}
+      <p>Selected Rating: {rating}</p>
+    </div>
+  );
+};
+
+export default Stars;
+
+
+```
