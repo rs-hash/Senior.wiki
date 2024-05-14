@@ -18,6 +18,6 @@ Welcome to the wiki!
 * [REACT-QUERY](https://github.com/rs-hash/Senior/wiki/REACT-QUERY)
 * [TESTING](https://github.com/rs-hash/Senior/wiki/Testing)
 * [E commerce design flow](https://github.com/rs-hash/Senior/wiki/E%E2%80%90commerce-ui-flow)
-
+* [JS PROBLEMS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT)
 * [State-Management-in-React](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
 
