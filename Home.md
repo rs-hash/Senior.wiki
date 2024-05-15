@@ -2,6 +2,7 @@ Welcome to the wiki!
 
 * [EXPERIENCE](https://github.com/rs-hash/Senior/wiki/Experience-%E2%80%90-Projects)
 * [TOOLS](https://github.com/rs-hash/Senior/wiki/Tools)
+* [DATA-STRUCTURES-&-ALGORITHMS](https://github.com/rs-hash/Senior/wiki/DATA-STRUCTURES-&-ALGORITHMS)
 * [UI TOPICS TO DISCUSS - PERFORMANCE, ACCESSIBILITY, SECURITY, UI LIBRARIES](https://github.com/rs-hash/Senior/wiki/UI-Topics-to-discuss)
 * [CORE-REACT](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
 * [REDUX, REDUX-TOOLKIT, STATE-MANAGEMENT](https://github.com/rs-hash/Senior/wiki/REDUX,-REDUX-TOOLKIT,-STATE-MANAGEMENT)
