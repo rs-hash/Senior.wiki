@@ -45,6 +45,7 @@ how runtime of an algorithm grows when input grows
 ### 8. [SORTING](https://github.com/rs-hash/Senior/wiki/SORTING)
 ### 9. [SEARCHING](https://github.com/rs-hash/Senior/wiki/SEARCHING)
 ### 10. [DYNAMIC-PROGRAMMING](https://github.com/rs-hash/Senior/wiki/DYNAMIC-PROGRAMMING)
+### 11. [PROBLEM-PATTERNS](https://github.com/rs-hash/Senior/wiki/PROBLEM-PATTERNS)
 # SORTING
 
 ### Default - JS sorting
