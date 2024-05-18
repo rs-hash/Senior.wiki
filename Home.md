@@ -19,6 +19,7 @@ Welcome to the wiki!
 > * [HTTPS,-SSL,-TLS](https://github.com/rs-hash/Senior/wiki/HTTPS,-SSL,-TLS)
 > * [SOLID-Principles](https://github.com/rs-hash/Senior/wiki/SOLID-Principles)
 > * [NEWLY-LEARNT](https://github.com/rs-hash/Senior/wiki/NEWLY-LEARNT)
+> * [STATE MANAGEMENT REACT](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
 
 * [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
 * [OTHER CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
