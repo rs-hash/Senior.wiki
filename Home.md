@@ -18,6 +18,7 @@ Welcome to the wiki!
 > * [CACHING](https://github.com/rs-hash/Senior/wiki/Database-&-Caching)
 > * [HTTPS,-SSL,-TLS](https://github.com/rs-hash/Senior/wiki/HTTPS,-SSL,-TLS)
 > * [SOLID-Principles](https://github.com/rs-hash/Senior/wiki/SOLID-Principles)
+> * [NEWLY-LEARNT](https://github.com/rs-hash/Senior/wiki/NEWLY-LEARNT)
 
 * [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
 * [OTHER CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
