@@ -16,6 +16,8 @@ Welcome to the wiki!
 > * 9. [SEARCHING](https://github.com/rs-hash/Senior/wiki/SEARCHING)
 > * 10. [DYNAMIC-PROGRAMMING](https://github.com/rs-hash/Senior/wiki/DYNAMIC-PROGRAMMING)
 > * 11. [PROBLEM-PATTERNS](https://github.com/rs-hash/Senior/wiki/PROBLEM-PATTERNS)
+> > > > * [FREQUENCY-COUNTER-PATTERN](https://github.com/rs-hash/Senior/wiki/FREQUENCY-COUNTER-PATTERN)
+> > > > * [MULTIPLE-POINTERS-PATTERN](https://github.com/rs-hash/Senior/wiki/MULTIPLE-POINTERS-PATTERN)
 * [REACT COMPONENTS](https://github.com/rs-hash/Senior/wiki/React-Components)
 * [JS PROBLEMS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT)
 * [LEETCODE](https://github.com/rs-hash/Senior/wiki/INTERVIEW-PROBLEMS)
