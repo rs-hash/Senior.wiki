@@ -6,6 +6,7 @@
 * label important pieces of data 
 * handle empty, invalid cases
 * write out the steps
+* solve a problem, if not solve a simple problem
 
 
 ## BIG O
