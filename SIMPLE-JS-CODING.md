@@ -1,4 +1,4 @@
-## Sum of integers from 1 to 10
+## Sum of integers n
 
 ```jsx
 function sumOfNumbersMath(n) {
