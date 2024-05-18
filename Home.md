@@ -18,7 +18,7 @@ Welcome to the wiki!
 * [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
 * [OTHER CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
 
-### DESIGN
+### SYSTEM DESIGN
 * [DESIGN FLOW](https://github.com/rs-hash/Senior/wiki/E%E2%80%90commerce-ui-flow)
 * [SYSTEM DESIGN](https://github.com/rs-hash/Senior/wiki/Design-concepts)
 > * [ADD-TO-CART](https://github.com/rs-hash/Senior/wiki/ADD-TO-CART)
