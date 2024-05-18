@@ -9,6 +9,7 @@ Welcome to the wiki!
 * [JS PROBLEMS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT)
 * [LEETCODE](https://github.com/rs-hash/Senior/wiki/INTERVIEW-PROBLEMS)
 * [SIMPLE-JS-CODING](https://github.com/rs-hash/Senior/wiki/SIMPLE-JS-CODING)
+* [JAVASCRIPT-PROJECTS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-PROJECTS)
 ### TALKTHROUGH
 * [UI TOPICS TO DISCUSS - PERFORMANCE, ACCESSIBILITY, SECURITY, UI LIBRARIES](https://github.com/rs-hash/Senior/wiki/UI-Topics-to-discuss)
 > * [PERFORMACE](https://github.com/rs-hash/Senior/wiki/PERFORMACE)
