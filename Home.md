@@ -14,7 +14,7 @@ Welcome to the wiki!
 > * [ACCESSIBILITY](https://github.com/rs-hash/Senior/wiki/ACCESSIBILITY)
 > * [SECURITY](https://github.com/rs-hash/Senior/wiki/SECURITY)
 > * [REACT & OTHER LIBRARIES](https://github.com/rs-hash/Senior/wiki/React-and-other-libraries)
-> * [Caching in UI & Backend](https://github.com/rs-hash/Senior/wiki/Database-&-Caching)
+> * [CACHING](https://github.com/rs-hash/Senior/wiki/Database-&-Caching)
 
 * [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
 * [OTHER CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
