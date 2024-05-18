@@ -15,6 +15,7 @@ Welcome to the wiki!
 > * 8. [SORTING](https://github.com/rs-hash/Senior/wiki/SORTING)
 > * 9. [SEARCHING](https://github.com/rs-hash/Senior/wiki/SEARCHING)
 > * 10. [DYNAMIC-PROGRAMMING](https://github.com/rs-hash/Senior/wiki/DYNAMIC-PROGRAMMING)
+> * 11. [PROBLEM-PATTERNS](https://github.com/rs-hash/Senior/wiki/PROBLEM-PATTERNS)
 * [REACT COMPONENTS](https://github.com/rs-hash/Senior/wiki/React-Components)
 * [JS PROBLEMS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT)
 * [LEETCODE](https://github.com/rs-hash/Senior/wiki/INTERVIEW-PROBLEMS)
