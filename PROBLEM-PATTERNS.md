@@ -260,11 +260,38 @@ const targetAvg = 3.5;
 console.log(findAvg(input3, targetAvg)); // Output: true (pair: [2, 5])
 
 ```
-### Problem 4: Subarray Sum
+### Problem 4: [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
+To merge the two sorted arrays nums1 and nums2 into nums1 in non-decreasing order, we can utilize a two-pointer technique that runs in O(m + n) time complexity. The idea is to start from the end of both arrays and fill nums1 from the end to the beginning. This approach ensures that we don't overwrite any elements in nums1 that we haven't yet processed.
+
 ```jsx
-Description: Given an array of positive integers and a target sum, find the shortest contiguous subarray that sums to the target.
+function merge(nums1, m, nums2, n) {
+    // Pointers for nums1 and nums2
+    let p1 = m - 1;
+    let p2 = n - 1;
+    // Pointer for the end of nums1
+    let p = m + n - 1;
 
-Input: [2, 3, 1, 2, 4, 3], 7
+    // Iterate while there are elements to be compared in nums1 and nums2
+    while (p1 >= 0 && p2 >= 0) {
+        if (nums1[p1] > nums2[p2]) {
+            nums1[p] = nums1[p1];
+            p1--;
+        } else {
+            nums1[p] = nums2[p2];
+            p2--;
+        }
+        p--;
+    }
 
-Output: [4, 3]
+    // If there are remaining elements in nums2, copy them
+    while (p2 >= 0) {
+        nums1[p] = nums2[p2];
+        p--;
+        p2--;
+    }
+}
+
 ```
+Finding two numbers that add up to a target sum.
+Checking if a list is a palindrome.
+Merging two sorted arrays.
