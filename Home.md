@@ -13,6 +13,7 @@ Welcome to the wiki!
 ### TALKTHROUGH
 * [UI TOPICS TO DISCUSS - PERFORMANCE, ACCESSIBILITY, SECURITY, UI LIBRARIES](https://github.com/rs-hash/Senior/wiki/UI-Topics-to-discuss)
 > #### GENERAL
+> * [PRE-SCREENING-Q-A](https://github.com/rs-hash/Senior/wiki/PRE-SCREENING-Q-A)
 > * [PERFORMACE](https://github.com/rs-hash/Senior/wiki/PERFORMACE)
 > * [ACCESSIBILITY](https://github.com/rs-hash/Senior/wiki/ACCESSIBILITY)
 > * [SECURITY](https://github.com/rs-hash/Senior/wiki/SECURITY)
