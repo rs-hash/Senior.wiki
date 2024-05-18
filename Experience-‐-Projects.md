@@ -1,3 +1,4 @@
+
 ## MAIN
 
 I'm a Software Engineer, I have been working for the last 8 years in web development and I specialize in developing front end applications using Javascript, Typescript, HTML, CSS and in frameworks like React, Angular and others.
