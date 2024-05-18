@@ -37,7 +37,14 @@ how runtime of an algorithm grows when input grows
 # TOPICS
 ### 1. [ARRAYS-&-STRINGS](https://github.com/rs-hash/Senior/wiki/ARRAYS-&-STRINGS)
 ### 2. [OBJECTS](https://github.com/rs-hash/Senior/wiki/OBJECTS)
-
+### 3. [LINKED-LIST](https://github.com/rs-hash/Senior/wiki/LINKED-LIST)
+### 4. [STACK & QUEUE](https://github.com/rs-hash/Senior/wiki/STACK---QUEUE)
+### 5. [TREES](https://github.com/rs-hash/Senior/wiki/TREES)
+### 6. [GRAPHS](https://github.com/rs-hash/Senior/wiki/GRAPHS)
+### 7. [RECURSION](https://github.com/rs-hash/Senior/wiki/RECURSION)
+### 8. [SORTING](https://github.com/rs-hash/Senior/wiki/SORTING)
+### 9. [SEARCHING](https://github.com/rs-hash/Senior/wiki/SEARCHING)
+### 10. [DYNAMIC-PROGRAMMING](https://github.com/rs-hash/Senior/wiki/DYNAMIC-PROGRAMMING)
 # SORTING
 
 ### Default - JS sorting
