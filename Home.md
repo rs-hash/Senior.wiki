@@ -50,6 +50,7 @@ Welcome to the wiki!
 > * [CART-CHECKOUT](https://github.com/rs-hash/Senior/wiki/CART-CHECKOUT)
 ### CONCEPTS
 > #### REACT
+> * [REACT-CONCEPTS](https://github.com/rs-hash/Senior/wiki/REACT-CONCEPTS)
 > * [CORE-REACT](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
 > * [REDUX, REDUX-TOOLKIT, STATE-MANAGEMENT](https://github.com/rs-hash/Senior/wiki/REDUX,-REDUX-TOOLKIT,-STATE-MANAGEMENT)
 > * [State-Management-in-React](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
