@@ -1,9 +1,36 @@
+## PROBLEM SOLVING
+* restate the problem in own words
+* what are the inputs
+* what are the outputs
+* can outputs be derived fom input
+* label important pieces of data 
+* handle empty, invalid cases
+
+
 ## BIG O
 how runtime of an algorithm grows when input grows
 
-* linear - O(n)
-* quadratic - O(n^2)
 * constant - O(1)
+* O(log n)
+* linear - O(n)
+* O(nlog n)
+* quadratic - O(n^2)
+
+## Buit-in methods complexity
+
+### OBJECT
+
+* `Object.keys(), Object.values(), Object.entries` - `O(n)`
+* `Object.hasOwnProperty()` - `O(1)`
+* Insertion, Removal, Access - `O(1)`
+* Searching - `O(n)`
+
+### ARRAYS
+* Insertion, Removal- depends ( end is faster,beginning is slower )
+* Access - `O(1)`
+* Searching - `O(n)`
+* push, pop - `O(1)`
+* shift, unshift, concat, slice, splice, sort, forEach, map, filter, reduce - `O(n)`
 
 # SORTING
 
