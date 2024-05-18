@@ -157,6 +157,9 @@ console.log(findDuplicates(inputArray));
 ```
 ## 2. MULTIPLE POINTERS PATTERN
 
+> * Direction: The pointers can move towards each other (e.g., one starts at the beginning, the other at the end) or independently in any direction based on conditions.
+> * Two Pointers: Often used in sorted arrays or when comparing elements in a non-overlapping manner.
+
 * The multiple pointers pattern in programming involves using multiple pointers or indices to solve problems efficiently, typically in arrays or strings. 
 * This approach is particularly useful for solving problems that involve searching, finding pairs, or determining a specific sequence within a data structure. 
 * The main idea is to have two or more pointers (indices) that traverse the data structure in different directions or at different speeds, allowing for a more optimized solution.
@@ -292,6 +295,31 @@ function merge(nums1, m, nums2, n) {
 }
 
 ```
-Finding two numbers that add up to a target sum.
-Checking if a list is a palindrome.
-Merging two sorted arrays.
+### 5. Finding two numbers that add up to a target sum.
+
+```jsx
+
+function twoSum(arr, target) {
+    let left = 0;
+    let right = arr.length - 1;
+
+    while (left < right) {
+        let sum = arr[left] + arr[right];
+        if (sum === target) {
+            return [arr[left], arr[right]];
+        } else if (sum < target) {
+            left++;
+        } else {
+            right--;
+        }
+    }
+
+    return false;
+}
+
+console.log(twoSum([1, 2, 3, 4, 5], 7)); // Output: [2, 5]
+
+
+```
+* Checking if a list is a palindrome.
+* Container With Most Water: Find the two lines that together with the x-axis form a container that holds the most water.
