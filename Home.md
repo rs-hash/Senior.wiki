@@ -17,6 +17,7 @@ Welcome to the wiki!
 > * [HOW REACT WORKS](https://github.com/rs-hash/Senior/wiki/How-React-works)
 > * [CACHING](https://github.com/rs-hash/Senior/wiki/Database-&-Caching)
 > * [HTTPS,-SSL,-TLS](https://github.com/rs-hash/Senior/wiki/HTTPS,-SSL,-TLS)
+> * [SOLID-Principles](https://github.com/rs-hash/Senior/wiki/SOLID-Principles)
 
 * [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
 * [OTHER CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
