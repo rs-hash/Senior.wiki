@@ -314,3 +314,82 @@ console.log(maxProfit(prices2)); // Output: 0
 
 
 ```
+## 8. [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)
+
+You are given an integer array prices where prices[i] is the price of a given stock on the ith day.
+
+On each day, you may decide to buy and/or sell the stock. You can only hold at most one share of the stock at any time. However, you can buy it then immediately sell it on the same day.
+
+Find and return the maximum profit you can achieve.
+
+```jsx
+function maxProfit(prices) {
+    let maxProfit = 0;
+    
+    for (let i = 1; i < prices.length; i++) {
+        if (prices[i] > prices[i - 1]) {
+            maxProfit += prices[i] - prices[i - 1];
+        }
+    }
+    
+    return maxProfit;
+}
+
+// Example usage:
+const prices1 = [7, 1, 5, 3, 6, 4];
+console.log(maxProfit(prices1)); // Output: 7
+
+const prices2 = [1, 2, 3, 4, 5];
+console.log(maxProfit(prices2)); // Output: 4
+
+const prices3 = [7, 6, 4, 3, 1];
+console.log(maxProfit(prices3)); // Output: 0
+
+
+```
+## 9. [Jump Game](https://leetcode.com/problems/jump-game/)
+You are given an integer array nums. You are initially positioned at the array's first index, and each element in the array represents your maximum jump length at that position.
+
+Return true if you can reach the last index, or false otherwise.
+
+ 
+```jsx
+Example 1:
+
+Input: nums = [2,3,1,1,4]
+Output: true
+Explanation: Jump 1 step from index 0 to 1, then 3 steps to the last index.
+Example 2:
+
+Input: nums = [3,2,1,0,4]
+Output: false
+Explanation: You will always arrive at index 3 no matter what. Its maximum jump length is 0, which makes it impossible to reach the last index.
+```
+### Solution
+```jsx
+
+function canJump(nums) {
+    let maxReach = 0;
+    
+    for (let i = 0; i < nums.length; i++) {
+        if (i > maxReach) {
+            return false;
+        }
+        maxReach = Math.max(maxReach, i + nums[i]);
+        if (maxReach >= nums.length - 1) {
+            return true;
+        }
+    }
+    
+    return true;
+}
+
+// Example usage:
+const nums1 = [2, 3, 1, 1, 4];
+console.log(canJump(nums1)); // Output: true
+
+const nums2 = [3, 2, 1, 0, 4];
+console.log(canJump(nums2)); // Output: false
+
+
+```
