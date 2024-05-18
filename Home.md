@@ -14,6 +14,7 @@ Welcome to the wiki!
 > * [ACCESSIBILITY](https://github.com/rs-hash/Senior/wiki/ACCESSIBILITY)
 > * [SECURITY](https://github.com/rs-hash/Senior/wiki/SECURITY)
 > * [REACT & OTHER LIBRARIES](https://github.com/rs-hash/Senior/wiki/React-and-other-libraries)
+> * [HOW REACT WORKS](https://github.com/rs-hash/Senior/wiki/How-React-works)
 > * [CACHING](https://github.com/rs-hash/Senior/wiki/Database-&-Caching)
 
 * [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
