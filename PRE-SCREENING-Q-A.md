@@ -2,9 +2,9 @@
 
 ### LIFECYCLE METHODS
 
-Lifecycle methods are available only in class components and can be used to manage state in various stages of the component's lifecycle.
-Each component has several lifecycle methods such as componentDidMount, componentDidUpdate, componentWillUnmount.
-The following are in the class components
+* Lifecycle methods are available only in class components and can be used to manage state in various stages of the component's lifecycle.
+* Each component has several lifecycle methods such as componentDidMount, componentDidUpdate, componentWillUnmount.
+* The following are in the class components
 #### Mounting phase 
 * constructor() - called when the component instance is created
 * render() - generates virtual DOM based on props & state
@@ -34,9 +34,10 @@ Various types of hooks are present like
 * Performance Hooks - useMemo, useCallback, useTransition, useDeferredValue
 * Resource Hooks - use
 * Others - useId, useDebugValue
-#### SYNTAX DIFFERENCES 
-```jsx
+
 #### Lifecycle methods 
+```jsx
+
 class ClassComponent extends Component {
   constructor(props) {
     super(props);
@@ -61,7 +62,9 @@ class ClassComponent extends Component {
 }
 
 export default ClassComponent;
-Hooks
+```
+#### Hooks
+```jsx
 import React, { useState, useEffect } from 'react';
 
 const FunctionalComponent = () => {
