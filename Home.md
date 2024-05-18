@@ -7,29 +7,38 @@ Welcome to the wiki!
 * [DATA-STRUCTURES-&-ALGORITHMS](https://github.com/rs-hash/Senior/wiki/DATA-STRUCTURES-&-ALGORITHMS)
 * [REACT COMPONENTS](https://github.com/rs-hash/Senior/wiki/React-Components)
 * [JS PROBLEMS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT)
+* [LEETCODE](https://github.com/rs-hash/Senior/wiki/INTERVIEW-PROBLEMS)
 ### TALKTHROUGH
 * [UI TOPICS TO DISCUSS - PERFORMANCE, ACCESSIBILITY, SECURITY, UI LIBRARIES](https://github.com/rs-hash/Senior/wiki/UI-Topics-to-discuss)
-* [SYSTEM DESIGN](https://github.com/rs-hash/Senior/wiki/Design-concepts)
+> * [PERFORMACE](https://github.com/rs-hash/Senior/wiki/PERFORMACE)
+> * [ACCESSIBILITY](https://github.com/rs-hash/Senior/wiki/ACCESSIBILITY)
+> * [SECURITY](https://github.com/rs-hash/Senior/wiki/SECURITY)
+> * [REACT & OTHER LIBRARIES](https://github.com/rs-hash/Senior/wiki/React-and-other-libraries)
+
 * [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
 * [OTHER CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
 
 ### DESIGN
 * [DESIGN FLOW](https://github.com/rs-hash/Senior/wiki/E%E2%80%90commerce-ui-flow)
-
+* [SYSTEM DESIGN](https://github.com/rs-hash/Senior/wiki/Design-concepts)
+> * [ADD-TO-CART](https://github.com/rs-hash/Senior/wiki/ADD-TO-CART)
+> * [CART-CHECKOUT](https://github.com/rs-hash/Senior/wiki/CART-CHECKOUT)
 ### CONCEPTS
-#### REACT
-* [CORE-REACT](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
-* [REDUX, REDUX-TOOLKIT, STATE-MANAGEMENT](https://github.com/rs-hash/Senior/wiki/REDUX,-REDUX-TOOLKIT,-STATE-MANAGEMENT)
-* [State-Management-in-React](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
-* [REACT-QUERY](https://github.com/rs-hash/Senior/wiki/REACT-QUERY)
-#### NEXTJS
-* [NEXTJS](https://github.com/rs-hash/Senior/wiki/NEXTJS)
-#### TESTING
-* [TESTING](https://github.com/rs-hash/Senior/wiki/Testing)
-#### TYPESCRIPT
-* [TYPESCRIPT](https://github.com/rs-hash/Senior/wiki/TYPESCRIPT)
-#### OTHERS
-* [NEWLY-LEARNT](https://github.com/rs-hash/Senior/wiki/NEWLY-LEARNT)
+> #### REACT
+> * [CORE-REACT](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
+> * [REDUX, REDUX-TOOLKIT, STATE-MANAGEMENT](https://github.com/rs-hash/Senior/wiki/REDUX,-REDUX-TOOLKIT,-STATE-MANAGEMENT)
+> * [State-Management-in-React](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
+> * [REACT-QUERY](https://github.com/rs-hash/Senior/wiki/REACT-QUERY)
+> * [COMMON-REACT-CONCEPTS](https://github.com/rs-hash/Senior/wiki/COMMON-REACT-CONCEPTS)
+> #### NEXTJS
+> * [NEXTJS](https://github.com/rs-hash/Senior/wiki/NEXTJS)
+> #### TESTING
+> * [TESTING](https://github.com/rs-hash/Senior/wiki/Testing)
+> #### TYPESCRIPT
+> * [TYPESCRIPT](https://github.com/rs-hash/Senior/wiki/TYPESCRIPT)
+> #### OTHERS
+> * [NEWLY-LEARNT](https://github.com/rs-hash/Senior/wiki/NEWLY-LEARNT)
+> * [NETWORKING](https://github.com/rs-hash/Senior/wiki/Communication)
 
 ### CONCEPTS QA
 * [SHORT DEFINITIONS](https://github.com/rs-hash/Senior/wiki/Quick-definitions)
