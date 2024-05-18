@@ -26,7 +26,7 @@
 > * Two Sum II: Find indices of two numbers such that they add up to a target.
 > * Palindrome Check: Check if a string is a palindrome.
 > * Remove Duplicates: Remove duplicates from a sorted array in-place.
-
+### [MULTIPLE-POINTERS-PATTERN](https://github.com/rs-hash/Senior/wiki/MULTIPLE-POINTERS-PATTERN)
 ## 3. Sliding Window
 
 > A technique that involves a window (subarray or substring) that slides over the data structure to solve problems involving contiguous sequences.
