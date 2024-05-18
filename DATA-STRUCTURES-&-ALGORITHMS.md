@@ -34,6 +34,10 @@ how runtime of an algorithm grows when input grows
 * push, pop - `O(1)`
 * shift, unshift, concat, slice, splice, sort, forEach, map, filter, reduce - `O(n)`
 
+# TOPICS
+### 1. [ARRAYS-&-STRINGS](https://github.com/rs-hash/Senior/wiki/ARRAYS-&-STRINGS)
+### 2. [OBJECTS](https://github.com/rs-hash/Senior/wiki/OBJECTS)
+
 # SORTING
 
 ### Default - JS sorting
