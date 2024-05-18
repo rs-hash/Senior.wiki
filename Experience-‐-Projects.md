@@ -1,3 +1,12 @@
+## MAIN
+
+I'm a Software Engineer, I have been working for the last 8 years in web development and I specialize in developing front end applications using Javascript, Typescript, HTML, CSS and in frameworks like React, Angular and others.
+
+Currently I'm working as a consultant for Ameriprise Financial on the ameriprise public site redesign where I primarily work in React, I've developed reusable react components, worked on performance optimization, introduced content security policy and addressed the issues, I always make sure the site is accessible and meets the accessibility standards. Also, followed test driven development, wrote unit tests and had code coverage above 80%.      
+
+Prior to that, I've worked for Oracle, Siemens, IBM where I led a project to revamp a legacy UI improving the design and user experience, which improved user engagement,  Also I did performance enhancements, reducing page load times over 10% through techniques like lazy loading, caching, minification. I've Integrated Progressive Web App features to enable offline access,  I've also mentored junior developers. Then at oracle, I've conducted project release security reviews for Oracle JET, I've been a SPOC for JET Security.
+
+
 ## AMP
 
 ### Short project intro
