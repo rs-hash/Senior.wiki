@@ -12,21 +12,24 @@ Welcome to the wiki!
 * [JAVASCRIPT-PROJECTS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-PROJECTS)
 ### TALKTHROUGH
 * [UI TOPICS TO DISCUSS - PERFORMANCE, ACCESSIBILITY, SECURITY, UI LIBRARIES](https://github.com/rs-hash/Senior/wiki/UI-Topics-to-discuss)
+> #### GENERAL
 > * [PERFORMACE](https://github.com/rs-hash/Senior/wiki/PERFORMACE)
 > * [ACCESSIBILITY](https://github.com/rs-hash/Senior/wiki/ACCESSIBILITY)
 > * [SECURITY](https://github.com/rs-hash/Senior/wiki/SECURITY)
-> * [REACT & OTHER LIBRARIES](https://github.com/rs-hash/Senior/wiki/React-and-other-libraries)
-> * [HOW REACT WORKS](https://github.com/rs-hash/Senior/wiki/How-React-works)
 > * [CACHING](https://github.com/rs-hash/Senior/wiki/Database-&-Caching)
 > * [HTTPS,-SSL,-TLS](https://github.com/rs-hash/Senior/wiki/HTTPS,-SSL,-TLS)
 > * [SOLID-Principles](https://github.com/rs-hash/Senior/wiki/SOLID-Principles)
 > * [NEWLY-LEARNT](https://github.com/rs-hash/Senior/wiki/NEWLY-LEARNT)
+> * [REACTNEATIVE,-WEBPACK,-BABEL](https://github.com/rs-hash/Senior/wiki/REACTNEATIVE,-WEBPACK,-BABEL)
+> * [LESS-SASS,-ESLint,-Jenkins](https://github.com/rs-hash/Senior/wiki/LESS-SASS,-ESLint,-Jenkins)
+> #### REACT
+> * [REACT & OTHER LIBRARIES](https://github.com/rs-hash/Senior/wiki/React-and-other-libraries)
+> * [HOW REACT WORKS](https://github.com/rs-hash/Senior/wiki/How-React-works)
 > * [STATE MANAGEMENT REACT](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
-
-* [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
 * [OTHER CONCEPTS TO REVISE](https://github.com/rs-hash/Senior/wiki/Concepts-Before-Interview)
 
 ### SYSTEM DESIGN
+* [JAVASCRIPT-DESIGN-PATTERNS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-DESIGN-PATTERNS)
 * [DESIGN FLOW](https://github.com/rs-hash/Senior/wiki/E%E2%80%90commerce-ui-flow)
 * [SYSTEM DESIGN](https://github.com/rs-hash/Senior/wiki/Design-concepts)
 > * [ADD-TO-CART](https://github.com/rs-hash/Senior/wiki/ADD-TO-CART)
