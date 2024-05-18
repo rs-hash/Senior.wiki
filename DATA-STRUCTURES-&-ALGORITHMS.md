@@ -5,6 +5,7 @@
 * can outputs be derived fom input
 * label important pieces of data 
 * handle empty, invalid cases
+* write out the steps
 
 
 ## BIG O
