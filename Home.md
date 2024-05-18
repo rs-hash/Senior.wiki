@@ -53,6 +53,7 @@ Welcome to the wiki!
 > * [NETWORKING](https://github.com/rs-hash/Senior/wiki/Communication)
 
 ### CONCEPTS QA
+* [JAVASCRIPT-CONCEPTS-WITH-EXAMPLE](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT-CONCEPTS-WITH-EXAMPLE)
 * [SHORT DEFINITIONS](https://github.com/rs-hash/Senior/wiki/Quick-definitions)
 ### CSS
 * [CSS-LIBRARIES](https://github.com/rs-hash/Senior/wiki/CSS-LIBRARIES)
