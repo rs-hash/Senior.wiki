@@ -208,6 +208,26 @@ Description: Count the number of unique values in a sorted array.
 Input: [1, 1, 1, 2, 3, 3, 4, 5, 5, 6]
 
 Output: 6 (unique values: 1, 2, 3, 4, 5, 6)
+
+function countUniqueValues(arr) {
+    if (arr.length === 0) return 0;
+
+    let uniqueCount = 1; // Start with the first element being unique
+    let i = 0;
+
+    for (let j = 1; j < arr.length; j++) {
+        if (arr[i] !== arr[j]) {
+            uniqueCount++;
+            i = j; // Move the pointer `i` to the new unique element
+        }
+    }
+
+    return uniqueCount;
+}
+
+const input2 = [1, 1, 1, 2, 3, 3, 4, 5, 5, 6];
+console.log(countUniqueValues(input2)); // Output: 6
+
 ```
 ### Problem 3: Average Pair
 ```jsx
@@ -216,6 +236,29 @@ Description: Given a sorted array of integers and a target average, determine if
 Input: [1, 2, 3, 4, 5, 6], 3.5
 
 Output: true (pair: [2, 5])
+
+const findAvg = (arr, avg) => {
+    let left = 0;
+    let right = arr.length - 1;
+
+    while (left < right) {
+        let average = (arr[left] + arr[right]) / 2;
+        if (average === avg) return true;
+
+        if (average < avg) {
+            left++;
+        } else {
+            right--;
+        }
+    }
+
+    return false;
+}
+
+const input3 = [1, 2, 3, 4, 5, 6];
+const targetAvg = 3.5;
+console.log(findAvg(input3, targetAvg)); // Output: true (pair: [2, 5])
+
 ```
 ### Problem 4: Subarray Sum
 ```jsx
