@@ -1,3 +1,10 @@
+## BIG O
+how runtime of an algorithm grows when input grows
+
+* linear - O(n)
+* quadratic - O(n^2)
+* constant - O(1)
+
 # SORTING
 
 ### Default - JS sorting
