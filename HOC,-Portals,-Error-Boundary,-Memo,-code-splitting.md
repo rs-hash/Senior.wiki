@@ -1,0 +1,1 @@
+HOC, Portals, Error Boundary, Memo, code splitting
