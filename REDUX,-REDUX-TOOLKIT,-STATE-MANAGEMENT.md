@@ -332,3 +332,35 @@ export function Counter() {
 
 
 ```
+
+## Use of Immer.js in Redux Toolkit
+* Redux Toolkit (RTK) integrates Immer.js internally. When you create slices and reducers using RTK's createSlice or createReducer, it uses Immer.js to allow writing reducers that "mutate" the state, but under the hood, these mutations result in immutably updated state.
+
+Example with Redux Toolkit:
+```jsx
+
+import { createSlice, configureStore } from '@reduxjs/toolkit';
+
+const counterSlice = createSlice({
+  name: 'counter',
+  initialState: { value: 0 },
+  reducers: {
+    increment: (state) => {
+      state.value += 1; // Looks like a mutation, but Immer makes it immutable
+    },
+    decrement: (state) => {
+      state.value -= 1;
+    },
+  },
+});
+
+const store = configureStore({
+  reducer: {
+    counter: counterSlice.reducer,
+  },
+});
+
+store.dispatch(counterSlice.actions.increment());
+console.log(store.getState().counter.value); // 1
+
+```
