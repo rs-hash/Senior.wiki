@@ -57,6 +57,7 @@ Welcome to the wiki!
 > * [REDUX, REDUX-TOOLKIT, STATE-MANAGEMENT](https://github.com/rs-hash/Senior/wiki/REDUX,-REDUX-TOOLKIT,-STATE-MANAGEMENT)
 > * [State-Management-in-React](https://github.com/rs-hash/Senior/wiki/State-Management-in-React)
 > * [REACT-QUERY](https://github.com/rs-hash/Senior/wiki/REACT-QUERY)
+> * [GRAPHQL, REACT-QUERY](https://github.com/rs-hash/Senior/wiki/GRAPHQL,-REACT%E2%80%90QUERY)
 > * [COMMON-REACT-CONCEPTS](https://github.com/rs-hash/Senior/wiki/COMMON-REACT-CONCEPTS)
 > #### NEXTJS
 > * [NEXTJS](https://github.com/rs-hash/Senior/wiki/NEXTJS)
