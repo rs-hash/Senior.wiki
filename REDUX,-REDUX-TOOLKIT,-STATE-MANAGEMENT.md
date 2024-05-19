@@ -126,7 +126,7 @@ The Redux Toolkit package is intended to be the standard way to write [Redux](ht
 > > > > * counterSlice.js: the Redux logic for the counter feature
 * `npm install @reduxjs/toolkit`
 
-### Creating the Redux Store
+## 1. Creating the Redux Store
 
 ```jsx
 import { configureStore } from '@reduxjs/toolkit';
@@ -147,3 +147,65 @@ export default configureStore({
 * We have a file named features/counter/counterSlice.js that exports a reducer function for the counter logic. We can import that counterReducer function here, and include it when we create the store.
 
 * When we pass in an object like `{counter: counterReducer}`, that says that we want to have a `state.counter section of our Redux state object`, and that we want the counterReducer function to be in charge of deciding if and how to update the state.counter section whenever an action is dispatched.
+
+## Creating Slice Reducers and Actions
+
+```jsx
+import { createSlice } from '@reduxjs/toolkit'
+
+export const counterSlice = createSlice({
+  name: 'counter',
+  initialState: {
+    value: 0
+  },
+  reducers: {
+    increment: state => {
+      // Redux Toolkit allows us to write "mutating" logic in reducers. It
+      // doesn't actually mutate the state because it uses the immer library,
+      // which detects changes to a "draft state" and produces a brand new
+      // immutable state based off those changes
+      state.value += 1
+    },
+    decrement: state => {
+      state.value -= 1
+    },
+    incrementByAmount: (state, action) => {
+      state.value += action.payload
+    }
+  }
+})
+
+export const { increment, decrement, incrementByAmount } = counterSlice.actions
+
+export default counterSlice.reducer
+
+```
+
+
+* createSlice automatically generates action creators with the same names as the reducer functions we wrote. We can check that by calling one of them and seeing what it return
+* createSlice uses a library called [Immer](https://immerjs.github.io/immer/) inside. Immer uses a special JS tool called a Proxy to wrap the data you provide, and lets you write code that "mutates" that wrapped data. But, Immer tracks all the changes you've tried to make, and then uses that list of changes to return a safely immutably updated value, as if you'd written all the immutable update logic by hand.
+
+```jsx
+
+console.log(counterSlice.actions.increment())
+// {type: "counter/increment"}
+```
+
+## Writing Async logic with Thunk
+
+A thunk is a specific kind of Redux function that can contain asynchronous logic. Thunks are written using two functions:
+
+* An inside thunk function, which gets dispatch and getState as arguments
+* The outside creator function, which creates and returns the thunk function
+
+```jsx
+// The function below is called a thunk and allows us to perform async logic.
+// It can be dispatched like a regular action: `dispatch(incrementAsync(10))`.
+// This will call the thunk with the `dispatch` function as the first argument.
+// Async code can then be executed and other actions can be dispatched
+export const incrementAsync = amount => dispatch => {
+  setTimeout(() => {
+    dispatch(incrementByAmount(amount))
+  }, 1000)
+}
+```
