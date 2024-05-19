@@ -1,5 +1,6 @@
 ## BASICS
 
+https://blog.webdevsimplified.com/2022-07/react-router/
 
  * run `npm i react-router-dom` to install React Router.
 * Setup your router
@@ -93,5 +94,28 @@ export function App() {
   <Route path="/" element={<Home />} />
   <Route path="/books" element={<BookList />} />
   <Route path="/books/:id" element={<Book />} />
+</Routes>
+```
+
+```jsx
+import { useParams } from "react-router-dom"
+
+export function Book() {
+  const { id } = useParams()
+
+  return <h1>Book {id}</h1>
+}
+```
+### Nested Route
+
+```jsx
+<Routes>
+  <Route path="/" element={<Home />} />
+  <Route path="/books">
+    <Route index element={<BookList />} />
+    <Route path=":id" element={<Book />} />
+    <Route path="new" element={<NewBook />} />
+  </Route>
+  <Route path="*" element={<NotFound />} />
 </Routes>
 ```
