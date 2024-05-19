@@ -34,12 +34,10 @@ Step-by-Step Breakdown
 
 import { createStore } from 'redux';
 
-// Initial state
 const initialState = {
   count: 0,
 };
 
-// Reducer function
 function counterReducer(state = initialState, action) {
   switch (action.type) {
     case 'counter/increment':
@@ -49,9 +47,7 @@ function counterReducer(state = initialState, action) {
   }
 }
 
-// Create Redux store
 const store = createStore(counterReducer);
-
 export default store;
 
 
@@ -94,9 +90,6 @@ const App = () => {
 };
 
 export default App;
-
-
-
 ```
 ## REDUX TOOLKIT
 The Redux Toolkit package is intended to be the standard way to write [Redux](https://redux.js.org/) logic.
