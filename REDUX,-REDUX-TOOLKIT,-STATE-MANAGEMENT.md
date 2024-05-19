@@ -148,7 +148,7 @@ export default configureStore({
 
 * When we pass in an object like `{counter: counterReducer}`, that says that we want to have a `state.counter section of our Redux state object`, and that we want the counterReducer function to be in charge of deciding if and how to update the state.counter section whenever an action is dispatched.
 
-## Creating Slice Reducers and Actions
+## 2. Creating Slice Reducers and Actions
 
 ```jsx
 import { createSlice } from '@reduxjs/toolkit'
@@ -191,7 +191,7 @@ console.log(counterSlice.actions.increment())
 // {type: "counter/increment"}
 ```
 
-## Writing Async logic with Thunk
+## 3. Writing Async logic with Thunk
 
 A thunk is a specific kind of Redux function that can contain asynchronous logic. Thunks are written using two functions:
 
@@ -264,7 +264,7 @@ export default counterSlice.reducer
 
 ```
 
-## The React Counter Component
+## 4. The React Counter Component
 
 ```jsx
 
