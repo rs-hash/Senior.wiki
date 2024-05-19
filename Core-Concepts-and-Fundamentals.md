@@ -1,3 +1,6 @@
+
+
+
 # Explain the Virtual DOM in React.
 
 * The Virtual DOM is a `lightweight, in-memory representation of the actual DOM`. It's a JavaScript object that mirrors the structure of the real DOM.
@@ -12,15 +15,19 @@
 * After the differences are identified, React updates the real DOM efficiently by applying only the necessary changes.
 * React uses efficient algorithms and batch updates to optimize DOM operations, resulting in improved performance.
 
-### Benefits of the Virtual DOM
+***
+
+# Benefits of the Virtual DOM
 * Performance Optimization: The Virtual DOM reduces the number of DOM manipulations, which can be expensive in terms of performance.
 * By batch updating and minimizing DOM changes, React improves rendering performance and responsiveness.
 * React's diffing algorithm ensures that only the necessary updates are applied to the real DOM, reducing unnecessary re-renders and improving overall rendering efficiency.
 * Immutable Data: React relies on `immutability` for efficient Virtual DOM diffing. Avoid mutating state or props directly to ensure accurate change detection.
 
-## What are the differences between functional components and class components?
+***
 
-### Class components
+# What are the differences between functional components and class components?
+
+## Class components
 * Class components are JavaScript classes that `extend the React.Component class and have a render method`.
 * They are defined using the class keyword and extend React.Component
 * Class components traditionally used `this.state` and `setState` for managing component state.
@@ -64,13 +71,13 @@
 * Perform side effects (e.g., network requests, DOM updates) in componentDidMount, componentDidUpdate, and componentWillUnmount.
 * Use getSnapshotBeforeUpdate for capturing information from the DOM before it changes.
 * Perform cleanup tasks (e.g., unsubscribing from subscriptions, clearing timers) in componentWillUnmount to avoid memory leaks.
-### Functional components
+## Functional components
 * Functional components are JavaScript functions that take `props as input and return JSX elements`.
 * They are defined using arrow functions or regular functions.
 * Prior to `React 16.8`, functional components lacked lifecycle methods but now can use useState, useEffect and other hooks for similar functionality.
 * With the introduction of React Hooks, functional components gained full state and lifecycle management capabilities
 * Functional components are often more concise and easier to read, especially for simple UI components.
-#### HOOKS
+### HOOKS
 * React hooks added to React in the 16.8 version. It allows to manage the state and side effects in functional components. Hooks allow us to write functional React components and still be able to hook into all of the React component functionality, including lifecycle methods.
 * Hooks can be only called in React functional components and cannot be conditional and must be called at the top level of a function component or another custom hook. 
 * But the new "use" hook (React 19 canary) can be called within loops and conditional statements like if. 
@@ -83,6 +90,9 @@ Various types of hooks are present like
 > * Performance Hooks - useMemo, useCallback, useTransition, useDeferredValue
 > * Resource Hooks - use
 > * Others - useId, useDebugValue
+
+***
+
 # How does React handle state management?
 * React state management is a process for managing the data that React components need in order to render themselves. 
 * This data is typically stored in the component's state object. 
@@ -130,21 +140,23 @@ Various types of hooks are present like
 
 * useEffect: Use for handling side effects, such as data fetching, and for mimicking lifecycle methods in functional components.
 
+***
+
 
 # How do you decide when to use a state management tool (e.g., Redux) in your app? When using one, is there any data you store in other places, and why?
 
-### Redux is most useful in cases when: ( Before React 16.3)
+## Redux is most useful in cases when: ( Before React 16.3)
 
 * different parts of my app need to use the same state at the same time
 * I would normally have to lift that state up maybe all the way to the root app component in order for many components to share the data. But if I do that, I would then have to prop-drill and pass that data as props through every level of the component tree
 *  that is a reason why many people picked Redux in ’15, ’16, ’17.
 
-### Redux and React Context now 
+## Redux and React Context now 
 * with React 16.3, React came out with a [new, improved Context API](https://reactjs.org/docs/context.html)
 * only purpose of Context is to act as a dependency injection mechanism scoped to some portion of your subtree, where you say “Here is a value”, and any portion of that component subtree can ask to read the value. 
 * So if the only thing you needed to do with Redux is avoid passing data as props through 15 levels of your components - well, that’s literally what Context was invented to do.So, if that’s all you need, then you don’t need to add Redux just to add that capability; use Context instead.
 
-### “Should I use Context or should I use Redux?”
+## “Should I use Context or should I use Redux?”
 * And they seem to think that Context itself is a state management system. It’s not.
 
 * It’s a dependency injection mechanism, and you can put whatever value you want in Context, and most often you are the one managing that state in a React component, with the useState hook or the useReducer hook. And you’re the one deciding where the state lives, handling how to update it, and then putting the value into Context for distribution.
@@ -153,8 +165,8 @@ Various types of hooks are present like
 ### Redux and other tools
 * if the only thing you were doing with Redux was storing cache data from the server, and you choose to use GraphQL and you choose to use React Query, then you’ve just fulfilled the use case that you were previously choosing to use Redux for, and for that situation you don’t need Redux.
 
-### Data Fetching with REDUX vs REACT QUERY
-#### Redux
+## Data Fetching with REDUX vs REACT QUERY
+### Redux
 * Centralized state management with Redux store.
 * Full control over state transitions and actions.
 * Can integrate with middleware like Redux Thunk or Redux Saga for asynchronous actions.
@@ -162,20 +174,20 @@ Various types of hooks are present like
 * Doesn't provide built-in caching or automatic refetching.
 * Complexity increases with more complex data fetching scenarios.
 
-#### React Query
+### React Query
 * Simplified data fetching with useQuery hook, reducing boilerplate code.
 * Built-in caching, automatic refetching, and error handling.
 * Provides a global query cache for managing server data efficiently.
 * Limited to client-side data fetching and caching, not a full state management solution.
 * May require additional setup for complex data fetching scenarios or mutations.
 
-### REDUX & GRAPHQL
+## REDUX & GRAPHQL
 
 * GraphQL is a query language and runtime for APIs that allows clients to request specific data from the server.
 * It provides efficient data fetching, minimizes over-fetching and under-fetching of data, and supports real-time updates through subscriptions.
 * GraphQL is a powerful tool for optimizing data fetching and manipulation between the client and server.
 * Redux and GraphQL serve different purposes, with Redux focusing on state management and GraphQL focusing on efficient data fetching and manipulation.
-### Redux
+## Redux
 Redux is a very generic state management tool that can be used for a broad array of use cases.
 
 * Caching state from a server
@@ -193,6 +205,8 @@ To decide if we need a state management tool for a specific application, we may 
 * However, if the data is not required to share across the application and is specific to a component and if we already have GraphQL / React Query for caching, in those cases we can use local state / useContext + useReducer .
 * useReducer plus useContext together can make up a simple state management system
 
+***
+
 # What are props in React and how are they used?
 Props (short for properties) are one of the fundamental concepts in React. They enable components to receive data from their parent components, making components more dynamic and reusable.
 * Data Flow: Props enable a unidirectional data flow from parent to child components, ensuring that data is passed down the component tree in a predictable manner.
@@ -204,9 +218,12 @@ Props (short for properties) are one of the fundamental concepts in React. They 
 * Event Handlers: Props can pass functions that act as event handlers, enabling child components to trigger actions in the parent component.
 * To achieve upward data flow, you pass a callback function from the parent as a prop to the child, which the child can call with the required data.
 * Passing large or complex objects as props can affect performance. Consider memoizing components using React.memo to prevent unnecessary re-renders.
+
+***
+
 # Explain the concept of controlled vs. uncontrolled components.
 
-### Controlled Components
+## Controlled Components
 Controlled components are form elements (like <input>, <textarea>, and <select>) whose values are controlled by the React state. This means that the form element's value is driven by the component's state, and any changes to the input are handled through event handlers that update the state.
 ```jsx
 import React, { useState } from 'react';
@@ -234,7 +251,7 @@ const ControlledForm = () => {
 export default ControlledForm;
 
 ```
-### Uncontrolled components
+## Uncontrolled components
 Uncontrolled components are form elements that manage their own state internally. Instead of using the component state to control the value, you access the value using refs to get the current value directly from the DOM.
 ```jsx
 import React, { useRef } from 'react';
@@ -258,30 +275,33 @@ const UncontrolledForm = () => {
 export default UncontrolledForm;
 
 ```
-### Controlled Components are preferable when you need:
+## Controlled Components are preferable when you need:
 
 * Real-time validation
 * Immediate feedback based on input changes
 * Tight integration with other component state
-### Uncontrolled Components can be useful when:
+## Uncontrolled Components can be useful when:
 
 * You don't need to control every state change
 * The form is simple and does not require complex validation or immediate feedback
 * Minimizing code complexity is more important than real-time control
+
+***
+
 # What are higher-order components (HOCs) and when are they useful?
 Higher-Order Components (HOCs) are an advanced pattern in React for reusing component logic. An HOC is a function that takes a component and returns a new component with enhanced functionality. This pattern allows for code reuse, logic abstraction, and better separation of concerns.
 
-### Key Characteristics of HOCs
+## Key Characteristics of HOCs
 * Function Signature: An HOC is a function that accepts a component as an argument and returns a new component.
 * Enhanced Components: The returned component typically wraps the original component, adding new behaviors or props.
 * Pure Functions: HOCs do not modify the original component. Instead, they create a new component by composition.
 
-### Common Use Cases for HOCs
+## Common Use Cases for HOCs
 * Access Control: Wrap components to restrict access based on user roles or permissions.
 * Logging: Add logging functionality to track component rendering or user interactions.
 * Theming: Apply consistent theming across multiple components by injecting theme-related props.
 
-### Using HOCs with Functional Components
+## Using HOCs with Functional Components
 ```jsx
 import React from 'react';
 
@@ -318,7 +338,7 @@ const App = () => {
 export default App;
 
 ```
-### Using Hooks Instead of HOCs
+## Using Hooks Instead of HOCs
 
 ```jsx
 import React from 'react';
@@ -359,6 +379,8 @@ export default App;
 * While HOCs are a powerful pattern for reusing logic in React components, the introduction of hooks has made managing state and side effects in functional components more straightforward and composable. 
 * Hooks are generally preferred for new codebases due to their simplicity and flexibility. 
 * However, HOCs remain a valuable tool in certain scenarios, especially in maintaining consistency in legacy code or integrating with third-party libraries
+
+***
 
 # How does React Router work, and what are its key components?
 > React Router enables "client side routing".
