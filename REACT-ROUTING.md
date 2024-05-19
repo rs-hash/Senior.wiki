@@ -119,3 +119,250 @@ export function Book() {
   <Route path="*" element={<NotFound />} />
 </Routes>
 ```
+
+### Shared Layout
+
+```jsx
+<Routes>
+  <Route path="/" element={<Home />} />
+  <Route path="/books" element={<BooksLayout />}>
+    <Route index element={<BookList />} />
+    <Route path=":id" element={<Book />} />
+    <Route path="new" element={<NewBook />} />
+  </Route>
+  <Route path="*" element={<NotFound />} />
+</Routes>
+
+import { Link, Outlet } from "react-router-dom"
+
+/* BooksLayout */
+export function BooksLayout() {
+  return (
+    <>
+      <nav>
+        <ul>
+          <li>
+            <Link to="/books/1">Book 1</Link>
+          </li>
+          <li>
+            <Link to="/books/2">Book 2</Link>
+          </li>
+          <li>
+            <Link to="/books/new">New Book</Link>
+          </li>
+        </ul>
+      </nav>
+
+      <Outlet />
+    </>
+  )
+}
+
+```
+
+* The way our new code will work is whenever we match a route inside the /book parent Route it will render the BooksLayout component which contains our shared navigation. 
+* Then whichever child Route is matched will be rendered wherever the Outlet component is placed inside our layout component. 
+* The Outlet component is essentially a placeholder component that will render whatever our current page’s content is. 
+* This structure is incredibly useful and makes sharing code between routes incredibly easy.
+
+### Outlet Context
+
+```jsx
+import { Link, Outlet } from "react-router-dom"
+
+export function BooksLayout() {
+  return (
+    <>
+      <nav>
+        <ul>
+          <li>
+            <Link to="/books/1">Book 1</Link>
+          </li>
+          <li>
+            <Link to="/books/2">Book 2</Link>
+          </li>
+          <li>
+            <Link to="/books/new">New Book</Link>
+          </li>
+        </ul>
+      </nav>
+
+      <Outlet context={{ hello: "world" }} />
+    </>
+  )
+}
+
+
+import { useParams, useOutletContext } from "react-router-dom"
+
+export function Book() {
+  const { id } = useParams()
+  const context = useOutletContext()
+
+  return (
+    <h1>
+      Book {id} {context.hello}
+    </h1>
+  )
+}
+
+```
+
+### Nested Routes
+
+```jsx
+<Routes>
+  <Route path="/" element={<Home />} />
+  <Route path="/books/*" element={<BookRoutes />} />
+  <Route path="*" element={<NotFound />} />
+</Routes>
+
+import { Routes, Route } from "react-router-dom"
+import { BookList } from "./pages/BookList"
+import { Book } from "./pages/Book"
+import { NewBook } from "./pages/NewBook"
+import { BookLayout } from "./BookLayout"
+
+export function BookRoutes() {
+  return (
+    <Routes>
+      <Route element={<BookLayout />}>
+        <Route index element={<BookList />} />
+        <Route path=":id" element={<Book />} />
+        <Route path="new" element={<NewBook />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
+  )
+}
+
+```
+
+### useRoutes Hook
+
+```jsx
+
+import { Route, Routes } from "react-router-dom"
+import { Home } from "./Home"
+import { BookList } from "./BookList"
+import { Book } from "./Book"
+
+export function App() {
+  const element = useRoutes([
+    {
+      path: "/",
+      element: <Home />,
+    },
+    {
+      path: "/books",
+      children: [
+        { index: true, element: <BookList /> },
+        { path: ":id", element: <Book /> },
+      ],
+    },
+  ])
+
+  return element
+}
+```
+
+
+## Handling Navigation
+
+### Link Navigation
+
+#### Props
+* to
+* replace - The replace prop is a boolean that when set to true will cause this link to replace the current page in the browser history.The page your were currently on was replaced with the new page
+* reloadDocument - f it is set to true your Link component will act like a normal anchor tag and do a full page refresh on navigation instead of just re-rendering the content inside your Routes component.
+* state -The final prop is called state. This prop lets you pass data along with your Link that does not show up anywhere in the URL. 
+
+#### NavLink
+* This component works exactly the same as the Link component, but it is specifically for showing active states on links, for example in nav bars
+```jsx
+<NavLink
+  to="/"
+  style={({ isActive }) => ({ color: isActive ? "red" : "black" })}
+>
+  Home
+</NavLink>
+```
+
+### Manual Navigation
+#### `<Navigation />` Component
+* Now sometimes you want to manually navigate a user based on things like submitting a form or not having access to a specific page. For those use cases you will need to either use the Navigate component or the useNavigation hook.
+* has same props as Link
+
+```jsx
+<Navigate to="/" />
+```
+#### useNavigation Hook
+
+* This hook is a really simple hook that takes no parameters and returns a single navigate function which you can use to redirect a user to specific pages. 
+* This navigate function takes two parameters. 
+* The first parameter is the to location you want to redirect the user to and the second parameter is an object that can have keys for replace, and state.
+
+```jsx
+const navigate = useNavigate()
+
+function onSubmit() {
+  // Submit form results
+  navigate("/books", { replace: true, state: { bookName: "Fake Title" } })
+}
+
+navigate(-1) // Go back one page in history
+navigate(-3) // Go back three pages in history
+navigate(1) // Go forward one page in history
+```
+
+## Navigation Data
+
+There are 3 main ways you can pass data between pages.
+
+* Dynamic Parameters -  using the useParams hook. This is the best way to handle passing information like ids.
+* Search Parameters
+* State/Location Data
+
+### Search Parameters
+* Search parameters are all of the parameters that come after the ? in a URL (?name=Kyle&age=27)
+* In order to work with search parameters you need to use the `useSearchParams hook` which works very similarly to the useState hook.
+
+
+```jsx
+import { useSearchParams } from "react-router-dom"
+
+export function SearchExample() {
+  const [searchParams, setSearchParams] = useSearchParams({ n: 3 })
+  const number = searchParams.get("n")
+
+  return (
+    <>
+      <h1>{number}</h1>
+      <input
+        type="number"
+        value={number}
+        onChange={e => setSearchParams({ n: e.target.value })}
+      />
+    </>
+  )
+}
+
+```
+
+### State/Location Data
+
+
+```jsx
+const location = useLocation()
+
+If we have the following URL http://localhost/books?n=32#id then the return value of useLocation would look like this.
+
+{
+  pathname: "/books",
+  search: "?n=32",
+  hash: "#id",
+  key: "2JH3G3S",
+  state: null
+}
+
+```
