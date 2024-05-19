@@ -94,38 +94,56 @@ export default App;
 ## REDUX TOOLKIT
 The Redux Toolkit package is intended to be the standard way to write [Redux](https://redux.js.org/) logic.
 
-### Redux
+## REDUX TOOLKIT CONCEPTS
 
-the data flow in Redux Toolkit involves
+### We can create a Redux store using the Redux Toolkit configureStore API
+> * `configureStore` accepts a `reducer function` as a named argument
+> * configureStore automatically sets up the store with good default settings
+### Redux logic is typically organized into files called "slices"
+> * A "slice" contains the reducer logic and actions related to a specific feature / section of the Redux state
+> * Redux Toolkit's `createSlice` API generates action creators and action types for each individual reducer function you provide
+### Redux reducers must follow specific rules
+> * Should only calculate a new state value based on the state and action arguments
+> * Must make immutable updates by copying the existing state
+> * Cannot contain any asynchronous logic or other "side effects"
+> * Redux Toolkit's createSlice API uses `Immer to allow "mutating" immutable updates`
+### Async logic is typically written in special functions called "thunks"
+> * Thunks receive `dispatch` and `getState` as arguments
+> * Redux Toolkit enables the `redux-thunk` middleware by default
+### React-Redux allows React components to interact with a Redux store
+> * Wrapping the app with `<Provider store={store}>` enables all components to use the store
+> * Global state should go in the Redux store, local state should stay in React components
 
-## Basics: 
-* The `state`, the source of truth that drives our app;
-* The `view`, a declarative description of the UI based on the current state
-* The `actions`, the events that occur in the app based on user input, and trigger updates in the state
+## REDUX TOOLKIT EXAMPLE
+> `/src`
+> > * index.js: the starting point for the app
+> > * App.js: the top-level React component
+> > * `/app`
+> > > * store.js: creates the Redux store instance
+> > * `/features`
+> > > * `/counter`
+> > > > * Counter.js: a React component that shows the UI for the counter feature
+> > > > * counterSlice.js: the Redux logic for the counter feature
+* `npm install @reduxjs/toolkit`
 
-###  FLOW
-* The current Redux application state lives in an object called the store . 
-`const store = configureStore({ reducer: counterReducer })`
-* dispatching actions using action creators `store.dispatch({ type: 'counter/increment' })`
-* updating the store's state through reducers
-* subscribing to changes in the store's state in components using the useSelector hook.  `const someState = useSelector((state) => state.sliceName.someKey);`
-* This streamlined process simplifies state management and ensures that components always reflect the latest state from the Redux store
+### Creating the Redux Store
 
-* State describes the condition of the app at a specific point in time
-* The UI is rendered based on that state
-* When something happens (such as a user clicking a button), the state is updated based on what occurred
-* The UI re-renders based on the new state
-* For Redux specifically, we can break these steps into more detail:
+```jsx
+import { configureStore } from '@reduxjs/toolkit';
+import counterReducer from '../features/counter/counterSlice';
 
-### Initial setup:
-* A Redux store is created using a root reducer function
-* The store calls the root reducer once, and saves the return value as its initial state
-* When the UI is first rendered, UI components access the current state of the Redux store, and use that data to decide what to render. 
-* They also subscribe to any future store updates so they can know if the state has changed.
-### Updates:
-* Something happens in the app, such as a user clicking a button
-* The app code dispatches an action to the Redux store, like dispatch({type: 'counter/increment'})
-* The store runs the reducer function again with the previous state and the current action, and saves the return value as the new state
-* The store notifies all parts of the UI that are subscribed that the store has been updated
-* Each UI component that needs data from the store checks to see if the parts of the state they need have changed.
-* Each component that sees its data has changed forces a re-render with the new data, so it can update what's shown on the screen
+export default configureStore({
+  reducer: {
+    counter: counterReducer,
+  },
+});
+
+```
+
+* The Redux store is created using the `configureStore` function from Redux Toolkit. configureStore requires that we pass in a `reducer argument`.
+
+* Our application might be made up of many different features, and each of those features might have its own reducer function. When we call configureStore, `we can pass in all of the different reducers in an object`. The key names in the object will define the keys in our final state value.
+
+* We have a file named features/counter/counterSlice.js that exports a reducer function for the counter logic. We can import that counterReducer function here, and include it when we create the store.
+
+* When we pass in an object like `{counter: counterReducer}`, that says that we want to have a `state.counter section of our Redux state object`, and that we want the counterReducer function to be in charge of deciding if and how to update the state.counter section whenever an action is dispatched.
