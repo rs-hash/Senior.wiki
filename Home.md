@@ -50,6 +50,7 @@ Welcome to the wiki!
 > * [CART-CHECKOUT](https://github.com/rs-hash/Senior/wiki/CART-CHECKOUT)
 ### CONCEPTS
 > #### REACT
+> * [Core-Concepts-and-Fundamentals](https://github.com/rs-hash/Senior/wiki/Core-Concepts-and-Fundamentals)
 > * [REACT-CONCEPTS](https://github.com/rs-hash/Senior/wiki/REACT-CONCEPTS)
 > * [REACT-ROUTING](https://github.com/rs-hash/Senior/wiki/REACT-ROUTING)
 > * [REACT-HOOKS](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
