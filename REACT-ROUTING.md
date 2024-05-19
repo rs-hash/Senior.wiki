@@ -2,10 +2,25 @@
 
 https://blog.webdevsimplified.com/2022-07/react-router/
 
- * run `npm i react-router-dom` to install React Router.
+* run `npm i react-router-dom` to install React Router.
 * Setup your router
 * Define your routes
 * Handle navigation
+
+### Routers
+
+* BrowserRouter - mostly we use
+* HashRouter
+> This router works very similarly to the BrowserRouter, but the main difference is that instead of changing the URL to something like http://localhost:3000/books it will store the URL in the hash like so http://localhost:3000/#/books. As you can see this URL has a # after the URL which represents the hash portion of the URL. Anything in the hash portion of the URL is just additional information that usually denotes an id on the page for scrolling purposes since a page will automatically scroll to the element with the id represented by the hash when the page loads.
+
+> In React Router this hash is not actually used to store id information for scrolling, but instead it stores information related to the current URL. The reason React Router does this is because some hosting providers do not allow you to actually change the URL of your page. In those very rare circumstances you will want to use the HashRouter since the HashRouter will not change the actual URL of your page and will only change the hash of your page. If you are able to use any URL with your hosting provider then this is not something you should use.
+* HistoryRouter
+> is a router that allows you to manually control the history object that React Router uses to store all the information related to the history of your application’s routing. This history object helps make sure things like the back and forward button in the browser work properly.
+* MemoryRouter ( Testing that dont connect to browser )
+> MemoryRouter on the other hand stores all its information in memory which means it never accesses the browser and is ideal when trying to unit test components. Other than this specific use case, though, this router is never to be used.
+* StaticRouter( Server )
+> The final router is the StaticRouter and this router again has a very specific use case. This router is specifically meant for server rendering your React applications since it takes in a single location prop and renders out your application using that location prop as the URL. This router cannot actually do any routing and will just render a single static page, but that is perfect for server rendering since you want to just render the HTML of your application on the server and then the client can set up all your routing and so on.
+* NativeRouter - React Router Native
 
 
 ### Configuring The Router
@@ -76,13 +91,6 @@ export function App() {
 }
 ```
 
-### other types
-
-* HashRouter
-* HistoryRouter
-* MemoryRouter ( Testing that dont connect to browser )
-* StaticRouter( Server )
-* NativeRouter - React Router Native
 
 ### Dynamic Routing
 
