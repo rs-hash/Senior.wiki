@@ -1,7 +1,6 @@
 ## Core Concepts and Fundamentals
 1. Explain the Virtual DOM in React.
 1. What are the differences between functional components and class components?
-1. Describe React lifecycle methods and their usage.
 1. How does React handle state management?
 1. What are props in React and how are they used?
 1. Explain the concept of controlled vs. uncontrolled components.
