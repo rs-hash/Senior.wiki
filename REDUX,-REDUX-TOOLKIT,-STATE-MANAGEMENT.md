@@ -1,11 +1,31 @@
 REDUX, REDUX TOOLKIT, STATE MANAGEMENT, Immutable.js, Thunk, saga
 
+
+- [REDUX](#redux)
+   * [REDUX CONCEPTS](#redux-concepts)
+   * [REDUX EXAMPLE](#redux-example)
+- [REDUX TOOLKIT](#redux-toolkit)
+   * [REDUX TOOLKIT CONCEPTS](#redux-toolkit-concepts)
+      + [We can create a Redux store using the Redux Toolkit configureStore API](#we-can-create-a-redux-store-using-the-redux-toolkit-configurestore-api)
+      + [Redux logic is typically organized into files called "slices"](#redux-logic-is-typically-organized-into-files-called-slices)
+      + [Redux reducers must follow specific rules](#redux-reducers-must-follow-specific-rules)
+      + [Async logic is typically written in special functions called "thunks"](#async-logic-is-typically-written-in-special-functions-called-thunks)
+      + [React-Redux allows React components to interact with a Redux store](#react-redux-allows-react-components-to-interact-with-a-redux-store)
+   * [REDUX TOOLKIT EXAMPLE](#redux-toolkit-example)
+      + [1. Creating the Redux Store](#1-creating-the-redux-store)
+      + [2. Creating Slice Reducers and Actions](#2-creating-slice-reducers-and-actions)
+      + [3. Writing Async logic with Thunk](#3-writing-async-logic-with-thunk)
+         - [counterSlice.jsx](#counterslicejsx)
+      + [4. The React Counter Component](#4-the-react-counter-component)
+   * [Use of Immer.js in Redux Toolkit](#use-of-immerjs-in-redux-toolkit)
+
+
 # REDUX
 * a single centralized place to contain the global state in your application, and specific patterns to follow when updating that state to make the code predictable.
 * Redux is a JS library for predictable and maintainable global state management.
 * Redux is a pattern and library for managing and updating application state, using events called "actions". It serves as a centralized store for state that needs to be used across your entire application, with rules ensuring that the state can only be updated in a predictable fashion.
 
-## CONCEPT
+## REDUX CONCEPTS
 * ### Redux is a library for managing global application state
 > * Redux is typically used with the React-Redux library for integrating Redux and React together
 > * Redux Toolkit is the recommended way to write Redux logic
@@ -91,7 +111,7 @@ const App = () => {
 
 export default App;
 ```
-## REDUX TOOLKIT
+# REDUX TOOLKIT
 The Redux Toolkit package is intended to be the standard way to write [Redux](https://redux.js.org/) logic.
 
 ## REDUX TOOLKIT CONCEPTS
@@ -126,7 +146,7 @@ The Redux Toolkit package is intended to be the standard way to write [Redux](ht
 > > > > * counterSlice.js: the Redux logic for the counter feature
 * `npm install @reduxjs/toolkit`
 
-## 1. Creating the Redux Store
+### 1. Creating the Redux Store
 
 ```jsx
 import { configureStore } from '@reduxjs/toolkit';
@@ -148,7 +168,7 @@ export default configureStore({
 
 * When we pass in an object like `{counter: counterReducer}`, that says that we want to have a `state.counter section of our Redux state object`, and that we want the counterReducer function to be in charge of deciding if and how to update the state.counter section whenever an action is dispatched.
 
-## 2. Creating Slice Reducers and Actions
+### 2. Creating Slice Reducers and Actions
 
 ```jsx
 import { createSlice } from '@reduxjs/toolkit'
@@ -191,7 +211,7 @@ console.log(counterSlice.actions.increment())
 // {type: "counter/increment"}
 ```
 
-## 3. Writing Async logic with Thunk
+### 3. Writing Async logic with Thunk
 
 A thunk is a specific kind of Redux function that can contain asynchronous logic. Thunks are written using two functions:
 
@@ -215,7 +235,7 @@ export const incrementAsync = amount => dispatch => {
 store.dispatch(incrementAsync(5))
 ```
 
-### counterSlice.jsx
+#### counterSlice.jsx
 
 ```jsx
 import { createSlice } from '@reduxjs/toolkit'
@@ -264,7 +284,7 @@ export default counterSlice.reducer
 
 ```
 
-## 4. The React Counter Component
+### 4. The React Counter Component
 
 ```jsx
 
