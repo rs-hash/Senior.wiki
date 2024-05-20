@@ -34,7 +34,8 @@ Welcome to the wiki!
 > * [HTTPS,-SSL,-TLS](https://github.com/rs-hash/Senior/wiki/HTTPS,-SSL,-TLS)
 > * [SOLID-Principles](https://github.com/rs-hash/Senior/wiki/SOLID-Principles)
 > * [NEWLY-LEARNT](https://github.com/rs-hash/Senior/wiki/NEWLY-LEARNT)
-> * [REACTNATIVE,-WEBPACK,-BABEL, INTERCEPTORS](https://github.com/rs-hash/Senior/wiki/REACTNEATIVE,-WEBPACK,-BABEL)
+> * [REACTNATIVE,-WEBPACK,-BABEL](https://github.com/rs-hash/Senior/wiki/REACTNATIVE,-WEBPACK,-BABEL,)
+> * [Login-Authentication-with-JWT-Access,-Refresh-Tokens,-Cookies-and-Axios](https://github.com/rs-hash/Senior/wiki/Login-Authentication-with-JWT-Access,-Refresh-Tokens,-Cookies-and-Axios)
 > * [LESS-SASS,-ESLint,-Jenkins](https://github.com/rs-hash/Senior/wiki/LESS-SASS,-ESLint,-Jenkins)
 > #### REACT
 > * [REACT & OTHER LIBRARIES](https://github.com/rs-hash/Senior/wiki/React-and-other-libraries)
