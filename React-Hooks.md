@@ -77,6 +77,9 @@ By following these rules, you ensure that your components work as expected, main
      ```
 
    Explanation: In the example above, the `useState` hook is used to add state to the `Counter` component. The `count` state variable is initialized to 0, and the `setCount` function is used to update the state. Clicking the "Increment" button calls the `increment` function, which updates the count by incrementing it.
+## Gotchas
+* only can use inside functional components
+* cannot use conditionally, must execute in same order
 
 # 2. useEffect:
    - Description: useEffect is used to perform side effects in functional components.
