@@ -1,6 +1,5 @@
 REDUX, REDUX TOOLKIT, STATE MANAGEMENT, Immutable.js, Thunk, saga
 
-
 - [REDUX](#redux)
    * [REDUX CONCEPTS](#redux-concepts)
    * [REDUX EXAMPLE](#redux-example)
@@ -18,6 +17,12 @@ REDUX, REDUX TOOLKIT, STATE MANAGEMENT, Immutable.js, Thunk, saga
          - [counterSlice.jsx](#counterslicejsx)
       + [4. The React Counter Component](#4-the-react-counter-component)
    * [Use of Immer.js in Redux Toolkit](#use-of-immerjs-in-redux-toolkit)
+   * [createAsyncThunk ](#createasyncthunk)
+   * [What is RTK Query?](#what-is-rtk-query)
+      + [Why Use RTK Query?](#why-use-rtk-query)
+- [REDUX VS REDUX TOOLKIT](#redux-vs-redux-toolkit)
+   * [Traditional Redux](#traditional-redux)
+   * [Redux Toolkit (RTK)](#redux-toolkit-rtk)
 
 
 # REDUX
@@ -483,3 +488,45 @@ export default App;
 
 
 ```
+
+## What is RTK Query?
+* RTK Query is a powerful data-fetching and caching tool built into Redux Toolkit (RTK). It simplifies data fetching and synchronization with the Redux store. RTK Query is designed to handle common requirements like caching, background updates, and re-fetching data.
+
+### Why Use RTK Query?
+RTK Query is used to streamline the process of data fetching, caching, synchronization, and state management in Redux applications. It provides:
+
+* `Automatic Caching`: Automatically caches the fetched data, reducing the need to refetch data.
+* `Background Fetching`: Fetches data in the background and keeps the data synchronized with the server.
+* `Auto-refetching`: Automatically refetches data when certain conditions change, such as query parameters.
+* `Optimistic Updates`: Allows for optimistic updates, where the UI is updated before the server response is received.
+* `Simplified API`: Provides a simplified API for data fetching compared to traditional Redux patterns.
+```jsx
+// src/services/api.js
+import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
+
+export const api = createApi({
+  reducerPath: 'api',
+  baseQuery: fetchBaseQuery({ baseUrl: 'https://jsonplaceholder.typicode.com/' }),
+  endpoints: (builder) => ({
+    getPosts: builder.query({
+      query: () => 'posts',
+    }),
+  }),
+});
+
+export const { useGetPostsQuery } = api;
+
+
+```
+# REDUX VS REDUX TOOLKIT
+
+## Traditional Redux
+* Boilerplate Code: Requires more boilerplate code for actions, reducers, and store configuration.
+* Middleware Configuration: Requires manual setup of middleware like redux-thunk.
+* Immutability: Requires developers to manually ensure state immutability.
+* Data Fetching: Requires additional libraries or custom code for data fetching and caching.
+## Redux Toolkit (RTK)
+* Reduced Boilerplate: `Uses createSlice, createAsyncThunk, and configureStore` to reduce boilerplate code.
+* Built-in Middleware: Includes `middleware like redux-thunk by default`, with easier configuration.
+* Immutability with Immer: `Uses Immer to allow "mutating" syntax` for immutable state updates.
+* `RTK Query`: Provides built-in support for data fetching and caching, reducing the need for additional libraries.
