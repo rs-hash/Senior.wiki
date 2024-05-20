@@ -384,3 +384,102 @@ store.dispatch(counterSlice.actions.increment());
 console.log(store.getState().counter.value); // 1
 
 ```
+
+## createAsyncThunk 
+
+* createAsyncThunk is a utility provided by Redux Toolkit to handle asynchronous operations. It helps to create thunks that automatically dispatch actions based on the lifecycle of a promise (pending, fulfilled, and rejected).
+
+Steps to Use createAsyncThunk for Fetching API Data in Redux Toolkit
+* Create an Async Thunk
+* Create a Slice
+* Configure the Store
+* Use the Thunk in a Component
+
+```jsx
+// features/posts/postsSlice.js
+import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
+import axios from 'axios';
+
+// Define the async thunk
+export const fetchPosts = createAsyncThunk('posts/fetchPosts', async () => {
+  const response = await axios.get('https://jsonplaceholder.typicode.com/posts');
+  return response.data;
+});
+
+const postsSlice = createSlice({
+  name: 'posts',
+  initialState: {
+    items: [],
+    status: 'idle',
+    error: null
+  },
+  reducers: {},
+  extraReducers: (builder) => {
+    builder
+      .addCase(fetchPosts.pending, (state) => {
+        state.status = 'loading';
+      })
+      .addCase(fetchPosts.fulfilled, (state, action) => {
+        state.status = 'succeeded';
+        state.items = action.payload;
+      })
+      .addCase(fetchPosts.rejected, (state, action) => {
+        state.status = 'failed';
+        state.error = action.error.message;
+      });
+  },
+});
+
+export default postsSlice.reducer;
+
+
+```
+
+Use thunk in component
+
+```jsx
+// App.js
+import React, { useEffect } from 'react';
+import { useDispatch, useSelector } from 'react-redux';
+import { fetchPosts } from './features/posts/postsSlice';
+
+const App = () => {
+  const dispatch = useDispatch();
+  const posts = useSelector((state) => state.posts.items);
+  const postStatus = useSelector((state) => state.posts.status);
+  const error = useSelector((state) => state.posts.error);
+
+  useEffect(() => {
+    if (postStatus === 'idle') {
+      dispatch(fetchPosts());
+    }
+  }, [postStatus, dispatch]);
+
+  let content;
+
+  if (postStatus === 'loading') {
+    content = <p>Loading...</p>;
+  } else if (postStatus === 'succeeded') {
+    content = (
+      <ul>
+        {posts.map((post) => (
+          <li key={post.id}>{post.title}</li>
+        ))}
+      </ul>
+    );
+  } else if (postStatus === 'failed') {
+    content = <p>{error}</p>;
+  }
+
+  return (
+    <div>
+      <h1>Posts</h1>
+      {content}
+    </div>
+  );
+};
+
+export default App;
+
+
+```
