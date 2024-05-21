@@ -74,7 +74,54 @@ function MessageComponent({ messagePromise }) {
 * [React Code](https://github.com/ramyaselvaraj817/Senior/wiki/REACT-CODE-SAMPLES)
 
 # SHORT CONCEPTS
+# State Hooks
+## useState
+* If you pass a function as initialState, it will be treated as an initializer function. It should be pure, should take no arguments, and should return a value of any type. React will call your initializer function when initializing the component, and store its return value as the initial state
+* The set function only updates the state variable for the next render. If you read the state variable after calling the set function, [you will still get the old value](https://react.dev/reference/react/useState#ive-updated-the-state-but-logging-gives-me-the-old-value) that was on the screen before your call.
+* You can reset a component’s state by passing a different key to a component. 
 
+```jsx
+import React, { useState } from 'react';
+
+function UserProfile() {
+  const [user, setUser] = useState({
+    name: 'John Doe',
+    age: 30,
+    email: 'john.doe@example.com'
+  });
+
+  const updateName = () => {
+    setUser(prevUser => ({ ...prevUser, name: 'Jane Doe' }));
+  };
+
+  return (
+    <div>
+      <p>Name: {user.name}</p>
+      <p>Age: {user.age}</p>
+      <p>Email: {user.email}</p>
+      <button onClick={updateName}>Change Name</button>
+    </div>
+  );
+}
+
+/* Array */
+
+ setItems([...items, `Item ${items.length + 1}`]); // Array
+
+/* Functions */
+
+ const calculateInitialValue = () => {
+    // Simulate expensive computation
+    let sum = 0;
+    for (let i = 0; i < 1000000; i++) {
+      sum += i;
+    }
+    return sum;
+  };
+
+  const [value, setValue] = useState(() => calculateInitialValue());
+```
+## useReducer
 # Performance hooks
 * [useMemo](https://react.dev/reference/react/useMemo) lets you cache the result of an expensive calculation.
 * [useCallback](https://react.dev/reference/react/useCallback) lets you cache a function definition before passing it down to an optimized component.
