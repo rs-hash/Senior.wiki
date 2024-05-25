@@ -231,3 +231,19 @@ export default function Form() {
 
 
 ```
+
+### 8. Nested objects & arrays
+
+```jsx
+ const [person, setPerson] = useState({
+    name: 'Niki de Saint Phalle',
+    artwork: {
+      title: 'Blue Nana',
+      city: 'Hamburg',
+      image: 'https://i.imgur.com/Sd1AgUOm.jpg',
+    }
+  });
+
+
+
+```
