@@ -55,6 +55,7 @@ Welcome to the wiki!
 > * [REACT-CONCEPTS](https://github.com/rs-hash/Senior/wiki/REACT-CONCEPTS)
 > * [REACT-ROUTING](https://github.com/rs-hash/Senior/wiki/REACT-ROUTING)
 > * [REACT-HOOKS](https://github.com/rs-hash/Senior/wiki/CORE-REACT)
+> * [Hooks code examples](https://github.com/rs-hash/Senior/wiki/Hooks-NEW-code-examples)
 > * [CUSTOM HOOKS](https://github.com/rs-hash/Senior/wiki/Custom-Hooks)
 > * [HOC, Portals, Error-Boundary, Memo, code-splitting](https://github.com/rs-hash/Senior/wiki/HOC,-Portals,-Error-Boundary,-Memo,-code-splitting)
 > * [REDUX, REDUX-TOOLKIT, STATE-MANAGEMENT](https://github.com/rs-hash/Senior/wiki/REDUX,-REDUX-TOOLKIT,-STATE-MANAGEMENT)
