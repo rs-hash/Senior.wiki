@@ -83,33 +83,6 @@ function MessageComponent({ messagePromise }) {
 > * Calling the set function [does not change the current state in the already executing code](https://react.dev/reference/react/useState#ive-updated-the-state-but-logging-gives-me-the-old-value):It only affects what useState will return starting from the next render.
 
 ```jsx
-import React, { useState } from 'react';
-
-function UserProfile() {
-  const [user, setUser] = useState({
-    name: 'John Doe',
-    age: 30,
-    email: 'john.doe@example.com'
-  });
-
-  const updateName = () => {
-    setUser(prevUser => ({ ...prevUser, name: 'Jane Doe' }));
-  };
-
-  return (
-    <div>
-      <p>Name: {user.name}</p>
-      <p>Age: {user.age}</p>
-      <p>Email: {user.email}</p>
-      <button onClick={updateName}>Change Name</button>
-    </div>
-  );
-}
-
-/* Array */
-
- setItems([...items, `Item ${items.length + 1}`]); // Array
-
 /* Functions */
 
  const calculateInitialValue = () => {
