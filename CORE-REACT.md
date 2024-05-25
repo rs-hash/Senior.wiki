@@ -76,9 +76,11 @@ function MessageComponent({ messagePromise }) {
 # SHORT CONCEPTS
 # State Hooks
 ## useState
-* If you pass a function as initialState, it will be treated as an initializer function. It should be pure, should take no arguments, and should return a value of any type. React will call your initializer function when initializing the component, and store its return value as the initial state
-* The set function only updates the state variable for the next render. If you read the state variable after calling the set function, [you will still get the old value](https://react.dev/reference/react/useState#ive-updated-the-state-but-logging-gives-me-the-old-value) that was on the screen before your call.
-* You can reset a component’s state by passing a different key to a component. 
+> * initialState: The value you want the state to be initially. It can be a value of any type, but there is a special behavior for functions. This argument is ignored after the initial render.
+> * If you pass a function as initialState, it will be treated as an initializer function. It should be pure, should take no arguments, and should return a value of any type. React will call your initializer function when initializing the component, and store its return value as the initial state
+> * The set function only updates the state variable for the next render. If you read the state variable after calling the set function, [you will still get the old value](https://react.dev/reference/react/useState#ive-updated-the-state-but-logging-gives-me-the-old-value) that was on the screen before your call.
+> * You can reset a component’s state by passing a different key to a component. 
+> * Calling the set function [does not change the current state in the already executing code](https://react.dev/reference/react/useState#ive-updated-the-state-but-logging-gives-me-the-old-value):It only affects what useState will return starting from the next render.
 
 ```jsx
 import React, { useState } from 'react';
