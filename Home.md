@@ -3,6 +3,7 @@ Welcome to the wiki!
 * [EXPERIENCE](https://github.com/rs-hash/Senior/wiki/Experience-%E2%80%90-Projects)
 * [BEHAVIORAL](https://github.com/rs-hash/Senior/wiki/Behavioural)
 * [TOOLS](https://github.com/rs-hash/Senior/wiki/Tools)
+> * [SPLUNK](https://github.com/rs-hash/Senior/wiki/Splunk)
 ### CODING
 * [DATA-STRUCTURES-&-ALGORITHMS](https://github.com/rs-hash/Senior/wiki/DATA-STRUCTURES-&-ALGORITHMS)
 > * 1. [ARRAYS-&-STRINGS](https://github.com/rs-hash/Senior/wiki/ARRAYS-&-STRINGS)
