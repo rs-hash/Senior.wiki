@@ -50,7 +50,7 @@ module.exports = {
 * [Netsparker](https://www.netsparker.com/): A web application security scanner that can identify security flaws.
 
 ### 3. MONITORING, ERROR, LOG
-* `Splunk` - Application, security logs
+* `Splunk` - Application, security logs - [SPLUNK](https://github.com/rs-hash/Senior/wiki/Splunk)
 * `Google Analytics` - digital marketing, 
 * `Adobe Analytics`  - customer journey analysis
 * `Kibana` - data visualization tool
