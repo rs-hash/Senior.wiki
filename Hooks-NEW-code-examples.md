@@ -651,3 +651,58 @@ function Todos() {
 
 
 ```
+
+# custom hook
+
+```jsx
+import { useState, useEffect } from "react";
+
+const useFetch = (url) => {
+  const [data, setData] = useState([]); // Initialize with an empty array
+
+  useEffect(() => {
+    const fetchData = async () => {
+      try {
+        const response = await fetch(url);
+        if (!response.ok) {
+          throw new Error('Network response was not ok');
+        }
+        const result = await response.json();
+        setData(result);
+      } catch (error) {
+        console.error("Fetch error:", error);
+      }
+    };
+
+    fetchData();
+  }, [url]);
+
+  return data; // Return data directly
+};
+
+
+import React from 'react';
+import useFetch from './useFetch'; // Ensure the correct path to useFetch
+
+const TodoList = () => {
+  const data = useFetch(`https://jsonplaceholder.typicode.com/todos`);
+
+  return (
+    <>
+      <ul>
+        {data.length > 0 ? (
+          data.map((item) => (
+            <li key={item.id}>{item.title}</li> // Use unique key
+          ))
+        ) : (
+          <li>Loading...</li> // Optional: Display a loading state
+        )}
+      </ul>
+    </>
+  );
+};
+
+export default TodoList;
+
+```
+
