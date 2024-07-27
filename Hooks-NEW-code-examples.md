@@ -523,7 +523,7 @@ function Button({ children }) {
 ```
 
 # useRef
-
+### example1
 ```jsx
 import { useState, useEffect, useRef } from "react";
 
@@ -543,6 +543,25 @@ function App() {
         onChange={(e) => setInputValue(e.target.value)}
       />
       <h1>Render Count: {count.current}</h1>
+    </>
+  );
+}
+```
+
+### example2
+
+```jsx
+function App() {
+  const inputElement = useRef();
+
+  const focusInput = () => {
+    inputElement.current.focus();
+  };
+
+  return (
+    <>
+      <input type="text" ref={inputElement} />
+      <button onClick={focusInput}>Focus Input</button>
     </>
   );
 }
