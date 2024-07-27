@@ -20,6 +20,7 @@ Welcome to the wiki!
 > > > > * [FREQUENCY-COUNTER-PATTERN](https://github.com/rs-hash/Senior/wiki/FREQUENCY-COUNTER-PATTERN)
 > > > > * [MULTIPLE-POINTERS-PATTERN](https://github.com/rs-hash/Senior/wiki/MULTIPLE-POINTERS-PATTERN)
 * [REACT COMPONENTS](https://github.com/rs-hash/Senior/wiki/React-Components)
+* [REACT MACHINE CODING](https://github.com/rs-hash/Senior/wiki/React-Machine-Coding)
 * [JS PROBLEMS](https://github.com/rs-hash/Senior/wiki/JAVASCRIPT)
 * [LEETCODE](https://github.com/rs-hash/Senior/wiki/INTERVIEW-PROBLEMS)
 * [SIMPLE-JS-CODING](https://github.com/rs-hash/Senior/wiki/SIMPLE-JS-CODING)
