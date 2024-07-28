@@ -395,3 +395,46 @@ export default Todo;
 
 
 ```
+
+# 7. FOLDER
+
+```jsx
+
+<Folder data={folderData[0]} />
+
+import { useState } from "react";
+
+const Folder = ({ data }) => {
+  const [isExpanded, setIsExpanded] = useState(true);
+  return (
+    <>
+      {data.children?.length > 0 ? (
+        <>
+          <p
+            onClick={() => setIsExpanded(!isExpanded)}
+            style={{
+              textAlign: "left",
+              cursor: "pointer",
+            }}
+          >
+            {data.name}
+          </p>
+
+          {isExpanded && (
+            <div style={{ marginLeft: "20px" }}>
+              {data.children.map((item) => (
+                <Folder data={item}></Folder>
+              ))}
+            </div>
+          )}
+        </>
+      ) : (
+        <p style={{ textAlign: "left", paddingLeft: "45px" }}>{data.name}</p>
+      )}
+    </>
+  );
+};
+
+export default Folder;
+
+```
