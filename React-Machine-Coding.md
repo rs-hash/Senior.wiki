@@ -39,7 +39,7 @@ export default StarRating;
 
 ```
 
-# SEARCH
+# 2. SEARCH
 
 ```jsx
 import { useState } from "react";
@@ -136,4 +136,62 @@ const Search = () => {
 
 export default Search;
 
+```
+# 3. Image Carousel
+
+```jsx
+import { useState, useEffect } from "react";
+
+const ImageCarousel = () => {
+ const [images, setImages] = useState([]);
+  const [currentImage, setCurrentImage] = useState(0);
+
+  useEffect(() => {
+    fetchImages();
+    const timer = setTimeout(() => {
+      handleNextClick();
+    }, 2000);
+
+    return () => {
+      clearTimeout(timer);
+    };
+  }, [currentImage]);
+
+  const fetchImages = async () => {
+    try {
+      const data = await fetch("https://picsum.photos/v2/list?page=2&limit=10");
+      const response = await data.json();
+      setImages(response);
+    } catch (e) {
+      console.error(e);
+    }
+  };
+
+  const handlePrevClick = () => {
+    if (currentImage !== 0) setCurrentImage((currentImage) => currentImage - 1);
+    else setCurrentImage(images.length - 1);
+  };
+  const handleNextClick = () => {
+    if (currentImage !== images.length - 1)
+      setCurrentImage((currentImage) => currentImage + 1);
+    else setCurrentImage(0);
+  };
+
+  return (
+    <div style={{ display: "flex" }}>
+      <button onClick={handlePrevClick}>PREV</button>
+      {images.length > 0 && (
+        <img
+          src={images[currentImage].download_url}
+          height="400"
+          width="500"
+          style={{ margin: "20px" }}
+        />
+      )}
+
+      <button onClick={handleNextClick}>NEXT</button>
+    </div>
+  );
+}
+export default ImageCarousel;
 ```
