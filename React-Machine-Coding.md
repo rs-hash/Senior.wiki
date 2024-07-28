@@ -263,3 +263,74 @@ export default Table;
 
 
 ```
+
+# 5. StopWatch
+
+```jsx
+import { useState, useEffect } from "react";
+
+const Stopwatch = () => {
+  const [seconds, setSeconds] = useState(5000);
+  const [isActive, setIsActive] = useState(true);
+
+  useEffect(() => {
+    let timer;
+    if (isActive) {
+      timer = setInterval(() => {
+        setSeconds((seconds) => {
+          if (seconds > 0) {
+            return seconds - 1;
+          } else {
+            setIsActive(false);
+            return 0;
+          }
+        });
+      }, 1000);
+    }
+    return () => {
+      clearInterval(timer);
+    };
+  }, [isActive]);
+
+  const handleStart = () => {
+    setIsActive(true);
+    setSeconds(5000);
+  };
+
+  const handlePause = () => {
+    setIsActive((isActive) => !isActive);
+  };
+
+  const handleStop = () => {
+    setIsActive(false);
+    setSeconds(0);
+  };
+
+  const formatTime = () => {
+    const hours = Math.floor(seconds / 3600);
+    const minutes = Math.floor((seconds % 3600) / 60);
+    const sec = Math.floor(seconds % 60);
+
+    const paddedHours = String(hours).padStart(2, "0");
+    const paddedMinutes = String(minutes).padStart(2, "0");
+    const paddedSeconds = String(sec).padStart(2, "0");
+
+    return `${paddedHours} hour : ${paddedMinutes} minutes : ${paddedSeconds} seconds`;
+  };
+  return (
+    <div>
+      <h2> Stop Watch </h2>
+      <h4>{formatTime()}</h4>
+      <div style={{ display: "flex" }}>
+        <button onClick={handleStart}>Start</button>
+        <button onClick={handlePause}>{isActive ? "Pause" : "Resume"}</button>
+        <button onClick={handleStop}>Stop</button>
+      </div>
+    </div>
+  );
+};
+
+export default Stopwatch;
+
+
+```
