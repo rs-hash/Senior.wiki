@@ -438,3 +438,73 @@ const Folder = ({ data }) => {
 export default Folder;
 
 ```
+
+# 8. INFINITE SCROLL
+
+```jsx
+import { useState, useEffect } from "react";
+
+const InfiniteScroll = () => {
+  const [data, setData] = useState([]);
+  const [page, setPage] = useState(1); // Start with page 1 for the first fetch
+  const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (
+        window.innerHeight + document.documentElement.scrollTop + 4 >=
+        document.documentElement.scrollHeight
+      ) {
+        // Only fetch new data if not already loading
+        if (!loading) {
+          setLoading(true);
+          setPage((prevPage) => prevPage + 1);
+        }
+      }
+    };
+
+    // Add scroll event listener
+    window.addEventListener("scroll", handleScroll);
+
+    // Cleanup event listener on component unmount
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, [loading]); // Depend on loading to control when to fetch
+
+  useEffect(() => {
+    // Fetch data whenever page changes
+    const fetchData = async () => {
+      try {
+        const response = await fetch(
+          `https://jsonplaceholder.typicode.com/posts?_limit=10&_page=${page}`
+        );
+        const newData = await response.json();
+        setData((prevData) => [...prevData, ...newData]);
+      } catch (e) {
+        console.error(e);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchData();
+  }, [page]); // Depend on page to trigger data fetching
+
+  return (
+    <div>
+      {data.map((item) => (
+        <div key={item.id}>
+          <h2>{item.title}</h2>
+          <p>{item.body}</p>
+        </div>
+      ))}
+      {loading && <p>Loading...</p>} {/* Show loading indicator */}
+    </div>
+  );
+};
+
+export default InfiniteScroll;
+
+
+```
