@@ -334,3 +334,64 @@ export default Stopwatch;
 
 
 ```
+# 6. Todos
+
+```jsx
+import { useState } from "react";
+import './Todo.css'; // Assume you have a Todo.css file for styles
+
+const Todo = () => {
+  const [todos, setTodos] = useState(["todo1", "todo2", "todo3"]);
+  const [text, setText] = useState("");
+
+  const addTodo = () => {
+    if (text.trim() && !todos.includes(text.trim())) {
+      setTodos((prevTodos) => [...prevTodos, text.trim()]);
+      setText("");
+    }
+  };
+
+  const deleteTodo = (todoToDelete) => {
+    setTodos((prevTodos) => prevTodos.filter((todo) => todo !== todoToDelete));
+  };
+
+  const handleKeyDown = (e) => {
+    if (e.key === "Enter") addTodo();
+  };
+
+  return (
+    <div className="todo-container">
+      <h2>Todos</h2>
+      <div className="todo-input-container">
+        <input
+          type="text"
+          value={text}
+          onChange={(e) => setText(e.target.value)}
+          onKeyDown={handleKeyDown}
+          placeholder="Type your Todo"
+          aria-label="New todo"
+        />
+        <button onClick={addTodo}>Add Task</button>
+      </div>
+      <ul className="todo-list">
+        {todos.map((todo) => (
+          <li key={todo} className="todo-item">
+            {todo}
+            <button
+              onClick={() => deleteTodo(todo)}
+              className="todo-delete-button"
+              aria-label={`Delete ${todo}`}
+            >
+              X
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+};
+
+export default Todo;
+
+
+```
