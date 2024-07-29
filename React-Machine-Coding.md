@@ -580,3 +580,90 @@ export default function Accordian() {
 }
 
 ```
+
+# 10. Modal
+
+```jsx
+import { useState } from "react";
+import "./style.css";
+
+// Main Modal Component
+const Modal = () => {
+  const [showModal, setShowModal] = useState(false);
+
+  const handleOpen = () => {
+    setShowModal(true);
+  };
+
+  const handleClose = () => {
+    setShowModal(false);
+  };
+
+  return (
+    <>
+      <button onClick={handleOpen}>Show Modal</button>
+      <RenderModal
+        showModal={showModal}
+        handleClose={handleClose}
+      >
+        <h2>Modal Title</h2>
+        <p>Modal content</p>
+      </RenderModal>
+    </>
+  );
+};
+
+// RenderModal Component
+const RenderModal = ({ children, showModal, handleClose }) => {
+  if (!showModal) return null;
+
+  return (
+    <div className="modal-overlay">
+      <div className="modal-content">
+        <button onClick={handleClose}>X</button>
+        {children}
+      </div>
+    </div>
+  );
+};
+
+export default Modal;
+
+
+/* style.css */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  position: relative;
+}
+
+button {
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+
+```
