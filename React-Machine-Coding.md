@@ -667,3 +667,280 @@ button:hover {
 
 
 ```
+
+# 11. Form
+
+```jsx
+import React, { useState } from 'react';
+
+const FormComponent = () => {
+  const [formData, setFormData] = useState({
+    text: '',
+    password: '',
+    textarea: '',
+    checkbox: false,
+    radio: '',
+    select: '',
+    number: '',
+    date: '',
+    file: null,
+    range: 50,
+  });
+
+  const handleChange = (e) => {
+    const { name, value, type, checked, files } = e.target;
+    setFormData((prevData) => ({
+      ...prevData,
+      [name]: type === 'checkbox' ? checked : type === 'file' ? files[0] : value,
+    }));
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    console.log('Form Data Submitted:', formData);
+    // Handle form data submission here, e.g., sending it to an API
+  };
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <div>
+        <label>
+          Text:
+          <input
+            type="text"
+            name="text"
+            value={formData.text}
+            onChange={handleChange}
+          />
+        </label>
+      </div>
+      <div>
+        <label>
+          Password:
+          <input
+            type="password"
+            name="password"
+            value={formData.password}
+            onChange={handleChange}
+          />
+        </label>
+      </div>
+      <div>
+        <label>
+          Text Area:
+          <textarea
+            name="textarea"
+            value={formData.textarea}
+            onChange={handleChange}
+          />
+        </label>
+      </div>
+      <div>
+        <label>
+          Checkbox:
+          <input
+            type="checkbox"
+            name="checkbox"
+            checked={formData.checkbox}
+            onChange={handleChange}
+          />
+        </label>
+      </div>
+      <div>
+        <label>
+          Radio Option 1:
+          <input
+            type="radio"
+            name="radio"
+            value="option1"
+            checked={formData.radio === 'option1'}
+            onChange={handleChange}
+          />
+        </label>
+        <label>
+          Radio Option 2:
+          <input
+            type="radio"
+            name="radio"
+            value="option2"
+            checked={formData.radio === 'option2'}
+            onChange={handleChange}
+          />
+        </label>
+      </div>
+      <div>
+        <label>
+          Select:
+          <select
+            name="select"
+            value={formData.select}
+            onChange={handleChange}
+          >
+            <option value="">Select an option</option>
+            <option value="option1">Option 1</option>
+            <option value="option2">Option 2</option>
+          </select>
+        </label>
+      </div>
+      <div>
+        <label>
+          Number:
+          <input
+            type="number"
+            name="number"
+            value={formData.number}
+            onChange={handleChange}
+          />
+        </label>
+      </div>
+      <div>
+        <label>
+          Date:
+          <input
+            type="date"
+            name="date"
+            value={formData.date}
+            onChange={handleChange}
+          />
+        </label>
+      </div>
+      <div>
+        <label>
+          File:
+          <input
+            type="file"
+            name="file"
+            onChange={handleChange}
+          />
+        </label>
+      </div>
+      <div>
+        <label>
+          Range:
+          <input
+            type="range"
+            name="range"
+            min="0"
+            max="100"
+            value={formData.range}
+            onChange={handleChange}
+          />
+        </label>
+      </div>
+      <div>
+        <button type="submit">Submit</button>
+        <button type="reset" onClick={() => setFormData({
+          text: '',
+          password: '',
+          textarea: '',
+          checkbox: false,
+          radio: '',
+          select: '',
+          number: '',
+          date: '',
+          file: null,
+          range: 50,
+        })}>
+          Reset
+        </button>
+      </div>
+    </form>
+  );
+};
+
+export default FormComponent;
+
+```
+# 12. API
+
+```jsx
+import React, { useState } from 'react';
+
+const ApiComponent = () => {
+  const [data, setData] = useState(null);
+  const [postData, setPostData] = useState({ name: '', age: '' });
+  const [putData, setPutData] = useState({ name: '', age: '' });
+
+  // Function to handle GET request
+  const fetchData = async () => {
+    try {
+      const response = await fetch('https://jsonplaceholder.typicode.com/users');
+      const result = await response.json();
+      setData(result);
+    } catch (error) {
+      console.error('Error fetching data:', error);
+    }
+  };
+
+  // Function to handle POST request
+  const postDataHandler = async () => {
+    try {
+      const response = await fetch('https://jsonplaceholder.typicode.com/users', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(postData),
+      });
+      const result = await response.json();
+      console.log('POST response:', result);
+    } catch (error) {
+      console.error('Error posting data:', error);
+    }
+  };
+
+  // Function to handle PUT request
+  const putDataHandler = async () => {
+    try {
+      const response = await fetch('https://jsonplaceholder.typicode.com/users/1', {
+        method: 'PUT',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(putData),
+      });
+      const result = await response.json();
+      console.log('PUT response:', result);
+    } catch (error) {
+      console.error('Error updating data:', error);
+    }
+  };
+
+  // Function to handle DELETE request
+  const deleteDataHandler = async () => {
+    try {
+      const response = await fetch('https://jsonplaceholder.typicode.com/users/1', {
+        method: 'DELETE',
+      });
+      if (response.ok) {
+        console.log('DELETE request successful');
+      } else {
+        console.error('Error deleting data:', response.statusText);
+      }
+    } catch (error) {
+      console.error('Error deleting data:', error);
+    }
+  };
+
+  return (
+    <div>
+      <h1>Fetch API Examples</h1>
+      <button onClick={fetchData}>Fetch Data (GET)</button>
+      <button onClick={postDataHandler}>Post Data (POST)</button>
+      <button onClick={putDataHandler}>Update Data (PUT)</button>
+      <button onClick={deleteDataHandler}>Delete Data (DELETE)</button>
+
+      {data && (
+        <ul>
+          {data.map((item) => (
+            <li key={item.id}>{item.name}</li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+};
+
+export default ApiComponent;
+
+```
